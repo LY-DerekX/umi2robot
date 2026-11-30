@@ -1,0 +1,10 @@
+{
+  "claim": "The RealOmni magnetic_encoder value field is the distance between gripper fingers in metres; no conversion is applied.",
+  "source_url": "https://huggingface.co/datasets/genrobot2025/10Kh-RealOmin-OpenData/blob/main/README.md",
+  "section": "Data Format / magnetic_encoder / MagneticEncoderMeasurement.value",
+  "source_excerpt": "Distance between gripper fingers, 0-0.103m, 0 means closed",
+  "local_readme_sha256": "a9c8d6dce404d0c3064bf9605bf9a85fcad31efd87fcb1212a5263fe6ee0cd42",
+  "corroborating_source_url": "https://docs.genrobot.ai/products/matrix-studio#_5-data-instruction",
+  "checked_date": "2026-11-05",
+  "scope": "The documented magnetic_encoder.value format for robot0 and robot1. Pose units, device precision, calibration and synchronization are separate claims."
+}

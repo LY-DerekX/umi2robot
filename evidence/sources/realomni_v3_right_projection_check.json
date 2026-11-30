@@ -1,0 +1,320 @@
+{
+  "reference": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/306123cdddd2423e9ad56f68f5f5735d.mcap",
+  "right_wrist": true,
+  "reference_scene_fit": {
+    "track_count": 1186,
+    "ray_count": 14171,
+    "estimated_offset_px": [
+      6.155004783143172,
+      2.18646010199589
+    ],
+    "estimated_lag_ms": -35.91747235546576,
+    "nominal_scene_median_px": 0.503136448755758,
+    "fitted_scene_median_px": 0.40019237483649633
+  },
+  "method": "Background-only scene tracks, triangulated in recorded poses, with frozen offset from the explicit V3 reference. Only the effective image principal point is adjusted for this diagnostic.",
+  "limitations": "An effective 2D offset may absorb optical orientation or resizing errors. Reprojection does not establish a millimetre accuracy bound.",
+  "recovered_checks": [
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0039/64e3525c5c854b6cb6e03eb6df752b3c.mcap",
+      "sha256": "b3372db05107ad2267fa8eea3ff0775d3f5845154ab25552162a016b7dac68e1",
+      "hand": 1,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 10,
+        "width_range_m": [
+          0.09311161815754443,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 2.0801205150164748,
+        "p90_error_at_400px": 37.85201660820609
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 88,
+        "median_outline_mean_distance_px": 1.42431640625,
+        "control_minus12_px": 2.1708984375,
+        "control_plus12_px": 1.98681640625
+      },
+      "independent_aperture": {
+        "count": 48,
+        "width_range_m": [
+          0.017902839928865433,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 1.5020955470972126,
+        "p90_abs_error_px": 4.223287079163924,
+        "errors_over_16px": 0
+      },
+      "scene": {
+        "track_count": 2198,
+        "ray_count": 27029,
+        "estimated_offset_px": [
+          7.566298647930021,
+          2.4079467544312
+        ],
+        "estimated_lag_ms": -34.92780830089074,
+        "nominal_scene_median_px": 0.5040421341442729,
+        "fitted_scene_median_px": 0.28002364854498873,
+        "frozen_reference_scene_median_px": 0.28470122942875226
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/16553e6aa5764bb08f13223e2b3fd338.mcap",
+      "sha256": "9f663af71c0e22483066acd871dcf1fa8aa42a0fad6f385069255512c9127ecf",
+      "hand": 1,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 10,
+        "width_range_m": [
+          0.052351292222738266,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 1.4388170985107163,
+        "p90_error_at_400px": 10.485177233334356
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 50,
+        "median_outline_mean_distance_px": 1.408203125,
+        "control_minus12_px": 2.2431640625,
+        "control_plus12_px": 2.2255859375
+      },
+      "independent_aperture": {
+        "count": 25,
+        "width_range_m": [
+          0.052351292222738266,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 0.6935758491097772,
+        "p90_abs_error_px": 5.861352628503518,
+        "errors_over_16px": 0
+      },
+      "scene": {
+        "track_count": 612,
+        "ray_count": 7660,
+        "estimated_offset_px": [
+          7.41954058481878,
+          2.9776384245204373
+        ],
+        "estimated_lag_ms": -37.18168032048532,
+        "nominal_scene_median_px": 0.6892868987214674,
+        "fitted_scene_median_px": 0.3343119445455571,
+        "frozen_reference_scene_median_px": 0.3531705642585137
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/6bc662c76dc94c988bbeea8147494351.mcap",
+      "sha256": "4abc93e44ee2bd95dacd947f33b8fa67dc89370f2ffe1909522e9b84c7844838",
+      "hand": 1,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 36,
+        "width_range_m": [
+          0.05825211739110111,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 2.264457849135171,
+        "p90_error_at_400px": 3.8508983347948993
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 52,
+        "median_outline_mean_distance_px": 1.75341796875,
+        "control_minus12_px": 2.8515625,
+        "control_plus12_px": 2.30859375
+      },
+      "independent_aperture": {
+        "count": 20,
+        "width_range_m": [
+          0.05825211739110111,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 1.555305467331081,
+        "p90_abs_error_px": 2.028424238469597,
+        "errors_over_16px": 0
+      },
+      "scene": {
+        "track_count": 627,
+        "ray_count": 7697,
+        "estimated_offset_px": [
+          7.165677327470751,
+          3.5576195094633216
+        ],
+        "estimated_lag_ms": -36.38906727930592,
+        "nominal_scene_median_px": 0.41178774626142445,
+        "fitted_scene_median_px": 0.26041841284518213,
+        "frozen_reference_scene_median_px": 0.26961455759208414
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/79280e1cc2a74367b5b407ebbe65fd0b.mcap",
+      "sha256": "03f920f7bbd0aee8c3384a6aedaed8d5868524898b17c01e88a61c7a58b39f1e",
+      "hand": 1,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 24,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 1.9005139904254076,
+        "p90_error_at_400px": 2.5224789032241524
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 48,
+        "median_outline_mean_distance_px": 1.52294921875,
+        "control_minus12_px": 2.62109375,
+        "control_plus12_px": 2.1865234375
+      },
+      "independent_aperture": {
+        "count": 18,
+        "width_range_m": [
+          0.06871817701426285,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 0.2552490447904461,
+        "p90_abs_error_px": 0.45381681230191495,
+        "errors_over_16px": 0
+      },
+      "scene": {
+        "track_count": 522,
+        "ray_count": 6350,
+        "estimated_offset_px": [
+          7.637350203251066,
+          2.6045671423791643
+        ],
+        "estimated_lag_ms": -35.138206380815824,
+        "nominal_scene_median_px": 0.7161950813180495,
+        "fitted_scene_median_px": 0.3673849043615489,
+        "frozen_reference_scene_median_px": 0.3884208560705347
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/95b7b444afa44280b7f4e26575d2cbfc.mcap",
+      "sha256": "3e430629d4feec2b07f0f82f2334c38151c4d2a56ea60791b1d8d1375d9a8134",
+      "hand": 1,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 8,
+        "width_range_m": [
+          0.061425137184544586,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 1.7086718082348273,
+        "p90_error_at_400px": 11.58006273895293
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 50,
+        "median_outline_mean_distance_px": 1.83447265625,
+        "control_minus12_px": 2.7587890625,
+        "control_plus12_px": 2.2392578125
+      },
+      "independent_aperture": {
+        "count": 25,
+        "width_range_m": [
+          0.06083996789357591,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 0.7165559863212536,
+        "p90_abs_error_px": 6.553785139083284,
+        "errors_over_16px": 0
+      },
+      "scene": {
+        "track_count": 690,
+        "ray_count": 8467,
+        "estimated_offset_px": [
+          7.6697886374109965,
+          2.6736153789920256
+        ],
+        "estimated_lag_ms": -34.092698074343915,
+        "nominal_scene_median_px": 0.5254224332465401,
+        "fitted_scene_median_px": 0.3008542305982789,
+        "frozen_reference_scene_median_px": 0.3099150675521908
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/c058345e9ad540d8adc23da0bc9bb9ec.mcap",
+      "sha256": "0d51f932a46e184196cb2493f0beb8f7beae11ab4316cbdfba8408d9742c487b",
+      "hand": 1,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 10,
+        "width_range_m": [
+          0.058798050666180025,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 2.2410099821721348,
+        "p90_error_at_400px": 11.853775512779896
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 48,
+        "median_outline_mean_distance_px": 1.369140625,
+        "control_minus12_px": 2.3154296875,
+        "control_plus12_px": 2.1455078125
+      },
+      "independent_aperture": {
+        "count": 24,
+        "width_range_m": [
+          0.0581203726239343,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 1.0311599793021031,
+        "p90_abs_error_px": 4.932886712489877,
+        "errors_over_16px": 0
+      },
+      "scene": {
+        "track_count": 578,
+        "ray_count": 7256,
+        "estimated_offset_px": [
+          7.8055853799762325,
+          3.407219768006909
+        ],
+        "estimated_lag_ms": -36.40248696399088,
+        "nominal_scene_median_px": 0.48266727250165975,
+        "fitted_scene_median_px": 0.295904934016444,
+        "frozen_reference_scene_median_px": 0.30812756574795047
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/d7ff05082ef24a3bb99f7734061dd9f1.mcap",
+      "sha256": "65a9ebfe80fb35233e41c691d42d3131aff7e64c25a1bcd74a1aa1da40b6ddea",
+      "hand": 1,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 26,
+        "width_range_m": [
+          0.06017713831300889,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 2.015072454147894,
+        "p90_error_at_400px": 12.409342916856904
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 50,
+        "median_outline_mean_distance_px": 1.92578125,
+        "control_minus12_px": 3.0087890625,
+        "control_plus12_px": 2.2216796875
+      },
+      "independent_aperture": {
+        "count": 25,
+        "width_range_m": [
+          0.06017713831300889,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 0.7130493713567887,
+        "p90_abs_error_px": 3.364713255689021,
+        "errors_over_16px": 0
+      },
+      "scene": {
+        "track_count": 535,
+        "ray_count": 6699,
+        "estimated_offset_px": [
+          8.0552138373694,
+          3.1212399906933217
+        ],
+        "estimated_lag_ms": -34.74376932921109,
+        "nominal_scene_median_px": 0.6232443067207362,
+        "fitted_scene_median_px": 0.32163060282088707,
+        "frozen_reference_scene_median_px": 0.3479639807021872
+      }
+    }
+  ]
+}

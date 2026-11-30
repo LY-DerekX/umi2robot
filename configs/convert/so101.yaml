@@ -1,0 +1,45 @@
+# SO-101 数据集名义 30 Hz frame_grid；实际 fps 不同须同步修改 fps、插值/图像阈值和 QC。
+# 40 ms 容纳 33.333 ms 相邻数据点，仍切断丢帧；不代表已测量物理同步。
+# command_offset_frames=0 指同一数据行命令；horizon_origin=1 是训练目标编号，不宣称物理下一帧状态。
+# command_time_tolerance_ms 只吸收整数网格的纳秒级取整；command_max_age_ms 要求所用命令就是本行命令
+# （上一行命令已生效 33 ms，会被 prepare 与 L1 拒绝）。声明 latency_ms 时须把 command_max_age_ms 调到不小于它，
+# 并在 qc/so101.yaml 的 L1 interp_span.command_max_age_ms 同步修改。
+fps: 30
+clock:
+  reference: null
+image:
+  max_offset_ms: 16.7
+  size:
+  - 400
+  - 324
+interpolation:
+  position: linear
+  rotation: slerp
+  gripper: linear
+  pose_max_span_ms: 40
+  width_max_span_ms: 40
+segmentation:
+  gap_ms: 50
+  reset_jump_m: 0.05
+  min_segment_s: 2.0
+view:
+  version: so101-command-v1
+  state:
+  - tcp_xyz
+  - rot6d_first_two_columns
+  - gripper_width
+  action: command_target
+  command_offset_frames: 0
+  command_horizon_origin: 1
+  command_time_tolerance_ms: 0.001
+  command_max_age_ms: 1
+  latency_ms: 0
+  tail: drop
+lerobot:
+  robot_type: bi_so101
+  # 两条臂的图像键由写库按手生成：observation.images.left_wrist / right_wrist，与 UMI 数据相同。
+  # image_key 只在单臂数据时使用。
+  image_key: observation.images.wrist
+  use_videos: true
+  workers: 1
+  recompute_quantile_stats: true

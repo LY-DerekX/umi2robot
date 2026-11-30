@@ -1,0 +1,35 @@
+{
+  "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/54b4a1d08c3b440c892381ff1ea6dda7.mcap": {
+    "left": "sensor_fault"
+  },
+  "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/b16a9597562d45f4a46d438240f2d664.mcap": {
+    "left": "sensor_fault"
+  },
+  "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/d40eba0ef67346a88f46ea56b8b22baa.mcap": {
+    "left": "sensor_fault"
+  },
+  "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/e82a1651bad54187935cd9cb6ced0615.mcap": {
+    "left": "sensor_fault"
+  },
+  "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0010/19826c585a5d44c6a022cfa4c04a8249.mcap": {
+    "left": "sensor_fault"
+  },
+  "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0010/2b64a18e2afe4fa5994d07767db8fa92.mcap": {
+    "right": "sensor_fault"
+  },
+  "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0010/91f089b716f24ef083adc97183305919.mcap": {
+    "right": "sensor_fault"
+  },
+  "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0010/d4491115be68432babd35460ca53e2c1.mcap": {
+    "right": "sensor_fault"
+  },
+  "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0013/3ca644d9fbc642f9849a1cb649eb32ca.mcap": {
+    "left": "sensor_fault"
+  },
+  "[STAGE 3]/domestic_services/living_room/organization/organize_snacks/0026/56d0237279794bd0adf6efb465e3df4c.mcap": {
+    "left": "sensor_fault"
+  },
+  "[STAGE 3]/domestic_services/living_room/organization/organize_snacks/0030/4d8664434c5b44c0b36081e5333a8362.mcap": {
+    "left": "sensor_fault"
+  }
+}

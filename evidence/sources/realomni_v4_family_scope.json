@@ -1,0 +1,223 @@
+{
+ "checked_date": "2026-11-16",
+ "purpose": "Extend the d984ac V4 approximate TCP candidate and relative stream alignment to every recording that identifies as V4; approximate offline use only",
+ "selection": {
+  "rule": "both hands carry an explicit V4 identifier (system_info.header.module_name or robot_info.robot_name) and no other version; first message of each topic",
+  "counts_by_device": {
+   "V3": 358,
+   "V4": 1177,
+   "unknown": 7178
+  },
+  "manifest": "configs/manifests/realomni_v4_family.csv",
+  "manifest_sha256": "904de4df75d7e03f564c125fa892350731986095193f88ca713842a96da9386e",
+  "recordings": 1177,
+  "pilot_stage_1": 19
+ },
+ "tcp_model": {
+  "file": "configs/tcp/realomni_v4_device_candidate.json",
+  "derived_from": {
+   "file": "configs/tcp/realomni_v4_d984ac_candidate.json",
+   "sha256": "d7a2927ed89229e53ab970e70417d4a8f8fe1c7de98bb4ab971093591dffb792",
+   "version": "realomni-v4-camera-origin-candidate-2"
+  },
+  "scope_assumptions": [
+   "All V4 units share the public V4 CAD geometry, official-viewer opening map and recorded-pose origin convention.",
+   "The projection-centre offset was estimated on one recording (both hands agreed within about 1.5 mm); unit-to-unit assembly differences are not measured."
+  ]
+ },
+ "alignment": {
+  "device_offsets_ns": {
+   "image": -36858740,
+   "width": 10641260
+  },
+  "derivation": "mean of the two hands' d984ac estimates: image -37237106/-36480373 ns, width +12762894/+8519627 ns (pose timeline unchanged)",
+  "family_check": {
+   "method": "scripts/estimate_image_latency.py: angular-speed cross-correlation, KLT on the gripper camera vs recorded pose; magnitudes only",
+   "recordings": 7,
+   "hand_estimates": 14,
+   "delta_ms_median": -34.03,
+   "delta_ms_range": [
+    -48.61,
+    -24.96
+   ],
+   "control_d984ac_delta_ms": {
+    "robot0": -32.48,
+    "robot1": -33.13
+   },
+   "interpretation": "Image latency is systematic across V4 recordings (median about -34 ms with this method, which reads about 4 ms smaller than the d984ac bundle fit); per-recording residuals after the device offset are mostly within +-5 ms, a few up to about 10 ms.",
+   "results": [
+    {
+     "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upside_down/0002/08ec0f2b10b94616b2113e664ae8cd87.mcap",
+     "hands": {
+      "robot0": {
+       "delta_ms": -31.18538942695363,
+       "peak_ncc": 0.9707622539992509,
+       "ncc_at_0": 0.9538572803311263,
+       "frames_with_rotation": 460,
+       "pose_rate_hz": 29.99846407863917,
+       "omega_p90_deg_s": 25.646822571717337,
+       "camera_info": true
+      },
+      "robot1": {
+       "delta_ms": -36.4113031695125,
+       "peak_ncc": 0.9687604389478566,
+       "ncc_at_0": 0.9488122293381778,
+       "frames_with_rotation": 459,
+       "pose_rate_hz": 29.999385612582653,
+       "omega_p90_deg_s": 31.214919521054806,
+       "camera_info": true
+      }
+     }
+    },
+    {
+     "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/jewelry_organization/organize_jewelry/0001/d984ac0759394828bb8ab835a5d1a4d5.mcap",
+     "hands": {
+      "robot0": {
+       "delta_ms": -32.48245472710786,
+       "peak_ncc": 0.9442128678978742,
+       "ncc_at_0": 0.9041272866101016,
+       "frames_with_rotation": 1063,
+       "pose_rate_hz": 29.999385612582653,
+       "omega_p90_deg_s": 31.559904228467516,
+       "camera_info": true
+      },
+      "robot1": {
+       "delta_ms": -33.1318727967119,
+       "peak_ncc": 0.9668904233710792,
+       "ncc_at_0": 0.9236327202287643,
+       "frames_with_rotation": 1063,
+       "pose_rate_hz": 29.99846407863917,
+       "omega_p90_deg_s": 35.78491619639408,
+       "camera_info": true
+      }
+     }
+    },
+    {
+     "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_large_clothes/0007/d2618237c3aa4a78aefc0bbf6263ea6c.mcap",
+     "hands": {
+      "robot0": {
+       "delta_ms": -32.82840244332358,
+       "peak_ncc": 0.9442094210794337,
+       "ncc_at_0": 0.9049365140333575,
+       "frames_with_rotation": 1354,
+       "pose_rate_hz": 29.99846407863917,
+       "omega_p90_deg_s": 43.41111490666882,
+       "camera_info": true
+      },
+      "robot1": {
+       "delta_ms": -36.01009473946046,
+       "peak_ncc": 0.9384924345572122,
+       "ncc_at_0": 0.8799395420807815,
+       "frames_with_rotation": 1338,
+       "pose_rate_hz": 30.010217878983436,
+       "omega_p90_deg_s": 51.499708350908186,
+       "camera_info": true
+      }
+     }
+    },
+    {
+     "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/organization/organize_utensils/0001/7affe1cfe1624471abe1d46c3d839564.mcap",
+     "hands": {
+      "robot0": {
+       "delta_ms": -36.19052277040144,
+       "peak_ncc": 0.8980629387843106,
+       "ncc_at_0": 0.8449852095903616,
+       "frames_with_rotation": 1502,
+       "pose_rate_hz": 29.99869445681724,
+       "omega_p90_deg_s": 20.076130265122195,
+       "camera_info": true
+      },
+      "robot1": {
+       "delta_ms": -39.353622910532685,
+       "peak_ncc": 0.956799143787229,
+       "ncc_at_0": 0.9181724492276238,
+       "frames_with_rotation": 1502,
+       "pose_rate_hz": 29.999385612582653,
+       "omega_p90_deg_s": 26.267931645707847,
+       "camera_info": true
+      }
+     }
+    },
+    {
+     "path": "RealOmni UMI data/[STAGE 3]/domestic_services/kitchen/trash_cleanup/collect_trash/0008/2ccce8bd47ba44589d126b32e727e617.mcap",
+     "hands": {
+      "robot0": {
+       "delta_ms": -31.530371737974054,
+       "peak_ncc": 0.9753167129682454,
+       "ncc_at_0": 0.9530552487092866,
+       "frames_with_rotation": 1795,
+       "pose_rate_hz": 29.99846407863917,
+       "omega_p90_deg_s": 32.51505230100249,
+       "camera_info": true
+      },
+      "robot1": {
+       "delta_ms": -48.60748359877762,
+       "peak_ncc": 0.8114174203907548,
+       "ncc_at_0": 0.7825075068172606,
+       "frames_with_rotation": 1753,
+       "pose_rate_hz": 29.9940875654591,
+       "omega_p90_deg_s": 35.27237675584879,
+       "camera_info": true
+      }
+     }
+    },
+    {
+     "path": "RealOmni UMI data/[STAGE 3]/domestic_services/study/organization/organize_fruits/0001/80ee9216bfca41eaae05acaabefe135c.mcap",
+     "hands": {
+      "robot0": {
+       "delta_ms": -34.93255359808052,
+       "peak_ncc": 0.9510478816845471,
+       "ncc_at_0": 0.9195287470475708,
+       "frames_with_rotation": 1880,
+       "pose_rate_hz": 29.99869445681724,
+       "omega_p90_deg_s": 24.613168752964683,
+       "camera_info": true
+      },
+      "robot1": {
+       "delta_ms": -36.16548544982027,
+       "peak_ncc": 0.9491645170205633,
+       "ncc_at_0": 0.9224032338484826,
+       "frames_with_rotation": 1880,
+       "pose_rate_hz": 29.99869445681724,
+       "omega_p90_deg_s": 25.33656918111011,
+       "camera_info": true
+      }
+     }
+    },
+    {
+     "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/trash_cleanup/collect_trash/0016/d3ba0097517c4368b8e078133d025623.mcap",
+     "hands": {
+      "robot0": {
+       "delta_ms": -24.955087198377363,
+       "peak_ncc": 0.8897993811979648,
+       "ncc_at_0": 0.8801797696858525,
+       "frames_with_rotation": 1256,
+       "pose_rate_hz": 29.99869445681724,
+       "omega_p90_deg_s": 52.18359346930394,
+       "camera_info": true,
+       "bad_packets": 0
+      },
+      "robot1": {
+       "delta_ms": -28.167530283363476,
+       "peak_ncc": 0.8693098667892363,
+       "ncc_at_0": 0.8572299068595244,
+       "frames_with_rotation": 1232,
+       "pose_rate_hz": 29.999385612582653,
+       "omega_p90_deg_s": 59.60050999993554,
+       "camera_info": true,
+       "bad_packets": 29
+      }
+     }
+    }
+   ]
+  },
+  "limitations": [
+   "Encoder offset is not re-estimated on other recordings; it carries the d984ac value.",
+   "Relative alignment estimates, not exposure timestamps or hardware clock calibration."
+  ]
+ },
+ "basis_files": {
+  "configs/tcp/realomni_v4_d984ac_candidate.json": "d7a2927ed89229e53ab970e70417d4a8f8fe1c7de98bb4ab971093591dffb792",
+  "evidence/sources/realomni_v4_empirical_corrections.json": "6ffb904b2ce7e6db39553f1fb4bdf535e526c990cb34d7fb37061c896e9637a6"
+ }
+}

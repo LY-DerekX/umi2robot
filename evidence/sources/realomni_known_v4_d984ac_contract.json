@@ -1,0 +1,133 @@
+{
+  "schema_version": "realomni-scoped-software-contract-1",
+  "checked_date": "2026-11-11",
+  "scope": {
+    "relative_path": "[STAGE 3]/domestic_services/living_room/jewelry_organization/organize_jewelry/0001/d984ac0759394828bb8ab835a5d1a4d5.mcap",
+    "sha256": "da89529b13f18a6a5af75ebed509d132089bc0c17f6d18528b9912ac8be4c311",
+    "size_bytes": 40637301,
+    "device_version": "V4",
+    "hands": [
+      "left",
+      "right"
+    ],
+    "use": "recorded data representation; not physical accuracy certification"
+  },
+  "pose": {
+    "unit": "m",
+    "reference": "camera0_optical_center",
+    "world_frame": "world",
+    "evidence": "Official viewer decodes raw doubles without scaling and labels base_link x/y in metres. Full-file audit proves eef_pose xyz/xyzw equals base_link for all 1063 pairs per hand. Producer m/s validation and unchanged serialization independently corroborate this convention.",
+    "pair_count": 2126,
+    "exact_matches": 2126,
+    "max_position_difference": 0,
+    "max_quaternion_difference": 0
+  },
+  "timestamp": {
+    "field": "header.timestamp",
+    "unit": "ns",
+    "semantics": "header",
+    "clock": "realomni_recorded_header",
+    "verified": true,
+    "verified_scope": "Common recorded Header coordinate used by official producer/consumer; not a hardware clock or acquisition-event assertion.",
+    "evidence": "Producer maps sensor Header directly to ROS nanoseconds; VIO seconds are multiplied by 1e9. Official bimanual consumer interpolates right pose and encoder onto left-camera Header timestamps. All required streams in this file have Header == log_time == publish_time."
+  },
+  "sources": {
+    "viewer": {
+      "url": "https://monitor.genrobot.click/assets/MonitorPane-197b042f.js",
+      "bytes": 2779894,
+      "sha256": "37053c5ad8a932bbdead9125956f4ae091894aa78de031f7ff70c886cf2e0023"
+    },
+    "producer": {
+      "official_documentation": "https://docs.genrobot.ai/products/matrix-studio",
+      "image_repository": "genrobot/matrix-studio",
+      "tag": "0.2.10",
+      "immutable_image_reference": "genrobot/matrix-studio@sha256:8415f61d82c01f91e40afcc5d698da8a2b9fef9e1e02ae8a816aa2342e133661",
+      "manifest_digest": "sha256:8415f61d82c01f91e40afcc5d698da8a2b9fef9e1e02ae8a816aa2342e133661",
+      "manifest_url": "https://registry-1.docker.io/v2/genrobot/matrix-studio/manifests/sha256:8415f61d82c01f91e40afcc5d698da8a2b9fef9e1e02ae8a816aa2342e133661",
+      "dockerhub_tag_url": "https://hub.docker.com/r/genrobot/matrix-studio/tags?name=0.2.10",
+      "config_digest": "sha256:7772ae847bc94b3c3a073924962e38ca8cf1083d66e4623504dc658e413dc1e0",
+      "image_created_at": "2026-02-06T11:13:43.246769934+08:00",
+      "provenance_note": "Official Matrix Studio documentation links genrobot/matrix-studio. Public registry manifest and selected source layers fetched and SHA256-verified. No image run; no deobfuscation; no source repository commit is available for this closed distribution."
+    },
+    "producer_files": [
+      {
+        "name": "mcap_convert_to_rosbag2.py",
+        "layer_index": 52,
+        "layer_digest": "sha256:7317400f5c09c1e69a8ada5e8d43bc6478cb3104f4027b257d53151257896508",
+        "path_in_layer": "build/src/mcap_convert_to_rosbag2.py",
+        "file_sha256": "069201e02d81fee72f55ddb8d54c94b4dcae8edabe321a23df9b78616bac73ea",
+        "source_status": "plain build source shipped in OCI layer; obfuscated runtime copy later created"
+      },
+      {
+        "name": "merge_odom_to_mcap.py",
+        "layer_index": 55,
+        "layer_digest": "sha256:7cd68b98bc9561443181c2bc56510ab913a43e1f160a6b5caf06497ee6b10928",
+        "path_in_layer": "build/src/merge_odom_to_mcap.py",
+        "file_sha256": "d75751f19030b52d6cf55b98c49db97c7558de3b7cda31cbb3dde96d7dfe7c8b",
+        "source_status": "plain build source shipped in OCI layer; obfuscated runtime copy later created"
+      },
+      {
+        "name": "pipeline_main.py",
+        "layer_index": 57,
+        "layer_digest": "sha256:52264b22efbb207c043e1754d472045d18732ea54ad4c9f29ecd63e808722e2b",
+        "path_in_layer": "build/src/pipeline/main.py",
+        "file_sha256": "1cdbeb4e85df2af6cfaebf88674d38c461efc1756276bfe3b70bfbab0d9abb64",
+        "source_status": "plain build source shipped in OCI layer; obfuscated runtime copy later created"
+      },
+      {
+        "name": "pipeline_ros_commands.py",
+        "layer_index": 57,
+        "layer_digest": "sha256:52264b22efbb207c043e1754d472045d18732ea54ad4c9f29ecd63e808722e2b",
+        "path_in_layer": "build/src/pipeline/ros_commands.py",
+        "file_sha256": "ea17a71299fd0a0c6a5c3ee3fb4e8defb6e9675c5db431ae9861f58e812d292a",
+        "source_status": "plain build source shipped in OCI layer; obfuscated runtime copy later created"
+      },
+      {
+        "name": "historical_merge_odom_to_mcap.py",
+        "layer_index": 19,
+        "layer_digest": "sha256:b6801ea1a8c095a9c2b85b885761bd09865442acb09f1431299c622df5c2ecef",
+        "path_in_layer": "app/scripts/merge_odom_to_mcap.py",
+        "file_sha256": "9fc5a1f9765521288f8a0db6ecf5c428de4123266824abc4958a6419f4cfb3df",
+        "source_status": "historical overwritten source revision shipped in OCI layer"
+      }
+    ],
+    "datakit_commit": "df2d8a289627f77eb9ce9e4ad3573d9901460922",
+    "datakit_bimanual_url": "https://github.com/genrobot-ai/das-datakit/blob/df2d8a289627f77eb9ce9e4ad3573d9901460922/scripts/convert_result_to_mp4.py",
+    "datakit_bimanual_lines": [
+      339,
+      346
+    ],
+    "reference_definition_url": "https://docs.genrobot.ai/products/matrix-studio#_5-data-instruction"
+  },
+  "archive_directory": "runs/realomni_raw_rgb_20261111/strict_evidence_20261111",
+  "evidence_files": [
+    {
+      "path": "runs/realomni_raw_rgb_20261111/strict_evidence_20261111/producer/evidence.json",
+      "sha256": "b517a182704b685770da22121a88d2ae2b38150b1cda2a94a1528fe7b08dfb83"
+    },
+    {
+      "path": "runs/realomni_raw_rgb_20261111/strict_evidence_20261111/viewer_contract/manifest.json",
+      "sha256": "386cd17098b72b09b062cab1dac3a22d66646bc4a4136c6eddf1163f04b495c0"
+    },
+    {
+      "path": "runs/realomni_raw_rgb_20261111/strict_evidence_20261111/viewer_contract/data_fetcher_manifest.json",
+      "sha256": "9d0f333f3eb734eda832bd864b41d040cd36a05fcaed1bb129bae618c0776582"
+    },
+    {
+      "path": "runs/realomni_raw_rgb_20261111/strict_evidence_20261111/ego_v4_pose_identity_audit.json",
+      "sha256": "13f816847765e7dc267653e0392572ecd75302eb654cdafd56edb4e133483c46"
+    },
+    {
+      "path": "runs/realomni_raw_rgb_20261111/strict_evidence_20261111/known_v4_pose_time_audit.json",
+      "sha256": "0a2a94cdb5d868d532f7aeef55769ff75228d26a0cd724d6462979ed230acb51"
+    }
+  ],
+  "limitations": [
+    "Exact historical producer build of this recording is unknown; source contract is cross-checked against official current consumer and raw data.",
+    "No UTC epoch, exposure start/mid/end, oscillator identity, residual cross-device offset/drift, or physical synchronization accuracy is certified.",
+    "world is the record-local producer frame name; same name alone does not certify shared physical coordinates, resets, or inter-hand extrinsic accuracy.",
+    "Camera calibration remains unresolved; the existing raw RGB use does not use intrinsics for geometric processing.",
+    "TCP origin, axes and aperture-to-joint calibration remain unconfirmed. No nominal CAD fit is approved for strict conversion.",
+    "Other recordings and unknown devices are outside this applied contract. Run audit-manifest --sha256 before reuse; run does not enforce the approved digest as a whitelist."
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "method": "v3_ordered_camera_pair",
+  "selection": "Both source hands lack an explicit version. An explicitly V3 recording has the same ordered left/right camera pair. Each camera signature occurs only in V3 among the versioned recordings scanned.",
+  "signature_fields": [
+    "width",
+    "height",
+    "distortion_model",
+    "K",
+    "D",
+    "T_b_c"
+  ],
+  "coverage": "Candidates and chosen V3 references checked over all identity and camera_info messages. All other recordings screened using the first message of each topic.",
+  "limitations": "Identical wrist-camera calibration does not independently identify gripper hardware, calibrate TCP geometry, certify synchronization or pass recording QC.",
+  "generator": "scripts/build_realomni_v3_recovered.py",
+  "manifest": "configs/manifests/realomni_v3_recovered.csv",
+  "manifest_sha256": "d80538f0e0a818781ee8a861534333bfe779101c224885128f4ab20249b30e26",
+  "raw_recordings": 8713,
+  "explicit_and_unversioned_counts": {
+    "V3": 358,
+    "V4": 1177,
+    "unknown": 7178
+  },
+  "stable_recovered_candidates": 745,
+  "candidate_source_bytes": 38290159292,
+  "distinct_ordered_pairs": 21,
+  "groups": [
+    {
+      "left_camera_sha256": "0ce71e99965d86a0a95e2380c6d53025fb4064f2f48b4eed0e1939676db4caac",
+      "right_camera_sha256": "25d843b5ccfa103d4687b25ef3f2925880f0eb098d3c5cfc62d4c0ed1dd14a50",
+      "candidates": 1,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0023/4318899d130047d6acff8f65af0b4d5e.mcap",
+      "reference_sha256": "fa6136c1b88632dbbd4bae9229a349e31ec8d8b88c8f94c67018393cf6bc2f4d"
+    },
+    {
+      "left_camera_sha256": "53ca92a35b3ba08221978808928f6f3aa43b36411376829539d997493a97fdf0",
+      "right_camera_sha256": "c7ce8a9838146e1c7ecad70e93d7b2b9e965effcd7de89fb1a71a04a962c8bf5",
+      "candidates": 11,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/c51f65039fc3499c9367e907721125c7.mcap",
+      "reference_sha256": "03b102bfac06d5602627429811eae299e0205ea610f2a5fa369bd99e0a9fba73"
+    },
+    {
+      "left_camera_sha256": "6234612054b45270d95bddee21a015370f96657155719ef639048bde0fe4b469",
+      "right_camera_sha256": "dce5859c1bce1eb512f164e1cb6811686c20527a4896d826477688c479aee8a3",
+      "candidates": 4,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0023/ec378a87b80d4308b374c5832d0f29e4.mcap",
+      "reference_sha256": "5f306de494bd4bf09ce8b722b68bf05f2d4462b92470f5d09d1259f3eb7f0051"
+    },
+    {
+      "left_camera_sha256": "667956237bc2cdd14c3d335c9f170019a13313454e8e69ba92704b399c2a1f5e",
+      "right_camera_sha256": "6d3ea256958507d6ab56117c39e68d91c1c6d66c1ac6a4f311334e2decd3167e",
+      "candidates": 2,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/6ac6444729484724b4e28f9dfe7e1d4d.mcap",
+      "reference_sha256": "a6e0e6ce461278b5b1231047f23b2588cad415c717012cc52a7d5555dc0c8411"
+    },
+    {
+      "left_camera_sha256": "749cb3e06e88c458ceb79add098e9bd2013367271517ca08e832b8610d7f8b11",
+      "right_camera_sha256": "03c55204ab2cca5447c52a5d7f80a5becd539634adcf61f2d0f72e686db9bd06",
+      "candidates": 20,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/251d5c6e30eb4b0aa155c7a26c3206c5.mcap",
+      "reference_sha256": "21503d2a9405b16d0f723df642cb63d6335512f65cd42b89c3cc7e8b5b1ef684"
+    },
+    {
+      "left_camera_sha256": "811f6e8f842203c7b945374c4d242f4d9da405b5176f770d822875e8ffffb782",
+      "right_camera_sha256": "8e8fd06e82227a2945c4f63da9c2cc7f64b9dabd854e826030da5baf5e829678",
+      "candidates": 74,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/36a5ea276eaf4904bb63cd08033125a5.mcap",
+      "reference_sha256": "64fb4764424eb32a59e714e22c2ce8d298a5b6997b2056e4e94f97abeaf15a52"
+    },
+    {
+      "left_camera_sha256": "989f368359b4f786d299d0ab46e04cbf088589ab250824fde1c680b44a09129c",
+      "right_camera_sha256": "149efdbe6c2abb4f1792a5bc6e3802a105c4aa7a71e537a7f9e0568285c01fc2",
+      "candidates": 4,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/trash_cleanup/collect_trash/0016/05d807b7d47e4991a5e9b4f681a8af6b.mcap",
+      "reference_sha256": "cc8fe67f02389c151e9823390f249d8753199319b5d018cfaa9929a6209610ca"
+    },
+    {
+      "left_camera_sha256": "9b5122f8cec5f88fc95b3462691c805afcd90e79a56eb2dbc8ae519532674f38",
+      "right_camera_sha256": "49227827e1ffe19f16049e51089f521c2c39a93b6bbb2ef0b2da12983ee83799",
+      "candidates": 2,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0023/9067cbed3f6145eb8a3c2f2e7788dede.mcap",
+      "reference_sha256": "76fd94d6534fe2fbcb8fc27bdb32a04b3c68e75ee32793e290e9319de8a37ee2"
+    },
+    {
+      "left_camera_sha256": "9b5122f8cec5f88fc95b3462691c805afcd90e79a56eb2dbc8ae519532674f38",
+      "right_camera_sha256": "92f026e6f45e17e17d1fec408efb80d2901892281535ee8f9d0611f7acaaab0d",
+      "candidates": 3,
+      "reference_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/3f50f9e0850a4fab840ab101d4b2b17a.mcap",
+      "reference_sha256": "ffa04f1d8d956eed699cd0a23be895188f5f144444f609d1b252acc317ff5298"
+    },
+    {
+      "left_camera_sha256": "ad626efd880a62d4d08cb1225f89fff07ed7fd69521cbbec0456b7a9bead7cf0",
+      "right_camera_sha256": "d566c377f954cee3a9e3f1610d251222a2975c93cdc91e1f00ee3db92f677bcb",
+      "candidates": 80,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/5dd2b5a5e7c64e2fac27c08fa7451c08.mcap",
+      "reference_sha256": "8bdf50cfd31a96239fc3bda733eb47eeed8da450c2fe3afe3ff13b5d57f661a2"
+    },
+    {
+      "left_camera_sha256": "b18e06bc12199981960b002b22e659d01255137bdbf723b73247482ebacde1f1",
+      "right_camera_sha256": "65ddd5e4383a1c0e73de27d21e0da55354e1e889fd134e7a8dc6494b2e36beef",
+      "candidates": 72,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0023/3c5bf2c632d243c78b25afc2faa5da44.mcap",
+      "reference_sha256": "e1e7c30e20805969272f41a0cbb1554d4636da53d4e4b172b811f0d22b1308ea"
+    },
+    {
+      "left_camera_sha256": "b4173a624a8f52b0ccc8bda4e8152790a7acc1d6f44955e2eee0185cbf3f4b01",
+      "right_camera_sha256": "e2521499a2b0ad7ca8c4c33512505c8a80b9cc80d6e4ae6b0a4de11e22e01b82",
+      "candidates": 96,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/0e7d4263419347bba2a248cc90ad6062.mcap",
+      "reference_sha256": "51dba9f686325341683ececd5315258128fc3ddfb95542b2b327c40914a8aac9"
+    },
+    {
+      "left_camera_sha256": "c349c03779c0e84dbc4f8ff6ff1c4fb67e8a68edf2868b1b8eb3b73836a54084",
+      "right_camera_sha256": "149efdbe6c2abb4f1792a5bc6e3802a105c4aa7a71e537a7f9e0568285c01fc2",
+      "candidates": 18,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/trash_cleanup/collect_trash/0018/8ce2bdb1ea9940d983eed54dbb714c23.mcap",
+      "reference_sha256": "491bd1eac14151065518d4b4fd4871242ef31cebb5ac850baf975b88aa4df5b7"
+    },
+    {
+      "left_camera_sha256": "c484ee8eb12b675fad39c0df185b74744779df70d2901ae38f056950239d4a7a",
+      "right_camera_sha256": "e1391eb5077b67dbdccdd3ecfb53c6f375990458c96c184ac5807bbc5d0e60ab",
+      "candidates": 6,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/7e893abd5a19478e9da76bcc05e2a3f0.mcap",
+      "reference_sha256": "35073ac918a6a20a0d5bd69651a63f12f361d49e6289e38f922dde661c1a3a36"
+    },
+    {
+      "left_camera_sha256": "c717ca8dd494bfc93742304d391750dc39d6803b34030d4cb3597d84e5cd976a",
+      "right_camera_sha256": "8fe8d8179a025296d2ab730ced69e4c6bc39765c6e7b1777d4456e3ad3f63a0b",
+      "candidates": 1,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/trash_cleanup/collect_trash/0029/05499aea248c4c6ab150399cababdc74.mcap",
+      "reference_sha256": "07cde117510ece4fc52e2ee2f2bce5e3307ce3304fd2162970816733fde60543"
+    },
+    {
+      "left_camera_sha256": "ce8eef8d40911a3e37cc26585a5dde18a791402d7f76f6065b274e401aa2cb9b",
+      "right_camera_sha256": "8fe8d8179a025296d2ab730ced69e4c6bc39765c6e7b1777d4456e3ad3f63a0b",
+      "candidates": 120,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/01a3a76b0c194652941550a82997eeb0.mcap",
+      "reference_sha256": "24e01dfb32d20d6b6c6b85a0deb687a00dbe2e96ee82a7855b0d76ec13923ca1"
+    },
+    {
+      "left_camera_sha256": "d129a965b39e499abea927da9867afd5734d38125dfa8cf1a3f4d7a289780431",
+      "right_camera_sha256": "0e5ba8fe7673fe0fa9caf3f200b5a3c7be1963f8d1af6635c1a825757cb0fe29",
+      "candidates": 121,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/5207f6b898fd463e8fff2ef4bccf4b1f.mcap",
+      "reference_sha256": "aad2179146282028488eef1be93ab46623221b15869df8639aee9a4bc2f2f05f"
+    },
+    {
+      "left_camera_sha256": "d5d7df0c90d7f4c4923264cebfd514cda5829dc2f796fe1f308ceddff5790207",
+      "right_camera_sha256": "487748203ab14a06d2df85b0df321caed80cb6fa1b487a1f429bd79eabf6a9a5",
+      "candidates": 7,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/306123cdddd2423e9ad56f68f5f5735d.mcap",
+      "reference_sha256": "ccaf4940fd050e7d083bc83cfee1470345e980dc8a4c7aea3c0c191d23d5a74e"
+    },
+    {
+      "left_camera_sha256": "de0206b7c35a0918f7452ea65bb3464d4d1d6469792167d97ad96135021c6d72",
+      "right_camera_sha256": "8251ded8a1aeea1b2ac6afa6110842bda2552245eec3a130118161eb38a00e34",
+      "candidates": 1,
+      "reference_path": "[STAGE 3]/domestic_services/kitchen/trash_cleanup/collect_trash/0022/76df11a684fa47ed9303eb5b6fa58ebb.mcap",
+      "reference_sha256": "0ed3f90043bb6359d4b00a5634ad4869443640375ba553b8d5c854066f64acd4"
+    },
+    {
+      "left_camera_sha256": "e2521499a2b0ad7ca8c4c33512505c8a80b9cc80d6e4ae6b0a4de11e22e01b82",
+      "right_camera_sha256": "b4173a624a8f52b0ccc8bda4e8152790a7acc1d6f44955e2eee0185cbf3f4b01",
+      "candidates": 12,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/3671ae39073e431dad42aeb33babb3ca.mcap",
+      "reference_sha256": "24d246ff1daa7bfdb3eb5e6dc30806e2df7c8ad3f084a79916dfe7090ea1848d"
+    },
+    {
+      "left_camera_sha256": "f7346a86a71dce8f9c1ea7d23618f89c0c6b56aab3a1714fc4c99076c0c2d59b",
+      "right_camera_sha256": "6cc9f1b1d24f5f255e26d80a87fcd32dd3986095ae624c0582c396ebabd09484",
+      "candidates": 90,
+      "reference_path": "[STAGE 3]/domestic_services/bedroom/trash_cleanup/collect_trash/0003/a6db2f77df7447b2952d571517ba477d.mcap",
+      "reference_sha256": "2aee828033b276edd067efa64dd7602b9655b7dc9abf2fdd079243d74a4c706e"
+    }
+  ]
+}

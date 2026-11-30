@@ -1,0 +1,29 @@
+# 第一个实验：RealOmni 500 GB（8,713 个 MCAP + 2 个附带文件，60 个任务，每个任务约 143 个文件）
+# v0.2：小规模 SO-101 接口验证提前到阶段 0 到 2，500 GB 放在阶段 2 实测和续跑测试通过之后
+# v0.3：加四层验收配置和 SO-101 运动学配置，续跑验收补上“已发布未登记”一项
+id: exp001_realomni_500g
+source: configs/sources/realomni.yaml
+convert: configs/convert/default.yaml
+qc: configs/qc/thresholds.yaml
+reviews:
+  opening_constant: configs/reviews/realomni_opening_constant.yaml
+  # recording_exclusions: configs/reviews/<文件>.yaml   # 确认无法处理的录制：录制 ID 或相对 MCAP 路径 → 原因；处理出错的录制在排除或修好前会阻止放行
+data:
+  root: "RealOmni UMI data"            # 相对路径：从本文件所在目录逐级向上找，即项目目录下的原始数据；放在别处就改成绝对路径
+  manifest: realomni_manifest.csv      # stage 列：1 为最前面约 1 GB，2 为前约 10 GB，3 为其余
+  stages: {stage1: [1], stage2: [1, 2], stage3: [1, 2, 3]}   # 仅说明各阶段含哪些 stage 编号；实际选择用 --stages，运行目录会记住
+so101:                                 # 阶段 0 到 2 用的现有真机数据，先核对是否有腕部画面、特征与动作语义
+  dataset_root: null
+  robot: configs/robots/so101.yaml
+  check: [has_wrist_image, features, action_semantics, fk_tcp, ik_bridge, ik_residual, gripper_calibration]
+run_root: /Volumes/Determ_SSD/umi2robot_runs   # exFAT 外置盘：只能跑 extract/prepare；写库前改到 APFS 位置或用 --run 指定（见 README）
+training:                              # 阶段 0 定好后固定不变
+  policy: null
+  pretrained: null
+  batch_size: null
+  chunk_size: null
+  smoke_steps: 2000
+acceptance:
+  config: configs/acceptance/acc-0.1.yaml   # 四层验收，见 docs/ARCHITECTURE.md 第 9 节
+  resume:                              # 第 1 层的续跑验收项，阶段 3 前必须通过
+    [interrupt_before_finalize, crash_after_publish_before_register, config_change_invalidates, rerun_no_duplicate_episodes]

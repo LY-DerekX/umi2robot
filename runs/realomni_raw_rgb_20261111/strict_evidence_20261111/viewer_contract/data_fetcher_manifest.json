@@ -1,0 +1,161 @@
+{
+  "sources": {
+    "configer": {
+      "url": "https://monitor.genrobot.click/assets/configer-2706c997.js",
+      "local_path": "/tmp/ego_monitor_configer-2706c997.js",
+      "bytes": 222893,
+      "sha256": "805ad9d9e342ce816f04a035528aa9948ffc1e3d6d23055685b89b408ebbc0c1"
+    },
+    "local_worker": {
+      "url": "https://monitor.genrobot.click/assets/dataWorker_local-5ccaaece.js",
+      "local_path": "/tmp/ego_monitor_dataWorker_local-5ccaaece.js",
+      "bytes": 551087,
+      "sha256": "d7ed9cad1123dc7223dbd9d1ebb009b57b0a1dc7a4218c336ccfad5ff6034ac8"
+    },
+    "public_worker": {
+      "url": "https://monitor.genrobot.click/assets/dataWorker_public-1e2f730e.js",
+      "local_path": "/tmp/ego_monitor_dataWorker_public-1e2f730e.js",
+      "bytes": 550432,
+      "sha256": "86e71a6a426ca5fb8fdbf85d0e62b000f45980d1561a3b245c7b88c4dae600fe"
+    }
+  },
+  "sections": [
+    {
+      "id": "worker_receipt_unchanged",
+      "source": "configer",
+      "source_character_offset_start": 192264,
+      "source_character_offset_end": 194526,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/worker_receipt_unchanged.txt",
+      "excerpt_sha256": "020662f355774e41300f1e5af763bcd442b3d0cc5e85aa08d399ef8b435fb2d9"
+    },
+    {
+      "id": "set_data_store_unchanged",
+      "source": "configer",
+      "source_character_offset_start": 210582,
+      "source_character_offset_end": 212342,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/set_data_store_unchanged.txt",
+      "excerpt_sha256": "ac7c1e2fa323a9b8c4c557222d060ad49b0c4a03fafc8b0ce63719c8db30f5e3"
+    },
+    {
+      "id": "topic_lookup_unchanged",
+      "source": "configer",
+      "source_character_offset_start": 218868,
+      "source_character_offset_end": 219438,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/topic_lookup_unchanged.txt",
+      "excerpt_sha256": "073f2bd84bfb9166ccb24bbfd3cea625d69065cf7766ad5043a9968ea6ab7563"
+    },
+    {
+      "id": "local_worker_decode_post_unchanged",
+      "source": "local_worker",
+      "source_character_offset_start": 547662,
+      "source_character_offset_end": 548722,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/local_worker_decode_post_unchanged.txt",
+      "excerpt_sha256": "ec77f6b92b7f6688c795e9bad0fd321919b31931837ad524323be3032cc9defa"
+    },
+    {
+      "id": "local_worker_process_call_no_callback",
+      "source": "local_worker",
+      "source_character_offset_start": 549838,
+      "source_character_offset_end": 549964,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/local_worker_process_call_no_callback.txt",
+      "excerpt_sha256": "0764c21e2f9a98cb9092cff7c56798f3c559470175c5134f4ec02af9a1a20888"
+    },
+    {
+      "id": "local_worker_Vector3_decoder",
+      "source": "local_worker",
+      "source_character_offset_start": 90784,
+      "source_character_offset_end": 91204,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/local_worker_Vector3_decoder.txt",
+      "excerpt_sha256": "195b1cd657ba5f7acd5ace8d41ee8083e963de439fdddeb1972c0c03f4de3f93"
+    },
+    {
+      "id": "local_worker_Quaternion_decoder",
+      "source": "local_worker",
+      "source_character_offset_start": 101398,
+      "source_character_offset_end": 101850,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/local_worker_Quaternion_decoder.txt",
+      "excerpt_sha256": "a31e0159cdbe6ea119d6cf1f7b4bf60da3541abd11ffa8e048808bb76ee91f20"
+    },
+    {
+      "id": "local_worker_Pose_decoder",
+      "source": "local_worker",
+      "source_character_offset_start": 163819,
+      "source_character_offset_end": 164315,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/local_worker_Pose_decoder.txt",
+      "excerpt_sha256": "a22f9612f2e839e28b35d82f3a7d147edc1db44715cf8c4dffd07db884c925d7"
+    },
+    {
+      "id": "local_worker_RobotLinkInfo_decoder",
+      "source": "local_worker",
+      "source_character_offset_start": 343005,
+      "source_character_offset_end": 343454,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/local_worker_RobotLinkInfo_decoder.txt",
+      "excerpt_sha256": "dfe5947f83b78da4ca6d6612b1b27c92c7bbd14c270c71eac04b6b8f4b640b05"
+    },
+    {
+      "id": "local_worker_RobotInfo_decoder",
+      "source": "local_worker",
+      "source_character_offset_start": 381643,
+      "source_character_offset_end": 383229,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/local_worker_RobotInfo_decoder.txt",
+      "excerpt_sha256": "c5e6a6c202344e30fdb453d7f02530e1c07034736958fd046c3e11f8e3499322"
+    },
+    {
+      "id": "public_worker_decode_post_unchanged",
+      "source": "public_worker",
+      "source_character_offset_start": 547662,
+      "source_character_offset_end": 548722,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/public_worker_decode_post_unchanged.txt",
+      "excerpt_sha256": "ec77f6b92b7f6688c795e9bad0fd321919b31931837ad524323be3032cc9defa"
+    },
+    {
+      "id": "public_worker_process_call_no_callback",
+      "source": "public_worker",
+      "source_character_offset_start": 548722,
+      "source_character_offset_end": 548848,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/public_worker_process_call_no_callback.txt",
+      "excerpt_sha256": "0764c21e2f9a98cb9092cff7c56798f3c559470175c5134f4ec02af9a1a20888"
+    },
+    {
+      "id": "public_worker_Vector3_decoder",
+      "source": "public_worker",
+      "source_character_offset_start": 90784,
+      "source_character_offset_end": 91204,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/public_worker_Vector3_decoder.txt",
+      "excerpt_sha256": "195b1cd657ba5f7acd5ace8d41ee8083e963de439fdddeb1972c0c03f4de3f93"
+    },
+    {
+      "id": "public_worker_Quaternion_decoder",
+      "source": "public_worker",
+      "source_character_offset_start": 101398,
+      "source_character_offset_end": 101850,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/public_worker_Quaternion_decoder.txt",
+      "excerpt_sha256": "a31e0159cdbe6ea119d6cf1f7b4bf60da3541abd11ffa8e048808bb76ee91f20"
+    },
+    {
+      "id": "public_worker_Pose_decoder",
+      "source": "public_worker",
+      "source_character_offset_start": 163819,
+      "source_character_offset_end": 164315,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/public_worker_Pose_decoder.txt",
+      "excerpt_sha256": "a22f9612f2e839e28b35d82f3a7d147edc1db44715cf8c4dffd07db884c925d7"
+    },
+    {
+      "id": "public_worker_RobotLinkInfo_decoder",
+      "source": "public_worker",
+      "source_character_offset_start": 343005,
+      "source_character_offset_end": 343454,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/public_worker_RobotLinkInfo_decoder.txt",
+      "excerpt_sha256": "dfe5947f83b78da4ca6d6612b1b27c92c7bbd14c270c71eac04b6b8f4b640b05"
+    },
+    {
+      "id": "public_worker_RobotInfo_decoder",
+      "source": "public_worker",
+      "source_character_offset_start": 381643,
+      "source_character_offset_end": 383229,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/public_worker_RobotInfo_decoder.txt",
+      "excerpt_sha256": "c5e6a6c202344e30fdb453d7f02530e1c07034736958fd046c3e11f8e3499322"
+    }
+  ],
+  "conclusion": "Both public and local MCAP workers decode RobotInfo protobuf fields directly and post the decoded pb unchanged. DataFetcher stores the same pb object and returns it for topic lookups; it only computes a separate timeline timestamp. Vector3 decoder reads doubles with no position scale. This closes the raw-number to metre-labelled baseLink chart chain, separately linked to raw eef_pose by exact full-pass audit."
+}

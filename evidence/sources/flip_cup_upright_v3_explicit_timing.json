@@ -1,0 +1,966 @@
+{
+  "scope": "All 14 explicit V3 recording IDs whose calibration pairs occur in the frozen recovered-camera model, independent holdout and no fit to source labels",
+  "basis": "evidence/sources/realomni_v3_recovered_timing.json",
+  "estimators": {
+    "image": "scripts/estimate_image_latency.py compares KLT background angular speed with pose angular speed; delta = pose time minus recorded image time. Require recording camera_info, peak NCC >= 0.75, >=100 rotation estimates and peak inside +/-145ms.",
+    "width": "scripts/estimate_v3_aperture_latency.py compares image pad separation against magnetic encoder. Fit width-to-separation curves on stationary frames of each half and score moving frames of the other half. Accept both folds within 12 ms, at least 30 total evaluated moving frames, a pooled peak inside +/-135ms and improvement over near-zero lag (+1ms). Width shift = image-to-pose delta minus image-to-encoder lag.",
+    "family_summary": "Take median accepted per-hand relative shifts from the fit set, then round to whole milliseconds. Same estimate on left and right."
+  },
+  "expected_offsets_ns": {
+    "image.left": -33000000,
+    "image.right": -33000000,
+    "width.left": 12000000,
+    "width.right": 12000000
+  },
+  "measurements": [
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/12f0b74fefef4468a891c008d00e814a.mcap",
+      "sha256": "564f54af5f995399e1067ecc93bc732f76920e1046e692ec22153d0f0e21b73f",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -37.72632802285622,
+            "peak_ncc": 0.978754593902304,
+            "ncc_at_0": 0.959771774889921,
+            "frames_with_rotation": 419,
+            "pose_rate_hz": 29.999040030719016,
+            "omega_p90_deg_s": 42.35235866191639,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 420,
+            "detected": 348
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -30.622564279569954,
+            "peak_ncc": 0.9639770404395174,
+            "ncc_at_0": 0.9570503152060708,
+            "frames_with_rotation": 405,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 42.030264893794524,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 422,
+            "detected": 344,
+            "validation_counts": [
+              [
+                140,
+                17
+              ],
+              [
+                123,
+                16
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.09084599525531445,
+              0.16620455145294954
+            ],
+            "image_to_encoder_lag_ms": -1.0,
+            "moving_median_px_at_best": 12.190511767260418,
+            "moving_median_px_at_plus_1_ms": 12.650903383437893,
+            "moving_median_px_at_edges": [
+              55.90262194485322,
+              19.626851116440974
+            ],
+            "fold_lags_ms": [
+              145.0,
+              -77.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/159e29aaaba245d59362bdc9b1b432e5.mcap",
+      "sha256": "189454e6ce37376548386fa8017c32c56104869c0772472fd97b124b7dce16dd",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -30.732173043655497,
+            "peak_ncc": 0.9712868391448951,
+            "ncc_at_0": 0.9599973805434132,
+            "frames_with_rotation": 423,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 42.35133539394924,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 424,
+            "detected": 354
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -26.024074749945868,
+            "peak_ncc": 0.9556063351017747,
+            "ncc_at_0": 0.9505360449569311,
+            "frames_with_rotation": 413,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 40.54087312318249,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 425,
+            "detected": 349,
+            "validation_counts": [
+              [
+                147,
+                13
+              ],
+              [
+                145,
+                15
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.1424136512015366,
+              0.11172252497183877
+            ],
+            "image_to_encoder_lag_ms": -61.0,
+            "moving_median_px_at_best": 1.146713836821462,
+            "moving_median_px_at_plus_1_ms": 5.757195086587501,
+            "moving_median_px_at_edges": [
+              4.596897665322416,
+              18.238845148762955
+            ],
+            "fold_lags_ms": [
+              -33.0,
+              -63.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/3f50f9e0850a4fab840ab101d4b2b17a.mcap",
+      "sha256": "ffa04f1d8d956eed699cd0a23be895188f5f144444f609d1b252acc317ff5298",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -32.74659277694871,
+            "peak_ncc": 0.9704357606508275,
+            "ncc_at_0": 0.9573773476420326,
+            "frames_with_rotation": 480,
+            "pose_rate_hz": 29.998233703999507,
+            "omega_p90_deg_s": 33.06563450998976,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 481,
+            "detected": 432
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -37.23423800407679,
+            "peak_ncc": 0.7911027629477629,
+            "ncc_at_0": 0.7798277312240584,
+            "frames_with_rotation": 460,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 37.71563069499611,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 483,
+            "detected": 307
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/601f9c4bac734d62887077b1d794ed11.mcap",
+      "sha256": "69db552ee887736264eeadaacd5f841182ab63f4b9b4469e9faf4f6166a22f9d",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -32.54715960815346,
+            "peak_ncc": 0.9809198471129605,
+            "ncc_at_0": 0.9666914356065447,
+            "frames_with_rotation": 452,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 39.79300667643524,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 455,
+            "detected": 435,
+            "validation_counts": [
+              [
+                151,
+                17
+              ],
+              [
+                169,
+                17
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.3822251445976974,
+              0.7713935095000579
+            ],
+            "image_to_encoder_lag_ms": -85.0,
+            "moving_median_px_at_best": 3.7975974464295774,
+            "moving_median_px_at_plus_1_ms": 5.953600775991632,
+            "moving_median_px_at_edges": [
+              8.057351223172297,
+              11.759948976837421
+            ],
+            "fold_lags_ms": [
+              3.0,
+              -89.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -31.01776917312301,
+            "peak_ncc": 0.9557720206303821,
+            "ncc_at_0": 0.9409944124964228,
+            "frames_with_rotation": 455,
+            "pose_rate_hz": 29.998233703999507,
+            "omega_p90_deg_s": 34.84100030198958,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 456,
+            "detected": 324
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/65fa914967434738a43b616ecd3d46ef.mcap",
+      "sha256": "63ccda8483a2db4cb4e421bb990ca1d2138e24dc3bf410903fef2b9be3f6503b",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -33.34402324538798,
+            "peak_ncc": 0.9693258072778719,
+            "ncc_at_0": 0.951872007269258,
+            "frames_with_rotation": 458,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 37.03173400731619,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 460,
+            "detected": 377
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -26.53323513153554,
+            "peak_ncc": 0.9615963290036696,
+            "ncc_at_0": 0.9537719141282774,
+            "frames_with_rotation": 442,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 40.18926517192783,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 461,
+            "detected": 336,
+            "validation_counts": [
+              [
+                142,
+                14
+              ],
+              [
+                145,
+                17
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.13616219077599112,
+              0.3367318079812094
+            ],
+            "image_to_encoder_lag_ms": -73.0,
+            "moving_median_px_at_best": 2.1924914993181233,
+            "moving_median_px_at_plus_1_ms": 9.644085918325345,
+            "moving_median_px_at_edges": [
+              10.711173312923535,
+              22.133248021606192
+            ],
+            "fold_lags_ms": [
+              145.0,
+              -73.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/90ff696baf0a4d4f85d2e0bec6b3ba91.mcap",
+      "sha256": "190ee29baecfab938171087b8d73618c4c4540267c0081cebc157c670707566f",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -33.85488933188355,
+            "peak_ncc": 0.9793282402475979,
+            "ncc_at_0": 0.9679929872164161,
+            "frames_with_rotation": 420,
+            "pose_rate_hz": 29.999040030719016,
+            "omega_p90_deg_s": 44.056048944779896,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 424,
+            "detected": 362,
+            "validation_counts": [
+              [
+                121,
+                12
+              ],
+              [
+                143,
+                15
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.18694599726526917,
+              0.2091069791689364
+            ],
+            "image_to_encoder_lag_ms": -47.0,
+            "moving_median_px_at_best": 0.8496219086006249,
+            "moving_median_px_at_plus_1_ms": 4.99181272079457,
+            "moving_median_px_at_edges": [
+              5.91823044530517,
+              9.089653394671558
+            ],
+            "fold_lags_ms": [
+              145.0,
+              -47.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -23.07888593550392,
+            "peak_ncc": 0.9603701450475651,
+            "ncc_at_0": 0.9553122819446097,
+            "frames_with_rotation": 424,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 26.047782873363513,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 426,
+            "detected": 334
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/91a67243aceb4182aad19d784e4925c8.mcap",
+      "sha256": "d6a1782c09c1d174f5b5f816842038d7838638cdc729417273f4df980ee0d55b",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -26.391996333066032,
+            "peak_ncc": 0.9751052244058194,
+            "ncc_at_0": 0.9689735648191337,
+            "frames_with_rotation": 445,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 33.77317669884399,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 446,
+            "detected": 420
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -29.738346737162228,
+            "peak_ncc": 0.8813365764779264,
+            "ncc_at_0": 0.8753174698413757,
+            "frames_with_rotation": 415,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 35.95168366512555,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 446,
+            "detected": 389,
+            "validation_counts": [
+              [
+                159,
+                15
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.2473981297107457
+            ],
+            "image_to_encoder_lag_ms": -23.0,
+            "moving_median_px_at_best": 0.8582486018216571,
+            "moving_median_px_at_plus_1_ms": 1.4060519396045663,
+            "moving_median_px_at_edges": [
+              4.719223353662144,
+              7.755577950474617
+            ],
+            "fold_lags_ms": [
+              -23.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/9ecd228d58354bcabd76055ff721114e.mcap",
+      "sha256": "6b037ad2d1c3419eb7fbb71d05de412d9af4f5caa0817490e43fdd25fde6aff8",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -34.82944255606908,
+            "peak_ncc": 0.9697062473076695,
+            "ncc_at_0": 0.9517313350358755,
+            "frames_with_rotation": 457,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 37.87179505111393,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 458,
+            "detected": 416
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -28.36076394023534,
+            "peak_ncc": 0.9505308402829856,
+            "ncc_at_0": 0.94621117335356,
+            "frames_with_rotation": 398,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 49.32586502683257,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 457,
+            "detected": 372
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/c14b25135fed464b91673146d32c1468.mcap",
+      "sha256": "d78a11e850b0c15f3b315f762092eae6b4843ea5c24adf533fa8bfee3ae2f7b6",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -35.59780835708663,
+            "peak_ncc": 0.9724425927922229,
+            "ncc_at_0": 0.954557522327176,
+            "frames_with_rotation": 452,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 34.3908195601131,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 453,
+            "detected": 305
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -22.896318024965147,
+            "peak_ncc": 0.5049645527887882,
+            "ncc_at_0": 0.49888074703158675,
+            "frames_with_rotation": 436,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 56.70564492927894,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 453,
+            "detected": 151
+          },
+          "include_image_estimate": false,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/c47411d1940244d1bf807f7fb02efc1d.mcap",
+      "sha256": "872e1d50db72aff930d8009c3512aa065ae5e86c17a8dd558d47441e6cf31a02",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -33.589169056065245,
+            "peak_ncc": 0.9737923518160899,
+            "ncc_at_0": 0.9576763722286336,
+            "frames_with_rotation": 420,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 42.22523897459963,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 421,
+            "detected": 395
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -21.48549436447854,
+            "peak_ncc": 0.9678407752792209,
+            "ncc_at_0": 0.9648298605480831,
+            "frames_with_rotation": 410,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 41.16683918377564,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 423,
+            "detected": 351,
+            "validation_counts": [
+              [
+                141,
+                15
+              ],
+              [
+                159,
+                14
+              ]
+            ],
+            "stationary_fit_median_px": [
+              3.1842213145638993,
+              0.3345891275158692
+            ],
+            "image_to_encoder_lag_ms": -37.0,
+            "moving_median_px_at_best": 2.0554381398223285,
+            "moving_median_px_at_plus_1_ms": 6.820845081121206,
+            "moving_median_px_at_edges": [
+              5.807818526927733,
+              17.75414466019626
+            ],
+            "fold_lags_ms": [
+              -23.0,
+              -145.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/e333acf6b55741469cd1b9bbe63bedb0.mcap",
+      "sha256": "15b3eadc523d0a6b443965e22f67fab82fe4c94994a47a8825f57bb0585980cf",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -32.69193677471083,
+            "peak_ncc": 0.9649768328509598,
+            "ncc_at_0": 0.9543467960211001,
+            "frames_with_rotation": 426,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 43.513156676164776,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 428,
+            "detected": 405,
+            "validation_counts": [
+              [
+                180,
+                21
+              ],
+              [
+                150,
+                15
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.5887379258947618,
+              0.2145540795074652
+            ],
+            "image_to_encoder_lag_ms": -57.0,
+            "moving_median_px_at_best": 2.145152464601807,
+            "moving_median_px_at_plus_1_ms": 7.032259810681012,
+            "moving_median_px_at_edges": [
+              6.732926113239202,
+              15.185505020485614
+            ],
+            "fold_lags_ms": [
+              -47.0,
+              -65.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -21.64714031255531,
+            "peak_ncc": 0.9604582277452836,
+            "ncc_at_0": 0.9554444456757827,
+            "frames_with_rotation": 427,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 32.56417690105747,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 428,
+            "detected": 348
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/e751b4483b7a4644957182aeba87feb7.mcap",
+      "sha256": "dafd1447c9ebb88abea000a51dc0ca6d26be80eb2f16d8bed5f03fd315e67a7b",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -33.60729663198066,
+            "peak_ncc": 0.9650414489475175,
+            "ncc_at_0": 0.9496390508568163,
+            "frames_with_rotation": 450,
+            "pose_rate_hz": 29.999040030719016,
+            "omega_p90_deg_s": 42.89219164517804,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 452,
+            "detected": 420,
+            "validation_counts": [
+              [
+                167,
+                18
+              ],
+              [
+                130,
+                15
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.2560176267412828,
+              0.13438817964453165
+            ],
+            "image_to_encoder_lag_ms": -55.0,
+            "moving_median_px_at_best": 2.140758659647048,
+            "moving_median_px_at_plus_1_ms": 6.365605875196422,
+            "moving_median_px_at_edges": [
+              3.9047627815207733,
+              14.334728985766162
+            ],
+            "fold_lags_ms": [
+              -99.0,
+              -51.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -8.477136568718272,
+            "peak_ncc": 0.9643149511850573,
+            "ncc_at_0": 0.9635161475485219,
+            "frames_with_rotation": 452,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 34.16484244655407,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 454,
+            "detected": 370
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/f2f5d46aea2b45d2b69af5f46826efe6.mcap",
+      "sha256": "506b6df947bb2c475ea38d58844befee279df599720ab8a5b4ea01e65bcf48e9",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -29.461855297978055,
+            "peak_ncc": 0.9446285961577283,
+            "ncc_at_0": 0.9260040772451641,
+            "frames_with_rotation": 435,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 41.78607766497645,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 438,
+            "detected": 366
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -36.56062876717742,
+            "peak_ncc": 0.9651777733935667,
+            "ncc_at_0": 0.9453651101969036,
+            "frames_with_rotation": 432,
+            "pose_rate_hz": 29.999040030719016,
+            "omega_p90_deg_s": 39.093813387318505,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 440,
+            "detected": 393
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/f5262c7b48fb4360ab968bc085a04213.mcap",
+      "sha256": "74fbd27508836dca565e890296d5220af62dc83278127b2091fd759219f7c306",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -27.35952649038446,
+            "peak_ncc": 0.9726359643094855,
+            "ncc_at_0": 0.9650986434460862,
+            "frames_with_rotation": 480,
+            "pose_rate_hz": 29.9985792672859,
+            "omega_p90_deg_s": 38.14478262517418,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 482,
+            "detected": 364
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -64.60694098307147,
+            "peak_ncc": 0.8703794272337533,
+            "ncc_at_0": 0.8454202782760059,
+            "frames_with_rotation": 429,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 47.713203395560335,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 481,
+            "detected": 438,
+            "validation_counts": [
+              [
+                127,
+                15
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.1131542727367787
+            ],
+            "image_to_encoder_lag_ms": -91.0,
+            "moving_median_px_at_best": 0.8508199473088496,
+            "moving_median_px_at_plus_1_ms": 5.092134452700407,
+            "moving_median_px_at_edges": [
+              1.2778384152836963,
+              13.404351807059612
+            ],
+            "fold_lags_ms": [
+              -91.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    }
+  ],
+  "summary": {
+    "robot0_image": {
+      "accepted_hands": 14,
+      "median_ms": -33.045308011168345,
+      "range_ms": [
+        -37.72632802285622,
+        -26.391996333066032
+      ]
+    },
+    "robot0_width": {
+      "accepted_hands": 0,
+      "median_ms": null,
+      "range_ms": null
+    },
+    "robot1_image": {
+      "accepted_hands": 13,
+      "median_ms": -28.36076394023534,
+      "range_ms": [
+        -64.60694098307147,
+        -8.477136568718272
+      ]
+    },
+    "robot1_width": {
+      "accepted_hands": 0,
+      "median_ms": null,
+      "range_ms": null
+    },
+    "pooled_image": {
+      "accepted_hands": 27,
+      "median_ms": -31.01776917312301,
+      "range_ms": [
+        -64.60694098307147,
+        -8.477136568718272
+      ]
+    },
+    "pooled_width": {
+      "accepted_hands": 0,
+      "median_ms": null,
+      "range_ms": null
+    }
+  },
+  "existing_independent_width_reference_per_camera_pair": [
+    {
+      "camera_pair": [
+        "d129a965b39e499abea927da9867afd5734d38125dfa8cf1a3f4d7a289780431",
+        "0e5ba8fe7673fe0fa9caf3f200b5a3c7be1963f8d1af6635c1a825757cb0fe29"
+      ],
+      "source_path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_pant/0024/37a6a3ae669f4190ac5b3b8d975d60e4.mcap",
+      "measurements": {
+        "robot0": {
+          "include": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "include": true,
+          "width_to_pose_ms": 12.117230858586758
+        }
+      }
+    },
+    {
+      "camera_pair": [
+        "9b5122f8cec5f88fc95b3462691c805afcd90e79a56eb2dbc8ae519532674f38",
+        "49227827e1ffe19f16049e51089f521c2c39a93b6bbb2ef0b2da12983ee83799"
+      ],
+      "source_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/0d58b6d67e5b47f4add47dfb84569ee9.mcap",
+      "measurements": {
+        "robot0": {
+          "include": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "include": true,
+          "width_to_pose_ms": 13.25464076278524
+        }
+      }
+    },
+    {
+      "camera_pair": [
+        "9b5122f8cec5f88fc95b3462691c805afcd90e79a56eb2dbc8ae519532674f38",
+        "92f026e6f45e17e17d1fec408efb80d2901892281535ee8f9d0611f7acaaab0d"
+      ],
+      "source_path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/c99460e046c6468887fc0c72f7897053.mcap",
+      "measurements": {
+        "robot0": {
+          "include": true,
+          "width_to_pose_ms": 9.545105013085866
+        },
+        "robot1": {
+          "include": true,
+          "width_to_pose_ms": 8.792133231528318
+        }
+      }
+    }
+  ],
+  "limitations": "Right-wrist time fits have outliers. No new recording-level width lag passes the existing held-out moving-frame checks. Width offsets remain group estimates from prior evidence (all three baseline camera groups include an accepted width measurement)."
+}

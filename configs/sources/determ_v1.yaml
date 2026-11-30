@@ -1,0 +1,43 @@
+# 自研 MCAP 契约模板：替换话题/字段并补证据；未知单位、标定与时钟保持 hold。
+# 位姿输入必须是上游已计算的标记位姿；本适配器不从图像自动估计 AprilTag 位姿。
+name: determ
+adapter_version: determ-mapped-v1
+device_version: unknown
+session: {gap_s: 1800}
+timestamp:
+  field: header.timestamp
+  unit: unknown
+  semantics: unknown
+  clock: unknown
+  verified: false
+  basis: ""
+reference_clock: null
+clocks: {}
+camera: {model: unknown, K: null, unresolved: true}
+tcp_model: {}                           # 位姿参考点 → TCP 的版本化模型，不能把未知模型当作单位阵
+streams:
+  pose.right:
+    kind: pose
+    topic: /REPLACE/marker_pose
+    position_fields: [pose.position.x, pose.position.y, pose.position.z]
+    quaternion_fields: [pose.orientation.x, pose.orientation.y, pose.orientation.z, pose.orientation.w]
+    valid_field: tracked               # 必须改为实际跟踪有效字段；不存在的字段不能判为有效
+    valid_values: [true]
+    unit: unknown
+    reference: unknown
+    frame: unknown
+  width.right:
+    kind: signal
+    topic: /REPLACE/gripper_encoder
+    value_field: value
+    unit: unknown                      # 线性标定 scale/offset；非线性标定须在上游生成已标定米值
+    scale: 1.0
+    offset: 0.0
+    names: [gripper.width]
+  image.right:
+    kind: image
+    topic: /REPLACE/wrist_image
+    data_field: data
+    codec: h264                         # 改为真实编码格式
+    packetization: access_unit          # 每消息须完整访问单元；不猜分片 PTS/DTS
+# 数据清单还须提供 task、chunk 等可复核会话分组字段，或已验证 device_id + unix 时钟。

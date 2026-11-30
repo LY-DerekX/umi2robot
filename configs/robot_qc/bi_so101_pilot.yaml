@@ -1,0 +1,31 @@
+# Offline model screen for released RealOmni V4 episodes; q is the motor reading in degrees.
+robot_config: ../robots/bi_so101.yaml
+anchor_basis: >
+  Both arms use the five measured joint readings from DerekLX/lerobot_tableclean,
+  episode 0 frame 0, observation.state[0:5]. This single-arm example defines a
+  hypothetical independent start for each arm. The opening is the first UMI observation.
+anchor_source_parquet_sha256: 4550f8750af2671beb76184ae7918b66108f855f5436bf75c9ad54fe462d5954
+joint_order: [shoulder_pan, shoulder_lift, elbow_flex, wrist_flex, wrist_roll]
+joint_units: degrees
+start_q:
+  left: &demo_start [-13.406593322753906, -84.96703338623047, 88.83516693115234, 52.0, -7.4285712242126465]
+  right: *demo_start
+tcp_comparison:
+  source_model_fingerprint: b5333206f8ed3e5e2b2e
+  target_model_fingerprints: [8a6f13a1acbfa3001302041e0915a66ebd3d318b5238c0384027475a018478bf]
+  basis_file: ../../evidence/sources/so101_tcp_axes.json
+  scope: >
+    Both nominal frames use pad midpoints, x towards the tips and y across the aperture.
+    The V4 contact-area centroid and SO-101 fixed-pad station have not been physically
+    matched. The second arm also borrows the first arm's joint and jaw calibration.
+# Gripper motion proxy, from acc-v4-family-approx-0.1.yaml; not a contact sensor.
+event_rate_min_mps: 0.05
+# Optional per-hand limits (scalar or joint vector, reading units/step and units/s).
+# Without overrides the arm's execution limits, when present, are used.
+joint_limits: {}
+# Measured per arm, in its base frame: normal (unit upward), offset_m, clearance_m.
+table_planes: {}
+# File produced by save_base_calibration for the actual two-arm setup.
+base_calibration_file: null
+max_base_rms_m: null
+clearance_m: null

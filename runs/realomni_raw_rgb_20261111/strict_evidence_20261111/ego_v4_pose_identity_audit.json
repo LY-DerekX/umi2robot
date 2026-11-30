@@ -1,0 +1,95 @@
+{
+  "schema_version": "v4-pose-source-chain-1",
+  "method": "Full MCAP pass over both RobotInfo and PoseInFrame topics; exact header-nanosecond joins; raw xyz/xyzw values compared without scaling, normalization, or interpolation.",
+  "scope": "Only explicit V4 recordings selected from the existing pilot readiness report; no hardware accuracy or physical synchronization certification.",
+  "records": [
+    {
+      "recording_id": "3b25dc72634f9ee1be72",
+      "relative_path": "[STAGE 3]/domestic_services/living_room/jewelry_organization/organize_jewelry/0001/d984ac0759394828bb8ab835a5d1a4d5.mcap",
+      "source_bytes": 40637301,
+      "hands": {
+        "left": {
+          "base_messages": 1063,
+          "pose_messages": 1063,
+          "base_duplicate_header_timestamps": 0,
+          "pose_duplicate_header_timestamps": 0,
+          "matched_header_timestamps": 1063,
+          "base_coverage": 1.0,
+          "pose_coverage": 1.0,
+          "base_only_timestamp_count": 0,
+          "pose_only_timestamp_count": 0,
+          "finite_all_components": true,
+          "exact_xyz_rows": 1063,
+          "exact_xyzw_rows": 1063,
+          "max_abs_xyz_difference": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_abs_xyzw_difference": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_quaternion_norm_error": 6.699707755242201e-07,
+          "base_header_equals_log": 1063,
+          "pose_header_equals_log": 1063,
+          "robot_names": {
+            "das_gripper_v4": 1063
+          },
+          "baselink_types": {
+            "0": 1063
+          },
+          "base_frame_ids": {
+            "robot_info": 1063
+          },
+          "pose_frame_ids": {
+            "world": 1063
+          }
+        },
+        "right": {
+          "base_messages": 1063,
+          "pose_messages": 1063,
+          "base_duplicate_header_timestamps": 0,
+          "pose_duplicate_header_timestamps": 0,
+          "matched_header_timestamps": 1063,
+          "base_coverage": 1.0,
+          "pose_coverage": 1.0,
+          "base_only_timestamp_count": 0,
+          "pose_only_timestamp_count": 0,
+          "finite_all_components": true,
+          "exact_xyz_rows": 1063,
+          "exact_xyzw_rows": 1063,
+          "max_abs_xyz_difference": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_abs_xyzw_difference": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_quaternion_norm_error": 7.225667609800368e-07,
+          "base_header_equals_log": 1063,
+          "pose_header_equals_log": 1063,
+          "robot_names": {
+            "das_gripper_v4": 1063
+          },
+          "baselink_types": {
+            "0": 1063
+          },
+          "base_frame_ids": {
+            "robot_info": 1063
+          },
+          "pose_frame_ids": {
+            "world": 1063
+          }
+        }
+      },
+      "source_sha256": "da89529b13f18a6a5af75ebed509d132089bc0c17f6d18528b9912ac8be4c311"
+    }
+  ]
+}

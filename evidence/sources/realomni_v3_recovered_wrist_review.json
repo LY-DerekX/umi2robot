@@ -1,0 +1,3939 @@
+{
+  "geometry": "evidence/sources/realomni_v3_recovered_geometry.json",
+  "camera_groups": "evidence/sources/realomni_v3_recovered_camera_groups.json",
+  "opening_issues": "evidence/sources/realomni_v3_recovered_opening.json",
+  "projection_check": "evidence/sources/realomni_v3_right_projection_check.json",
+  "additional_geometry_exclusions": [],
+  "scope": "18 primary recordings split by wrist plus recording-level follow-up on calibration groups with ambiguous one-wrist reprojection. Seven right-wrist follow-ups are in the separate projection check.",
+  "primary_split": [
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/5207f6b898fd463e8fff2ef4bccf4b1f.mcap",
+      "group": "known_fit",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 900,
+          "sampled_frames": 53,
+          "visible_stable_pairs": 14,
+          "gyro_to_cad_axes_difference_deg": 0.33424538741213516,
+          "pad_observations": 28,
+          "width_range_m": [
+            0.031241675838828087,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 1.7118274267418645,
+          "p90_error_at_400px": 37.24952273937204
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 901,
+          "sampled_frames": 53,
+          "visible_stable_pairs": 13,
+          "gyro_to_cad_axes_difference_deg": 0.3586161230789498,
+          "pad_observations": 26,
+          "width_range_m": [
+            0.023613879457116127,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 2.3617689882353594,
+          "p90_error_at_400px": 38.56346169578922
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/01a3a76b0c194652941550a82997eeb0.mcap",
+      "group": "known_fit",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1101,
+          "sampled_frames": 65,
+          "visible_stable_pairs": 28,
+          "gyro_to_cad_axes_difference_deg": 0.14078467614928822,
+          "pad_observations": 56,
+          "width_range_m": [
+            0.03435201570391655,
+            0.0567464642226696
+          ],
+          "median_error_at_400px": 1.0539070144893135,
+          "p90_error_at_400px": 2.8466738412629793
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1101,
+          "sampled_frames": 65,
+          "visible_stable_pairs": 9,
+          "gyro_to_cad_axes_difference_deg": 0.32982480846061746,
+          "pad_observations": 18,
+          "width_range_m": [
+            0.03656089749079056,
+            0.05820055678486824
+          ],
+          "median_error_at_400px": 1.7053201383537742,
+          "p90_error_at_400px": 2.9552832984296935
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/0e7d4263419347bba2a248cc90ad6062.mcap",
+      "group": "known_fit",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1340,
+          "sampled_frames": 79,
+          "visible_stable_pairs": 10,
+          "gyro_to_cad_axes_difference_deg": 0.40207939843243456,
+          "pad_observations": 20,
+          "width_range_m": [
+            0.10300199687480927,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 8.2370712427555,
+          "p90_error_at_400px": 33.594812987338855,
+          "gray_outline_check": {
+            "visible_pad_outlines": 158,
+            "median_outline_mean_distance_px": 2.9228515625,
+            "control_minus12_px": 3.041015625,
+            "control_plus12_px": 2.7607421875
+          }
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1342,
+          "sampled_frames": 79,
+          "visible_stable_pairs": 7,
+          "gyro_to_cad_axes_difference_deg": 0.45964705292514324,
+          "pad_observations": 14,
+          "width_range_m": [
+            0.03317873179912567,
+            0.10202547749190789
+          ],
+          "median_error_at_400px": 3.3162628245930543,
+          "p90_error_at_400px": 28.962519457651723,
+          "gray_outline_check": {
+            "visible_pad_outlines": 104,
+            "median_outline_mean_distance_px": 1.646484375,
+            "control_minus12_px": 2.1552734375,
+            "control_plus12_px": 2.224609375
+          }
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/trash_cleanup/collect_trash/0003/a6db2f77df7447b2952d571517ba477d.mcap",
+      "group": "known_fit",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1392,
+          "sampled_frames": 82,
+          "visible_stable_pairs": 0,
+          "gyro_to_cad_axes_difference_deg": 0.061628604230957174,
+          "pad_observations": 0,
+          "gray_outline_check": {
+            "visible_pad_outlines": 56,
+            "median_outline_mean_distance_px": 0.84033203125,
+            "control_minus12_px": 2.3544921875,
+            "control_plus12_px": 2.3349609375
+          }
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1395,
+          "sampled_frames": 83,
+          "visible_stable_pairs": 15,
+          "gyro_to_cad_axes_difference_deg": 0.3484754659551157,
+          "pad_observations": 30,
+          "width_range_m": [
+            0.04595219170834209,
+            0.1027422517859321
+          ],
+          "median_error_at_400px": 1.7647787967331507,
+          "p90_error_at_400px": 4.66828520578714,
+          "gray_outline_check": {
+            "visible_pad_outlines": 86,
+            "median_outline_mean_distance_px": 1.46240234375,
+            "control_minus12_px": 1.75390625,
+            "control_plus12_px": 1.62548828125
+          }
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/5dd2b5a5e7c64e2fac27c08fa7451c08.mcap",
+      "group": "known_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1365,
+          "sampled_frames": 81,
+          "visible_stable_pairs": 45,
+          "gyro_to_cad_axes_difference_deg": 0.499025248991295,
+          "pad_observations": 90,
+          "width_range_m": [
+            0.016461223363876343,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 5.541397365576122,
+          "p90_error_at_400px": 11.713740904273934,
+          "gray_outline_check": {
+            "visible_pad_outlines": 78,
+            "median_outline_mean_distance_px": 1.2998046875,
+            "control_minus12_px": 2.3037109375,
+            "control_plus12_px": 2.7451171875
+          }
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1366,
+          "sampled_frames": 81,
+          "visible_stable_pairs": 3,
+          "gyro_to_cad_axes_difference_deg": 0.7207178431439486,
+          "pad_observations": 6,
+          "width_range_m": [
+            0.05928167328238487,
+            0.08901528334635408
+          ],
+          "median_error_at_400px": 5.23611534976847,
+          "p90_error_at_400px": 26.50480562059037,
+          "gray_outline_check": {
+            "visible_pad_outlines": 82,
+            "median_outline_mean_distance_px": 1.42724609375,
+            "control_minus12_px": 2.3720703125,
+            "control_plus12_px": 2.5302734375
+          }
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/36a5ea276eaf4904bb63cd08033125a5.mcap",
+      "group": "known_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1267,
+          "sampled_frames": 75,
+          "visible_stable_pairs": 25,
+          "gyro_to_cad_axes_difference_deg": 0.22837175475413232,
+          "pad_observations": 50,
+          "width_range_m": [
+            0.039957907998892074,
+            0.08281272593386531
+          ],
+          "median_error_at_400px": 2.8902769994808857,
+          "p90_error_at_400px": 4.796361152196453,
+          "gray_outline_check": {
+            "visible_pad_outlines": 88,
+            "median_outline_mean_distance_px": 0.8515625,
+            "control_minus12_px": 2.5927734375,
+            "control_plus12_px": 2.2431640625
+          }
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1268,
+          "sampled_frames": 75,
+          "visible_stable_pairs": 2,
+          "gyro_to_cad_axes_difference_deg": 0.47109567678964714,
+          "pad_observations": 4,
+          "width_range_m": [
+            0.0496270930682048,
+            0.0929023350488275
+          ],
+          "median_error_at_400px": 2.663972321181121,
+          "p90_error_at_400px": 3.351122043984107,
+          "gray_outline_check": {
+            "visible_pad_outlines": 58,
+            "median_outline_mean_distance_px": 0.80126953125,
+            "control_minus12_px": 2.3671875,
+            "control_plus12_px": 2.431640625
+          }
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0023/3c5bf2c632d243c78b25afc2faa5da44.mcap",
+      "group": "known_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1345,
+          "sampled_frames": 80,
+          "visible_stable_pairs": 32,
+          "gyro_to_cad_axes_difference_deg": 0.30896619197901704,
+          "pad_observations": 64,
+          "width_range_m": [
+            0.05549360867967729,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 3.1826897564202525,
+          "p90_error_at_400px": 4.616502772089084
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1346,
+          "sampled_frames": 80,
+          "visible_stable_pairs": 30,
+          "gyro_to_cad_axes_difference_deg": 0.1348751596978291,
+          "pad_observations": 60,
+          "width_range_m": [
+            0.0319304164569547,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 5.530400189065324,
+          "p90_error_at_400px": 14.480091480516114
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/Folding_Clothes_and_Zipper_Operations/fold_and_store_clothes/00004/00884.mcap",
+      "group": "recovered_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1675,
+          "sampled_frames": 99,
+          "visible_stable_pairs": 7,
+          "gyro_to_cad_axes_difference_deg": 0.03510766594088498,
+          "pad_observations": 14,
+          "width_range_m": [
+            0.017298568040132523,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 9.656881985910267,
+          "p90_error_at_400px": 17.334016376690023,
+          "gray_outline_check": {
+            "visible_pad_outlines": 82,
+            "median_outline_mean_distance_px": 1.13427734375,
+            "control_minus12_px": 2.2353515625,
+            "control_plus12_px": 2.3984375
+          }
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1675,
+          "sampled_frames": 99,
+          "visible_stable_pairs": 11,
+          "gyro_to_cad_axes_difference_deg": 0.33725393703477363,
+          "pad_observations": 22,
+          "width_range_m": [
+            0.012826412605376527,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 12.462264940440352,
+          "p90_error_at_400px": 25.930209013107046,
+          "gray_outline_check": {
+            "visible_pad_outlines": 100,
+            "median_outline_mean_distance_px": 1.41357421875,
+            "control_minus12_px": 1.8251953125,
+            "control_plus12_px": 1.76708984375
+          }
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/Folding_Clothes_and_Zipper_Operations/fold_and_store_clothes/00018/00325.mcap",
+      "group": "recovered_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1771,
+          "sampled_frames": 105,
+          "visible_stable_pairs": 15,
+          "gyro_to_cad_axes_difference_deg": 0.32147091394027827,
+          "pad_observations": 30,
+          "width_range_m": [
+            0.03671148256925425,
+            0.07910477784622305
+          ],
+          "median_error_at_400px": 3.209375399882311,
+          "p90_error_at_400px": 35.99594230874791
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1771,
+          "sampled_frames": 105,
+          "visible_stable_pairs": 15,
+          "gyro_to_cad_axes_difference_deg": 0.1357871366630146,
+          "pad_observations": 30,
+          "width_range_m": [
+            0.01788689175632691,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 5.004391911747157,
+          "p90_error_at_400px": 12.72558168717509
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/Folding_Clothes_and_Zipper_Operations/fold_and_store_clothes/00018/00426.mcap",
+      "group": "recovered_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1678,
+          "sampled_frames": 99,
+          "visible_stable_pairs": 12,
+          "gyro_to_cad_axes_difference_deg": 0.10948737051364536,
+          "pad_observations": 24,
+          "width_range_m": [
+            0.009860122561928426,
+            0.06625150853245887
+          ],
+          "median_error_at_400px": 5.090070209218533,
+          "p90_error_at_400px": 12.26623912121871
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1678,
+          "sampled_frames": 99,
+          "visible_stable_pairs": 27,
+          "gyro_to_cad_axes_difference_deg": 0.2397185136835511,
+          "pad_observations": 54,
+          "width_range_m": [
+            0.04031545668840408,
+            0.07970006346373401
+          ],
+          "median_error_at_400px": 4.683791839390022,
+          "p90_error_at_400px": 16.665225106605696
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/Organize_Clutter/desktop_object_sorting/00002/01239.mcap",
+      "group": "recovered_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1878,
+          "sampled_frames": 111,
+          "visible_stable_pairs": 54,
+          "gyro_to_cad_axes_difference_deg": 0.19001724747175638,
+          "pad_observations": 108,
+          "width_range_m": [
+            0.010131860348995547,
+            0.10204125940799713
+          ],
+          "median_error_at_400px": 3.419490846081455,
+          "p90_error_at_400px": 10.499211259293743
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1874,
+          "sampled_frames": 111,
+          "visible_stable_pairs": 40,
+          "gyro_to_cad_axes_difference_deg": 0.18939827258444433,
+          "pad_observations": 80,
+          "width_range_m": [
+            0.011425233999679884,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 4.908426273702846,
+          "p90_error_at_400px": 13.816206827666539
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/organization/organize_plates_and_bowls/0002/bfd5b3bd71a846048fb9292ec8d46545.mcap",
+      "group": "recovered_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1652,
+          "sampled_frames": 98,
+          "visible_stable_pairs": 10,
+          "gyro_to_cad_axes_difference_deg": 0.1429345673648869,
+          "pad_observations": 20,
+          "width_range_m": [
+            0.01785352687155363,
+            0.06778133383848356
+          ],
+          "median_error_at_400px": 4.065962553150728,
+          "p90_error_at_400px": 8.039508253093594,
+          "gray_outline_check": {
+            "visible_pad_outlines": 114,
+            "median_outline_mean_distance_px": 1.35400390625,
+            "control_minus12_px": 3.0966796875,
+            "control_plus12_px": 2.3466796875
+          }
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1654,
+          "sampled_frames": 98,
+          "visible_stable_pairs": 1,
+          "gyro_to_cad_axes_difference_deg": 0.232865267453332,
+          "pad_observations": 2,
+          "width_range_m": [
+            0.03120841644704342,
+            0.03120841644704342
+          ],
+          "median_error_at_400px": 3.907708793601415,
+          "p90_error_at_400px": 3.9727576149967017,
+          "gray_outline_check": {
+            "visible_pad_outlines": 72,
+            "median_outline_mean_distance_px": 0.852783203125,
+            "control_minus12_px": 2.67578125,
+            "control_plus12_px": 2.357421875
+          }
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_small_clothes/0001/8b3c7175214445ed82315a1d017c4a07.mcap",
+      "group": "recovered_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1477,
+          "sampled_frames": 87,
+          "visible_stable_pairs": 48,
+          "gyro_to_cad_axes_difference_deg": 0.23055906312214608,
+          "pad_observations": 96,
+          "width_range_m": [
+            0.013487279503653004,
+            0.10183085501194
+          ],
+          "median_error_at_400px": 3.643296100103037,
+          "p90_error_at_400px": 7.142095095801318
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1475,
+          "sampled_frames": 87,
+          "visible_stable_pairs": 47,
+          "gyro_to_cad_axes_difference_deg": 0.3047388125907171,
+          "pad_observations": 94,
+          "width_range_m": [
+            0.014803092926740646,
+            0.07776073370235241
+          ],
+          "median_error_at_400px": 3.0928626153150756,
+          "p90_error_at_400px": 6.534411490830936
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0010/19826c585a5d44c6a022cfa4c04a8249.mcap",
+      "group": "recovered_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1748,
+          "sampled_frames": 103,
+          "visible_stable_pairs": 54,
+          "gyro_to_cad_axes_difference_deg": 0.15874696371732516,
+          "pad_observations": 108,
+          "width_range_m": [
+            0.10300199687480927,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 30.93642133253216,
+          "p90_error_at_400px": 49.068859456240936,
+          "gray_outline_check": {
+            "visible_pad_outlines": 206,
+            "median_outline_mean_distance_px": 3.181640625,
+            "control_minus12_px": 3.37890625,
+            "control_plus12_px": 2.70703125
+          }
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1748,
+          "sampled_frames": 103,
+          "visible_stable_pairs": 71,
+          "gyro_to_cad_axes_difference_deg": 0.9778625059271081,
+          "pad_observations": 142,
+          "width_range_m": [
+            0.019391383433310174,
+            0.10180502939833927
+          ],
+          "median_error_at_400px": 4.508744934103229,
+          "p90_error_at_400px": 10.671864851258931,
+          "gray_outline_check": {
+            "visible_pad_outlines": 88,
+            "median_outline_mean_distance_px": 1.1025390625,
+            "control_minus12_px": 1.82861328125,
+            "control_plus12_px": 2.068359375
+          }
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upside_down/0001/08c609e0e29441c39173d6e404f75ecf.mcap",
+      "group": "recovered_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 514,
+          "sampled_frames": 31,
+          "visible_stable_pairs": 18,
+          "gyro_to_cad_axes_difference_deg": 0.3089723757785468,
+          "pad_observations": 36,
+          "width_range_m": [
+            0.06541557229008439,
+            0.10278282314538956
+          ],
+          "median_error_at_400px": 2.189228064855324,
+          "p90_error_at_400px": 2.9253989547280597
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 516,
+          "sampled_frames": 31,
+          "visible_stable_pairs": 25,
+          "gyro_to_cad_axes_difference_deg": 0.3209580953421536,
+          "pad_observations": 50,
+          "width_range_m": [
+            0.07936759523922703,
+            0.10256840288639069
+          ],
+          "median_error_at_400px": 1.7669806350368855,
+          "p90_error_at_400px": 2.620222059196968
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0002/a40cebf614f043278f67fbc371d5b945.mcap",
+      "group": "recovered_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1183,
+          "sampled_frames": 70,
+          "visible_stable_pairs": 34,
+          "gyro_to_cad_axes_difference_deg": 0.12821503079228388,
+          "pad_observations": 68,
+          "width_range_m": [
+            0.03820355415728776,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 2.4499454184828884,
+          "p90_error_at_400px": 7.27316711355804
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1185,
+          "sampled_frames": 70,
+          "visible_stable_pairs": 16,
+          "gyro_to_cad_axes_difference_deg": 0.1339952312114106,
+          "pad_observations": 32,
+          "width_range_m": [
+            0.0328694246950722,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 3.0910983744296052,
+          "p90_error_at_400px": 6.908222996067184
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0004/6f802b41491f49f4b83c1ddd0f2b6899.mcap",
+      "group": "recovered_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 446,
+          "sampled_frames": 27,
+          "visible_stable_pairs": 22,
+          "gyro_to_cad_axes_difference_deg": 1.0519754416783764,
+          "pad_observations": 44,
+          "width_range_m": [
+            0.05843412988002719,
+            0.10262251645326614
+          ],
+          "median_error_at_400px": 2.1795198906420463,
+          "p90_error_at_400px": 2.743209987204067,
+          "gray_outline_check": {
+            "visible_pad_outlines": 50,
+            "median_outline_mean_distance_px": 0.898681640625,
+            "control_minus12_px": 2.5244140625,
+            "control_plus12_px": 3.212890625
+          }
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 446,
+          "sampled_frames": 27,
+          "visible_stable_pairs": 3,
+          "gyro_to_cad_axes_difference_deg": 0.3130604661550464,
+          "pad_observations": 6,
+          "width_range_m": [
+            0.07142183184623718,
+            0.10279451310634613
+          ],
+          "median_error_at_400px": 2.0527247540165794,
+          "p90_error_at_400px": 5.649196830559706,
+          "gray_outline_check": {
+            "visible_pad_outlines": 50,
+            "median_outline_mean_distance_px": 0.7861328125,
+            "control_minus12_px": 2.3056640625,
+            "control_plus12_px": 2.650390625
+          }
+        }
+      ]
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0001/7da075d522734aa1860c89a6906f6b9e.mcap",
+      "group": "recovered_holdout",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1291,
+          "sampled_frames": 76,
+          "visible_stable_pairs": 6,
+          "gyro_to_cad_axes_difference_deg": 0.120964719810216,
+          "pad_observations": 12,
+          "width_range_m": [
+            0.013453585944189186,
+            0.09513567930752113
+          ],
+          "median_error_at_400px": 2.91906632133544,
+          "p90_error_at_400px": 44.809033186613
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1293,
+          "sampled_frames": 77,
+          "visible_stable_pairs": 5,
+          "gyro_to_cad_axes_difference_deg": 0.08470105849951474,
+          "pad_observations": 10,
+          "width_range_m": [
+            0.08601177762927519,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 3.9914093840722433,
+          "p90_error_at_400px": 43.34131057623776
+        }
+      ]
+    }
+  ],
+  "recording_checks": [
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_large_clothes/0025/5672c4a40d6245e79e49a8a744069273.mcap",
+      "sha256": "87ae80faa08530ee991f3822b2c555f63e9dea5adb6fcb5a354640f8d224cc56",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 94,
+        "width_range_m": [
+          0.08486813360789057,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 1.6303136280345063,
+        "p90_error_at_400px": 4.068665217867982
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 124,
+        "median_outline_mean_distance_px": 1.35107421875,
+        "control_minus12_px": 2.2958984375,
+        "control_plus12_px": 2.4951171875
+      },
+      "independent_aperture": {
+        "count": 62,
+        "width_range_m": [
+          0.006383201948292978,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 0.7802301936212643,
+        "p90_abs_error_px": 3.367950591208651,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_large_clothes/0025/d41305bcfaf24e80abc6916d4329e52c.mcap",
+      "sha256": "f23113edd2f56bd90d5f2f954439bf875c08c0f1bb414dae9dcb0d4f307696af",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 88,
+        "width_range_m": [
+          0.08756897756015812,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 1.7318590901288302,
+        "p90_error_at_400px": 5.6795224255369465
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 126,
+        "median_outline_mean_distance_px": 1.34716796875,
+        "control_minus12_px": 2.2578125,
+        "control_plus12_px": 2.466796875
+      },
+      "independent_aperture": {
+        "count": 64,
+        "width_range_m": [
+          0.020392453969419622,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 0.6790933449625811,
+        "p90_abs_error_px": 2.7721092376661205,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_small_clothes/0011/31b1540f79cc4f15928259640cbc6393.mcap",
+      "sha256": "55d5c131ef98b05d68a709a932b068eb515bf4b5ec0b6e6ce16f1b7e712a69c3",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 112,
+        "median_outline_mean_distance_px": 1.623046875,
+        "control_minus12_px": 3.4091796875,
+        "control_plus12_px": 2.57421875
+      },
+      "independent_aperture": {
+        "count": 9,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 10.761257209841744,
+        "p90_abs_error_px": 11.568459253468928,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_small_clothes/0011/b8812ee062e64dc5b5e2e782908f4ab7.mcap",
+      "sha256": "b26c9f7db6363c43bc18d987b0e9700597a578a20b40edb15d236cd74e23cdb4",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 98,
+        "median_outline_mean_distance_px": 1.9560546875,
+        "control_minus12_px": 3.7353515625,
+        "control_plus12_px": 2.609375
+      },
+      "independent_aperture": {
+        "count": 8,
+        "width_range_m": [
+          0.10266492184158708,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 11.36600326518348,
+        "p90_abs_error_px": 19.46271369454086,
+        "errors_over_16px": 3
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_small_clothes/0048/294e3df7b2fb4dada2f5d883f262955b.mcap",
+      "sha256": "f327720e84d30b9e155df382db18b04614ae2f59cf6d9b6e5bf91e2586eee8cc",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 2,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 47.59282230353131,
+        "p90_error_at_400px": 50.01386421786412
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 106,
+        "median_outline_mean_distance_px": 1.34228515625,
+        "control_minus12_px": 2.2265625,
+        "control_plus12_px": 2.5361328125
+      },
+      "independent_aperture": {
+        "count": 1,
+        "width_range_m": [
+          0.027359775067887164,
+          0.027359775067887164
+        ],
+        "median_abs_error_px": 52.9448613153248,
+        "p90_abs_error_px": 52.9448613153248,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_small_clothes/0048/cf60c49e244643df97fd1497c904a374.mcap",
+      "sha256": "7f7e79e944b52bfa4a4f547ae1edf755beb21e1d73bd569bb4c2e213d0945616",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 116,
+        "median_outline_mean_distance_px": 1.37744140625,
+        "control_minus12_px": 1.98779296875,
+        "control_plus12_px": 2.58203125
+      },
+      "independent_aperture": {
+        "count": 2,
+        "width_range_m": [
+          0.03426222979463685,
+          0.04089058387629072
+        ],
+        "median_abs_error_px": 51.60304933125228,
+        "p90_abs_error_px": 51.873479659825975,
+        "errors_over_16px": 2
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_small_clothes/0048/e87f05e988f1427eb7b8f8ec4478700b.mcap",
+      "sha256": "10d594f6df80000208b3aa059af82b8867e538f81025f8950fb009a1b755740c",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 92,
+        "median_outline_mean_distance_px": 1.330078125,
+        "control_minus12_px": 2.09375,
+        "control_plus12_px": 2.60546875
+      },
+      "independent_aperture": {
+        "count": 2,
+        "width_range_m": [
+          0.020266510546207428,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 81.56843890182373,
+        "p90_abs_error_px": 140.37813583368302,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/07d741eb0e8a4f35a8dc6e26ef6fbfd5.mcap",
+      "sha256": "1c72fa8f2022c1a05c96ba6368a8d9dc9ebef59c9f90dd005edb66701043fbe8",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 78,
+        "width_range_m": [
+          0.008828106336295605,
+          0.10286061031713804
+        ],
+        "median_error_at_400px": 4.229154953193705,
+        "p90_error_at_400px": 12.300628602155298
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 208,
+        "median_outline_mean_distance_px": 1.67333984375,
+        "control_minus12_px": 2.3427734375,
+        "control_plus12_px": 2.4990234375
+      },
+      "independent_aperture": {
+        "count": 73,
+        "width_range_m": [
+          0.008848802757198154,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 3.6172256215413654,
+        "p90_abs_error_px": 9.04575879195562,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/0d7c238b54f0401ca0b2b0631a7bc9b0.mcap",
+      "sha256": "5d198131a279943b85ca4d38df74a5b416f19e3fe9a46cb22b6e66727d08babb",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 100,
+        "median_outline_mean_distance_px": 3.1083984375,
+        "control_minus12_px": 4.03515625,
+        "control_plus12_px": 5.009765625
+      },
+      "independent_aperture": {
+        "count": 2,
+        "width_range_m": [
+          0.10282522363605318,
+          0.1028323695063591
+        ],
+        "median_abs_error_px": 4.364670194661926,
+        "p90_abs_error_px": 4.540861357706649,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/0f2c4f55b2d545ecbc0097fdbb0c1635.mcap",
+      "sha256": "e9b4f02efc9d6f29f6796250f77580c7d26ec6b27e0a37398c9d539b6cde4ea9",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 2,
+        "width_range_m": [
+          0.0725184753537178,
+          0.0725184753537178
+        ],
+        "median_error_at_400px": 7.848513041413716,
+        "p90_error_at_400px": 10.740250002777149
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 162,
+        "median_outline_mean_distance_px": 3.708984375,
+        "control_minus12_px": 4.501953125,
+        "control_plus12_px": 5.814453125
+      },
+      "independent_aperture": {
+        "count": 5,
+        "width_range_m": [
+          0.038735049315036976,
+          0.07969579864997524
+        ],
+        "median_abs_error_px": 9.169050489680444,
+        "p90_abs_error_px": 9.63121322415547,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/1368b797814c4c97bd1a9ed83604ed28.mcap",
+      "sha256": "95a405cc8cd90e832c78473d0c81d6cd969f13e018880b9bea39855573867142",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 26,
+        "width_range_m": [
+          0.016058728098869324,
+          0.09883472493473834
+        ],
+        "median_error_at_400px": 19.84282908049926,
+        "p90_error_at_400px": 40.017254506741196
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 140,
+        "median_outline_mean_distance_px": 1.373046875,
+        "control_minus12_px": 2.5302734375,
+        "control_plus12_px": 2.6708984375
+      },
+      "independent_aperture": {
+        "count": 28,
+        "width_range_m": [
+          0.011525756679475307,
+          0.1028418242931366
+        ],
+        "median_abs_error_px": 7.368788800299384,
+        "p90_abs_error_px": 186.58034203379202,
+        "errors_over_16px": 7
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/16b2c0148c174b1bb5aff6d37db0c253.mcap",
+      "sha256": "2f4e60091f88135c8a988398f6dccae0ba499dea3289db90eb4295efaf00cc8d",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 38,
+        "width_range_m": [
+          0.010448838048504551,
+          0.10292685031890869
+        ],
+        "median_error_at_400px": 4.626434346678565,
+        "p90_error_at_400px": 19.8756499296143
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 154,
+        "median_outline_mean_distance_px": 1.52587890625,
+        "control_minus12_px": 2.314453125,
+        "control_plus12_px": 2.8984375
+      },
+      "independent_aperture": {
+        "count": 62,
+        "width_range_m": [
+          0.001235151314176619,
+          0.10292685031890869
+        ],
+        "median_abs_error_px": 8.314383941836212,
+        "p90_abs_error_px": 130.17913885432014,
+        "errors_over_16px": 16
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/16c3da6482984848895c4bee31fddc45.mcap",
+      "sha256": "973adac8c52f5eb97c3c5877ed892b4bf724eab1d397103a0fb8d56d25336787",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 36,
+        "width_range_m": [
+          0.017178092151880264,
+          0.10274725407361984
+        ],
+        "median_error_at_400px": 12.858622020953351,
+        "p90_error_at_400px": 41.22702897901036
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 182,
+        "median_outline_mean_distance_px": 1.44970703125,
+        "control_minus12_px": 2.3583984375,
+        "control_plus12_px": 2.447265625
+      },
+      "independent_aperture": {
+        "count": 26,
+        "width_range_m": [
+          0.0177848432213068,
+          0.10278508067131042
+        ],
+        "median_abs_error_px": 7.318254127044327,
+        "p90_abs_error_px": 13.595165988229141,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/18c0afa8111a49029ec7ddd7a0c046df.mcap",
+      "sha256": "5afbb8057bb11faecb76a75c23fc5458ba85cdc636c71f233d356dc23e18c45b",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 52,
+        "width_range_m": [
+          0.009305336573317667,
+          0.1028323695063591
+        ],
+        "median_error_at_400px": 8.844958408409935,
+        "p90_error_at_400px": 13.60858068949844
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 118,
+        "median_outline_mean_distance_px": 1.537109375,
+        "control_minus12_px": 2.3955078125,
+        "control_plus12_px": 2.908203125
+      },
+      "independent_aperture": {
+        "count": 50,
+        "width_range_m": [
+          0.002955581760033965,
+          0.10276617109775543
+        ],
+        "median_abs_error_px": 9.043396567528148,
+        "p90_abs_error_px": 19.115803994633687,
+        "errors_over_16px": 7
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/192bebe8e0f24657abf7f43b8ab5c008.mcap",
+      "sha256": "419685c23f2e177d90eb62bd362dce60ea31998addd9ff2e2b3bfef21c14d4df",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 14,
+        "width_range_m": [
+          0.08082523941993713,
+          0.10273461365458132
+        ],
+        "median_error_at_400px": 4.847699570077009,
+        "p90_error_at_400px": 10.741934960957375
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 172,
+        "median_outline_mean_distance_px": 2.595703125,
+        "control_minus12_px": 3.4990234375,
+        "control_plus12_px": 4.12109375
+      },
+      "independent_aperture": {
+        "count": 29,
+        "width_range_m": [
+          0.07939829677343369,
+          0.1029646173119545
+        ],
+        "median_abs_error_px": 2.1832197305399177,
+        "p90_abs_error_px": 3.871961929214859,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/1a6b56af4a76435bb2b7313fa85c208c.mcap",
+      "sha256": "4b78101a58bd2642b0eb6f51a06d140560fa7a61002ffcae357b40782dd25b8f",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 12,
+        "width_range_m": [
+          0.012955875135958195,
+          0.07139785587787628
+        ],
+        "median_error_at_400px": 7.5957719628958085,
+        "p90_error_at_400px": 12.567853586840517
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 112,
+        "median_outline_mean_distance_px": 1.9091796875,
+        "control_minus12_px": 3.328125,
+        "control_plus12_px": 3.1171875
+      },
+      "independent_aperture": {
+        "count": 23,
+        "width_range_m": [
+          0.012955875135958195,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 5.4841906345706946,
+        "p90_abs_error_px": 7.25294305661456,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/1df30649b3c545ba8f044e2c60c3f50b.mcap",
+      "sha256": "9568b62a46fb45867b03a7c08c3f9c507b9dade552b357f55088e527ee0204e6",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 200,
+        "median_outline_mean_distance_px": 1.5107421875,
+        "control_minus12_px": 3.244140625,
+        "control_plus12_px": 3.1328125
+      },
+      "independent_aperture": {
+        "count": 9,
+        "width_range_m": [
+          0.03021211549639702,
+          0.10270939767360687
+        ],
+        "median_abs_error_px": 39.736920127125444,
+        "p90_abs_error_px": 118.38670079597765,
+        "errors_over_16px": 6
+      },
+      "independent_linkage_markers": {
+        "width_range": [
+          0.009145065487289406,
+          0.1027126676744461
+        ],
+        "markers": [
+          {
+            "marker": 0,
+            "n": 198,
+            "median_dxdy": [
+              -0.924282071322537,
+              0.6469122318820695
+            ],
+            "median_distance": 3.1575139956870912
+          },
+          {
+            "marker": 1,
+            "n": 245,
+            "median_dxdy": [
+              -1.1925696245885007,
+              0.5796977116766584
+            ],
+            "median_distance": 2.777675621202129
+          },
+          {
+            "marker": 2,
+            "n": 179,
+            "median_dxdy": [
+              1.4891927511870904,
+              -0.28467628634746234
+            ],
+            "median_distance": 3.5186707041353342
+          },
+          {
+            "marker": 3,
+            "n": 151,
+            "median_dxdy": [
+              1.9847272214517204,
+              -0.6624299560327671
+            ],
+            "median_distance": 4.330195090182404
+          }
+        ]
+      },
+      "review_outcome": "geometry_supported_by_linkage_markers",
+      "visual_review": "Inspected the stable aperture frames with projected V3 pad silhouettes. Blue surroundings, occlusion or poor pad colour contrast can confound the colour detector."
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/2134c9b3471749b292555ebeacc51d58.mcap",
+      "sha256": "1f5fe5cff0ca7020a84408b8e17a2c7ed6c8e895aa98efa75dc2342d135869d4",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 10,
+        "width_range_m": [
+          0.03915458172559738,
+          0.1028418242931366
+        ],
+        "median_error_at_400px": 14.322600988239078,
+        "p90_error_at_400px": 46.86360844078366
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 136,
+        "median_outline_mean_distance_px": 1.3720703125,
+        "control_minus12_px": 2.41796875,
+        "control_plus12_px": 2.59375
+      },
+      "independent_aperture": {
+        "count": 35,
+        "width_range_m": [
+          0.01326618529856205,
+          0.1028418242931366
+        ],
+        "median_abs_error_px": 5.538295226223511,
+        "p90_abs_error_px": 173.83218548039736,
+        "errors_over_16px": 6
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/236f43a7468e478da3d4003e379d4080.mcap",
+      "sha256": "83b82cc682ba5294728d9cdca4e2f0918415e5c46c67115a8fe7c8f49e19f950",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 16,
+        "width_range_m": [
+          0.029463352635502815,
+          0.09176626182276776
+        ],
+        "median_error_at_400px": 12.613094404684283,
+        "p90_error_at_400px": 16.852221010582817
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 138,
+        "median_outline_mean_distance_px": 1.48828125,
+        "control_minus12_px": 2.4326171875,
+        "control_plus12_px": 2.4306640625
+      },
+      "independent_aperture": {
+        "count": 31,
+        "width_range_m": [
+          0.01564248035690547,
+          0.10298437429725664
+        ],
+        "median_abs_error_px": 2.647395367542572,
+        "p90_abs_error_px": 8.927983155098616,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/23ac3d4222fc4214aa1f448b90039d9d.mcap",
+      "sha256": "d92e7dc36a68bf4b170a0e0f0bdf75adc7cff3c0b0735d167ce29dc3d4314bda",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 2,
+        "width_range_m": [
+          0.07073660278673913,
+          0.07073660278673913
+        ],
+        "median_error_at_400px": 7.915049939746094,
+        "p90_error_at_400px": 8.014638780752861
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 116,
+        "median_outline_mean_distance_px": 1.90625,
+        "control_minus12_px": 3.39453125,
+        "control_plus12_px": 3.8134765625
+      },
+      "independent_aperture": {
+        "count": 10,
+        "width_range_m": [
+          0.06224315094493009,
+          0.10274279138142225
+        ],
+        "median_abs_error_px": 3.815821454082112,
+        "p90_abs_error_px": 5.474109596638711,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/242a1deadafb48738d3183fe50f5b0da.mcap",
+      "sha256": "e9287736fcd4f146cf64eca4864b88427207f18558ee61645cbcda5b77390f7b",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 42,
+        "width_range_m": [
+          0.022717697362956184,
+          0.10245222793775748
+        ],
+        "median_error_at_400px": 5.701869961346632,
+        "p90_error_at_400px": 18.321575141119656
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 196,
+        "median_outline_mean_distance_px": 1.1748046875,
+        "control_minus12_px": 2.7548828125,
+        "control_plus12_px": 3.056640625
+      },
+      "independent_aperture": {
+        "count": 32,
+        "width_range_m": [
+          0.022717697362956184,
+          0.10260310115686351
+        ],
+        "median_abs_error_px": 2.5248963756658895,
+        "p90_abs_error_px": 8.769092936584759,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/260af67d668d47bcbe395ced8f3add4e.mcap",
+      "sha256": "c7a0da73f2440e62d3fd365535367bab5158520ec4549e88ba72f57753a0b26c",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 34,
+        "width_range_m": [
+          0.030780217761857052,
+          0.10250480965680679
+        ],
+        "median_error_at_400px": 7.932826187098797,
+        "p90_error_at_400px": 15.186337349294298
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 204,
+        "median_outline_mean_distance_px": 1.4443359375,
+        "control_minus12_px": 2.5126953125,
+        "control_plus12_px": 2.658203125
+      },
+      "independent_aperture": {
+        "count": 42,
+        "width_range_m": [
+          0.012510647065937519,
+          0.10255778580904007
+        ],
+        "median_abs_error_px": 5.1673930828199985,
+        "p90_abs_error_px": 16.782179504580252,
+        "errors_over_16px": 7
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/29ffbc04048345cc8338e87c52b3ac2f.mcap",
+      "sha256": "446bd52138f2655760d25edea3c5ab3ab331b19e6e31a2f65e785fd2d2180d8c",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 12,
+        "width_range_m": [
+          0.03406589850783348,
+          0.08934804052114487
+        ],
+        "median_error_at_400px": 6.0984534633439305,
+        "p90_error_at_400px": 30.291169801035775
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 142,
+        "median_outline_mean_distance_px": 1.4677734375,
+        "control_minus12_px": 2.5126953125,
+        "control_plus12_px": 2.4794921875
+      },
+      "independent_aperture": {
+        "count": 45,
+        "width_range_m": [
+          0.005189575254917145,
+          0.10280399769544601
+        ],
+        "median_abs_error_px": 3.9012841560152367,
+        "p90_abs_error_px": 9.450365549459493,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/2c03a52e9c7d4c408bf4df3e1e6e6ca6.mcap",
+      "sha256": "7182abfc749397c06e389e72ac312a7deaf761c5e938596aa1b96c2478b8f70e",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 14,
+        "width_range_m": [
+          0.042824581265449524,
+          0.10244516875300047
+        ],
+        "median_error_at_400px": 16.60705597004678,
+        "p90_error_at_400px": 24.53562859474928
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 168,
+        "median_outline_mean_distance_px": 1.4912109375,
+        "control_minus12_px": 2.564453125,
+        "control_plus12_px": 2.5263671875
+      },
+      "independent_aperture": {
+        "count": 40,
+        "width_range_m": [
+          0.010379104875028133,
+          0.1028229221701622
+        ],
+        "median_abs_error_px": 8.142157573479295,
+        "p90_abs_error_px": 136.46515018216007,
+        "errors_over_16px": 11
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/2dd8f4c0d9b440d2a15d8f2a4db858e6.mcap",
+      "sha256": "36250d405a6c12515bfe82c4342d610d2130b514523f6444e79bde12e15c3066",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 52,
+        "width_range_m": [
+          0.007062111049890518,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 11.092668750434834,
+        "p90_error_at_400px": 27.39571795433483
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 164,
+        "median_outline_mean_distance_px": 1.56884765625,
+        "control_minus12_px": 2.625,
+        "control_plus12_px": 3.484375
+      },
+      "independent_aperture": {
+        "count": 63,
+        "width_range_m": [
+          0.00462407898157835,
+          0.09633328020572662
+        ],
+        "median_abs_error_px": 8.355557155113786,
+        "p90_abs_error_px": 149.54744993352918,
+        "errors_over_16px": 10
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/3340dbb9ef854231bffc8b3f4829bffa.mcap",
+      "sha256": "b80648ada29cba013cab396e216a408fc05ddcf07856a906007a4e9dd7abc171",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 4,
+        "width_range_m": [
+          0.07546911194293716,
+          0.10255731575792569
+        ],
+        "median_error_at_400px": 14.354217199939448,
+        "p90_error_at_400px": 36.61342861790728
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 128,
+        "median_outline_mean_distance_px": 1.44873046875,
+        "control_minus12_px": 2.5234375,
+        "control_plus12_px": 3.1064453125
+      },
+      "independent_aperture": {
+        "count": 21,
+        "width_range_m": [
+          0.0009266713847939039,
+          0.1029163578306537
+        ],
+        "median_abs_error_px": 5.276020664261154,
+        "p90_abs_error_px": 13.288227437803329,
+        "errors_over_16px": 2
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/379a15d93b2f4a83b1d6544d95eec0f4.mcap",
+      "sha256": "28c160970ab45cf738020a4460b0ac5436929e64c1fba9ead33d4599865779a3",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 144,
+        "median_outline_mean_distance_px": 3.04296875,
+        "control_minus12_px": 4.0166015625,
+        "control_plus12_px": 4.31640625
+      },
+      "independent_aperture": {
+        "count": 12,
+        "width_range_m": [
+          0.09806670665893204,
+          0.10287962108850479
+        ],
+        "median_abs_error_px": 5.581194818199066,
+        "p90_abs_error_px": 7.534771358136985,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/3b4aa210809742e1bfd387f60db7d49a.mcap",
+      "sha256": "31754ced0cf46460ac2c9532eb4998c5953e687cd72083bdc5c46398ca446e81",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 24,
+        "width_range_m": [
+          0.02221840842584395,
+          0.1026051789522171
+        ],
+        "median_error_at_400px": 12.737207261195785,
+        "p90_error_at_400px": 36.20108020116534
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 122,
+        "median_outline_mean_distance_px": 1.32080078125,
+        "control_minus12_px": 2.5380859375,
+        "control_plus12_px": 2.5283203125
+      },
+      "independent_aperture": {
+        "count": 27,
+        "width_range_m": [
+          0.010535172778929897,
+          0.10281345993280411
+        ],
+        "median_abs_error_px": 10.609446310768504,
+        "p90_abs_error_px": 59.09698850903105,
+        "errors_over_16px": 8
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/3dd494ca67c341c99b9a93a7105ac4be.mcap",
+      "sha256": "c27fa7f643437fc9e5b7e2937274f748c224bf5ce990bfe1d00024465a63aa16",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 54,
+        "width_range_m": [
+          0.009183779535655847,
+          0.10061765123776917
+        ],
+        "median_error_at_400px": 5.869509101461016,
+        "p90_error_at_400px": 17.258476432814913
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 138,
+        "median_outline_mean_distance_px": 1.8037109375,
+        "control_minus12_px": 2.6044921875,
+        "control_plus12_px": 3.037109375
+      },
+      "independent_aperture": {
+        "count": 43,
+        "width_range_m": [
+          0.003743746324323901,
+          0.10291260125714655
+        ],
+        "median_abs_error_px": 5.1503424579629495,
+        "p90_abs_error_px": 8.046850352107624,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/3ef32509bbfa4b39aaf4d0b51cfc8ce6.mcap",
+      "sha256": "081ffd46e6d9012005438b95e9d154158bc2945e6cda901db1577eebff0b438f",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 30,
+        "width_range_m": [
+          0.0210725050419569,
+          0.10234498974362095
+        ],
+        "median_error_at_400px": 16.44131695025715,
+        "p90_error_at_400px": 32.55682719031969
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 164,
+        "median_outline_mean_distance_px": 2.8212890625,
+        "control_minus12_px": 3.0654296875,
+        "control_plus12_px": 3.32421875
+      },
+      "independent_aperture": {
+        "count": 28,
+        "width_range_m": [
+          0.01524699794851469,
+          0.10275356360595606
+        ],
+        "median_abs_error_px": 7.51968347044172,
+        "p90_abs_error_px": 24.310700235163786,
+        "errors_over_16px": 8
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/42be565e140742379b6fb2610f4d499f.mcap",
+      "sha256": "2214cd4f305571da20dc8b3645d534f3d52a828e2b66d8f668d06208acf6356e",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 74,
+        "width_range_m": [
+          0.015127964317798615,
+          0.0995103120803833
+        ],
+        "median_error_at_400px": 9.041850590906904,
+        "p90_error_at_400px": 13.703236272490058
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 128,
+        "median_outline_mean_distance_px": 1.744140625,
+        "control_minus12_px": 2.552734375,
+        "control_plus12_px": 2.7900390625
+      },
+      "independent_aperture": {
+        "count": 47,
+        "width_range_m": [
+          0.021220607683062553,
+          0.1028418242931366
+        ],
+        "median_abs_error_px": 6.755473041756005,
+        "p90_abs_error_px": 8.77646443409959,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/45379891746f49b1894654cbc7bd55c5.mcap",
+      "sha256": "efb1fd7071ab56f4f6cb195affd930d5a2b7654645848fe73bd9eac2d6dd9cc2",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 18,
+        "width_range_m": [
+          0.01599008821162315,
+          0.08830144020114523
+        ],
+        "median_error_at_400px": 9.165182005832177,
+        "p90_error_at_400px": 13.390138235281563
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 138,
+        "median_outline_mean_distance_px": 2.515625,
+        "control_minus12_px": 3.8720703125,
+        "control_plus12_px": 3.994140625
+      },
+      "independent_aperture": {
+        "count": 38,
+        "width_range_m": [
+          0.0023623800008606287,
+          0.1026403156636211
+        ],
+        "median_abs_error_px": 6.160153988923469,
+        "p90_abs_error_px": 9.13326338024753,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/4746188f758c43a38443f4961c2e1c44.mcap",
+      "sha256": "d1849cde4edfc079d70dd91a020fdb37efae32a66af1a599a33fa7b0f61a8ef1",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 54,
+        "width_range_m": [
+          0.013401104137301445,
+          0.09827949973522718
+        ],
+        "median_error_at_400px": 9.46502990111323,
+        "p90_error_at_400px": 17.702973319904707
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 144,
+        "median_outline_mean_distance_px": 2.1533203125,
+        "control_minus12_px": 2.4921875,
+        "control_plus12_px": 3.1015625
+      },
+      "independent_aperture": {
+        "count": 31,
+        "width_range_m": [
+          0.013401104137301445,
+          0.10276617109775543
+        ],
+        "median_abs_error_px": 6.659513109237025,
+        "p90_abs_error_px": 9.537632832668635,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/495ddfea026a427584cd23adda443254.mcap",
+      "sha256": "54532f7a6e7dc21298f1e4d85d364a86b723e51347c25ed3bf3c0f1ff29bda06",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 16,
+        "width_range_m": [
+          0.03069725740003596,
+          0.10271561601313658
+        ],
+        "median_error_at_400px": 17.85930439963181,
+        "p90_error_at_400px": 49.64667836135031
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 222,
+        "median_outline_mean_distance_px": 1.65625,
+        "control_minus12_px": 2.71875,
+        "control_plus12_px": 2.5029296875
+      },
+      "independent_aperture": {
+        "count": 32,
+        "width_range_m": [
+          0.032959762446731114,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 4.927563194619211,
+        "p90_abs_error_px": 7.888139365102856,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/4993356a40ff42559957f1edc451885d.mcap",
+      "sha256": "5b6050fdf2ddf3d37633450fa86577dc7b44ee65aabd7a456457df1609db34fb",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 4,
+        "width_range_m": [
+          0.06105942279100418,
+          0.06998954943932359
+        ],
+        "median_error_at_400px": 1.8963807065925775,
+        "p90_error_at_400px": 8.838358385431388
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 154,
+        "median_outline_mean_distance_px": 2.8916015625,
+        "control_minus12_px": 4.017578125,
+        "control_plus12_px": 4.91796875
+      },
+      "independent_aperture": {
+        "count": 3,
+        "width_range_m": [
+          0.06495168933011954,
+          0.1020749218023099
+        ],
+        "median_abs_error_px": 7.888591860341677,
+        "p90_abs_error_px": 17.477485096001697,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/4f710682623a4f9e95678cba23ef0ba9.mcap",
+      "sha256": "7ccc32bbd03790c6d4c6a61cf622b72297e7e3b1073b590721b6d84f7a634344",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 2,
+        "width_range_m": [
+          0.10123642716559791,
+          0.10123642716559791
+        ],
+        "median_error_at_400px": 3.3480733485858583,
+        "p90_error_at_400px": 5.5049811673335824
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 206,
+        "median_outline_mean_distance_px": 1.767578125,
+        "control_minus12_px": 3.4482421875,
+        "control_plus12_px": 3.4365234375
+      },
+      "independent_aperture": {
+        "count": 3,
+        "width_range_m": [
+          0.10264309495687485,
+          0.10274953848745393
+        ],
+        "median_abs_error_px": 8.025403533856206,
+        "p90_abs_error_px": 107.07530776064382,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/57341643d6ce4c0e91b3df6d22831dae.mcap",
+      "sha256": "5d2866a0cb0e388590e3a39f5dcbf8470160b823aa417ffab3d0887598e57b95",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 4,
+        "width_range_m": [
+          0.01327967457473278,
+          0.033467039465904236
+        ],
+        "median_error_at_400px": 10.225174323352128,
+        "p90_error_at_400px": 11.165939153351834
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 190,
+        "median_outline_mean_distance_px": 1.62451171875,
+        "control_minus12_px": 3.0224609375,
+        "control_plus12_px": 3.2421875
+      },
+      "independent_aperture": {
+        "count": 7,
+        "width_range_m": [
+          0.10204420238733292,
+          0.10262413322925568
+        ],
+        "median_abs_error_px": 7.47831534626323,
+        "p90_abs_error_px": 56.679169730208585,
+        "errors_over_16px": 3
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/5b6f6d577a924402b4ae58588d0f09f4.mcap",
+      "sha256": "9ce5556b969d99a4c446cf1917d288b086d0076a4e3c03b08d3d8ca75ff971ab",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 48,
+        "width_range_m": [
+          0.013050323352217674,
+          0.06003497540950775
+        ],
+        "median_error_at_400px": 9.96210480638464,
+        "p90_error_at_400px": 15.667176835477374
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 166,
+        "median_outline_mean_distance_px": 1.52294921875,
+        "control_minus12_px": 2.7802734375,
+        "control_plus12_px": 3.380859375
+      },
+      "independent_aperture": {
+        "count": 32,
+        "width_range_m": [
+          0.013050323352217674,
+          0.10292685031890869
+        ],
+        "median_abs_error_px": 5.222282341253575,
+        "p90_abs_error_px": 8.250905710051802,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/5c6974b2859c4211ad6e4bf37bc5fdf8.mcap",
+      "sha256": "7624f404ba9ed36c7a26ee3cc1a02b4f7aa50fdeb67b399b1fd1871bc4477384",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 42,
+        "width_range_m": [
+          0.012335243634879589,
+          0.10287219367676219
+        ],
+        "median_error_at_400px": 9.750587428105934,
+        "p90_error_at_400px": 21.685385425843183
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 112,
+        "median_outline_mean_distance_px": 1.4580078125,
+        "control_minus12_px": 2.3984375,
+        "control_plus12_px": 2.951171875
+      },
+      "independent_aperture": {
+        "count": 50,
+        "width_range_m": [
+          0.0,
+          0.08233078713397046
+        ],
+        "median_abs_error_px": 7.9237828668717185,
+        "p90_abs_error_px": 13.495447577653948,
+        "errors_over_16px": 2
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/687fa71e64b943acbc7af6b08504e495.mcap",
+      "sha256": "fea02d6a3eb6e90d5159217a120581234fccdcbcfbafd2662187094036099048",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 2,
+        "width_range_m": [
+          0.10230255509565432,
+          0.10230255509565432
+        ],
+        "median_error_at_400px": 15.036384851862588,
+        "p90_error_at_400px": 26.44985362828762
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 188,
+        "median_outline_mean_distance_px": 1.61328125,
+        "control_minus12_px": 3.3720703125,
+        "control_plus12_px": 3.470703125
+      },
+      "independent_aperture": {
+        "count": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/6c17736b596e495ba66f754e40889cbc.mcap",
+      "sha256": "2fb37b06a65a45d10a5fb400f86d1f7b244c36d408988b990ddcdac7f618dd89",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 14,
+        "width_range_m": [
+          0.026142706907221577,
+          0.10234513419838834
+        ],
+        "median_error_at_400px": 14.435738251433955,
+        "p90_error_at_400px": 42.93770872414754
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 192,
+        "median_outline_mean_distance_px": 1.4814453125,
+        "control_minus12_px": 2.3359375,
+        "control_plus12_px": 2.3935546875
+      },
+      "independent_aperture": {
+        "count": 29,
+        "width_range_m": [
+          0.018162326887249947,
+          0.10279208788964682
+        ],
+        "median_abs_error_px": 6.830779358137534,
+        "p90_abs_error_px": 11.462795508876756,
+        "errors_over_16px": 2
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/6e1947a16ce14cf08fe92bf534cee9ad.mcap",
+      "sha256": "f837ab9fd80b3fe2aff2a2776235125a131b1e0e7afb63733d17110c0f04d4f2",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 12,
+        "width_range_m": [
+          0.018187479318374465,
+          0.07188839529586856
+        ],
+        "median_error_at_400px": 14.612683933062511,
+        "p90_error_at_400px": 36.78504243681286
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 158,
+        "median_outline_mean_distance_px": 1.38720703125,
+        "control_minus12_px": 2.302734375,
+        "control_plus12_px": 2.470703125
+      },
+      "independent_aperture": {
+        "count": 22,
+        "width_range_m": [
+          0.01985701147394672,
+          0.10298408752478437
+        ],
+        "median_abs_error_px": 9.941872873979065,
+        "p90_abs_error_px": 18.986198048247253,
+        "errors_over_16px": 7
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/70943141186a42f98d47965c1f73831e.mcap",
+      "sha256": "815e49e3c698cee8ee6f6f03c42c60075ee4ff351db6f33c39df5dd13f09c23d",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 22,
+        "width_range_m": [
+          0.03349367901682854,
+          0.10134584210671929
+        ],
+        "median_error_at_400px": 10.362817984932992,
+        "p90_error_at_400px": 16.91664033619166
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 258,
+        "median_outline_mean_distance_px": 1.5439453125,
+        "control_minus12_px": 2.345703125,
+        "control_plus12_px": 2.9755859375
+      },
+      "independent_aperture": {
+        "count": 52,
+        "width_range_m": [
+          0.018009069020140555,
+          0.10251985490322113
+        ],
+        "median_abs_error_px": 10.954798657696529,
+        "p90_abs_error_px": 14.518296518115022,
+        "errors_over_16px": 4
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/7c4375c02879476fbd2c90c402c2b945.mcap",
+      "sha256": "b58bef751ce3d34ce3749f2960a4f99634a33df9b2ce9f3317eb7abeb88e541c",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 84,
+        "width_range_m": [
+          0.00831572711467743,
+          0.10273777693510056
+        ],
+        "median_error_at_400px": 9.880976220521061,
+        "p90_error_at_400px": 16.62360079307367
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 170,
+        "median_outline_mean_distance_px": 1.5,
+        "control_minus12_px": 2.3056640625,
+        "control_plus12_px": 2.8115234375
+      },
+      "independent_aperture": {
+        "count": 70,
+        "width_range_m": [
+          0.0024042967706918716,
+          0.10272831469774246
+        ],
+        "median_abs_error_px": 7.9709023435357835,
+        "p90_abs_error_px": 11.961821746682523,
+        "errors_over_16px": 4
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/80d0ce7144994aa38bc5025447c48235.mcap",
+      "sha256": "bce1d558f6e90a0733162484a0b5710ec2771880bd7f084ce2dd441e8d642d65",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 6,
+        "width_range_m": [
+          0.05438624363880791,
+          0.08555123955011368
+        ],
+        "median_error_at_400px": 2.798338622415993,
+        "p90_error_at_400px": 6.22577105178112
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 112,
+        "median_outline_mean_distance_px": 3.548828125,
+        "control_minus12_px": 4.140625,
+        "control_plus12_px": 5.107421875
+      },
+      "independent_aperture": {
+        "count": 5,
+        "width_range_m": [
+          0.05438624363880791,
+          0.08555123955011368
+        ],
+        "median_abs_error_px": 1.881475978575736,
+        "p90_abs_error_px": 6.688485150716344,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/81109d07c3634c3b95a6d41888b0d3b2.mcap",
+      "sha256": "967dea18976d83211d4babfb7d1c704d164a72c9dbfa77dee0ba9ead3985aae3",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 72,
+        "width_range_m": [
+          0.010918689891695976,
+          0.10262413322925568
+        ],
+        "median_error_at_400px": 11.327526430385033,
+        "p90_error_at_400px": 20.115626406068913
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 184,
+        "median_outline_mean_distance_px": 1.58984375,
+        "control_minus12_px": 2.4267578125,
+        "control_plus12_px": 2.87890625
+      },
+      "independent_aperture": {
+        "count": 57,
+        "width_range_m": [
+          0.010918689891695976,
+          0.10262413322925568
+        ],
+        "median_abs_error_px": 8.332907038322958,
+        "p90_abs_error_px": 16.44778563839784,
+        "errors_over_16px": 6
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/84363d717bac4f3bb943b0e598773923.mcap",
+      "sha256": "08e547193441e69901a561632fb6006689a23cd47e6e8b0178488b26871d7a72",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 40,
+        "width_range_m": [
+          0.023521335795521736,
+          0.1027093738146433
+        ],
+        "median_error_at_400px": 14.084377230182422,
+        "p90_error_at_400px": 38.839000853548114
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 158,
+        "median_outline_mean_distance_px": 1.63134765625,
+        "control_minus12_px": 2.9189453125,
+        "control_plus12_px": 2.5078125
+      },
+      "independent_aperture": {
+        "count": 35,
+        "width_range_m": [
+          0.023521335795521736,
+          0.1027093738146433
+        ],
+        "median_abs_error_px": 7.73519575047348,
+        "p90_abs_error_px": 10.432042420010067,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/8a45e170238f43a3975a636a1ac6d626.mcap",
+      "sha256": "187d869274165aac4e125bfd95e6f36302ce8e8342096c4c361ea294c920f5ca",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 14,
+        "width_range_m": [
+          0.025982082429923076,
+          0.10262413322925568
+        ],
+        "median_error_at_400px": 16.05112537951578,
+        "p90_error_at_400px": 24.166050774516624
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 142,
+        "median_outline_mean_distance_px": 1.32373046875,
+        "control_minus12_px": 1.88671875,
+        "control_plus12_px": 2.3330078125
+      },
+      "independent_aperture": {
+        "count": 32,
+        "width_range_m": [
+          0.025278268648608337,
+          0.10277521146969883
+        ],
+        "median_abs_error_px": 8.649109326673326,
+        "p90_abs_error_px": 175.06552717516644,
+        "errors_over_16px": 6
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/8bd54fe58a8a4c8982962574c340d5e5.mcap",
+      "sha256": "f00ae2c3e483ab1779d86bd6aaa912992add5a02446928bd76ce7ce676161b70",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 42,
+        "width_range_m": [
+          0.012820953503251076,
+          0.07811815180430158
+        ],
+        "median_error_at_400px": 12.851973836217333,
+        "p90_error_at_400px": 16.340690406900112
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 110,
+        "median_outline_mean_distance_px": 2.6640625,
+        "control_minus12_px": 3.107421875,
+        "control_plus12_px": 3.078125
+      },
+      "independent_aperture": {
+        "count": 34,
+        "width_range_m": [
+          0.008814620785415173,
+          0.08054082095623016
+        ],
+        "median_abs_error_px": 7.352600936808486,
+        "p90_abs_error_px": 10.197748402646411,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/8dcdc367e5394933909c5a1ae23bef5a.mcap",
+      "sha256": "0b10ec30707436e9e9286592b2e6d2e1f70b4bf5a471931633e5821fceb3a39c",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 6,
+        "width_range_m": [
+          0.09449320427963535,
+          0.09692832827568054
+        ],
+        "median_error_at_400px": 22.770350735678818,
+        "p90_error_at_400px": 50.226965248681736
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 314,
+        "median_outline_mean_distance_px": 1.4248046875,
+        "control_minus12_px": 2.291015625,
+        "control_plus12_px": 2.6640625
+      },
+      "independent_aperture": {
+        "count": 12,
+        "width_range_m": [
+          0.08888501241089691,
+          0.10053053324101065
+        ],
+        "median_abs_error_px": 2.724161584983378,
+        "p90_abs_error_px": 4.83670785419807,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/90fc140ea9de4a75a33df7775e17af39.mcap",
+      "sha256": "9fcfaa139d396f613f94f0fe6fda231776f4c0ec7388151d77795b48d977ae67",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 14,
+        "width_range_m": [
+          0.0333205871284008,
+          0.10237742960453033
+        ],
+        "median_error_at_400px": 0.9810720874399412,
+        "p90_error_at_400px": 17.512383373265727
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 222,
+        "median_outline_mean_distance_px": 1.51513671875,
+        "control_minus12_px": 2.3876953125,
+        "control_plus12_px": 2.541015625
+      },
+      "independent_aperture": {
+        "count": 28,
+        "width_range_m": [
+          0.03114720992743969,
+          0.10275671631097794
+        ],
+        "median_abs_error_px": 2.3652706426084933,
+        "p90_abs_error_px": 7.6110818776731275,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/92a60901ea98416f870941f4c861ca59.mcap",
+      "sha256": "0cd0a008beaf17797d08b143cd529364ce9aa59637de345eaa38bfbfd0228cb7",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 4,
+        "width_range_m": [
+          0.10300029197216234,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 22.309521745477387,
+        "p90_error_at_400px": 44.06943328893451
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 290,
+        "median_outline_mean_distance_px": 1.3232421875,
+        "control_minus12_px": 2.384765625,
+        "control_plus12_px": 3.0244140625
+      },
+      "independent_aperture": {
+        "count": 6,
+        "width_range_m": [
+          0.08411072939634323,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 5.172044288252309,
+        "p90_abs_error_px": 8.683233300821286,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/95f3e02dfbc6422187544330a2eaa041.mcap",
+      "sha256": "bc7ef49f8e1f4344ed9884a35b51216dadd72f5372a27ceee84609e00cbfa260",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 56,
+        "width_range_m": [
+          0.01332016009837389,
+          0.10190351983633901
+        ],
+        "median_error_at_400px": 5.010162558265094,
+        "p90_error_at_400px": 17.238292229540843
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 118,
+        "median_outline_mean_distance_px": 3.0068359375,
+        "control_minus12_px": 2.65234375,
+        "control_plus12_px": 3.125
+      },
+      "independent_aperture": {
+        "count": 48,
+        "width_range_m": [
+          0.0027269802521914244,
+          0.1026854638043852
+        ],
+        "median_abs_error_px": 5.189616686800221,
+        "p90_abs_error_px": 8.798847071014182,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/a637a43ebf5949a09ba481c2cb8bf1f3.mcap",
+      "sha256": "2e7a9c25c3f43cec6af0c5304f613a38150889d820eca8e9d8878043b19be428",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 318,
+        "median_outline_mean_distance_px": 1.3271484375,
+        "control_minus12_px": 2.8642578125,
+        "control_plus12_px": 3.3095703125
+      },
+      "independent_aperture": {
+        "count": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/a7102c76f9234e24b1ef70d3517f124b.mcap",
+      "sha256": "0e9805af2ce623030f5118f5b024b9b2342c752672cd03d3355aad9c220379b1",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 32,
+        "width_range_m": [
+          0.009947479702532291,
+          0.10263816061221608
+        ],
+        "median_error_at_400px": 8.228101128639949,
+        "p90_error_at_400px": 19.90320004665528
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 152,
+        "median_outline_mean_distance_px": 1.5146484375,
+        "control_minus12_px": 2.4453125,
+        "control_plus12_px": 2.9365234375
+      },
+      "independent_aperture": {
+        "count": 36,
+        "width_range_m": [
+          0.010238909767112817,
+          0.10263816061221608
+        ],
+        "median_abs_error_px": 4.567987717162225,
+        "p90_abs_error_px": 8.190490221338763,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/a899cf86e24e4dec81338ef271ad2ec6.mcap",
+      "sha256": "a0adb9575b8ebd55be100cc17b36771fb665df7c9ed957e60ccfda263ee7e938",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 170,
+        "median_outline_mean_distance_px": 1.5732421875,
+        "control_minus12_px": 3.9970703125,
+        "control_plus12_px": 3.4150390625
+      },
+      "independent_aperture": {
+        "count": 1,
+        "width_range_m": [
+          0.10251985490322113,
+          0.10251985490322113
+        ],
+        "median_abs_error_px": 121.39459198095955,
+        "p90_abs_error_px": 121.39459198095955,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/afc009937c574ab7a5a124a800b35338.mcap",
+      "sha256": "e94e1cbc80540d865913a07a9ca3de70a6ba4ad0f32655118fcbf91c25b36d6a",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 38,
+        "width_range_m": [
+          0.02790370774489015,
+          0.10242130987178788
+        ],
+        "median_error_at_400px": 13.989687067208205,
+        "p90_error_at_400px": 29.89537635566846
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 212,
+        "median_outline_mean_distance_px": 1.44970703125,
+        "control_minus12_px": 2.365234375,
+        "control_plus12_px": 2.326171875
+      },
+      "independent_aperture": {
+        "count": 47,
+        "width_range_m": [
+          0.026295527798291658,
+          0.10259001078654309
+        ],
+        "median_abs_error_px": 3.1179474917067864,
+        "p90_abs_error_px": 10.139070890907334,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/b1375b5a637a46b181da0d0853105537.mcap",
+      "sha256": "39e05310cb1894d220036e24561e349a17a63c3c09b40f0106531c895ef0ebc7",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 16,
+        "width_range_m": [
+          0.038643888881867344,
+          0.10254143949561421
+        ],
+        "median_error_at_400px": 16.47599874384465,
+        "p90_error_at_400px": 47.78030957854263
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 190,
+        "median_outline_mean_distance_px": 1.39013671875,
+        "control_minus12_px": 2.3115234375,
+        "control_plus12_px": 2.4736328125
+      },
+      "independent_aperture": {
+        "count": 20,
+        "width_range_m": [
+          0.02117178808512221,
+          0.1026051789522171
+        ],
+        "median_abs_error_px": 5.962164237871889,
+        "p90_abs_error_px": 123.52131715505145,
+        "errors_over_16px": 4
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/b44a852233524b5eb70e8f15fcb95ead.mcap",
+      "sha256": "b06a8c7bb85d7bbaeb065217f67a7f52817bd1770335b2058be2f7351f4dc76c",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 34,
+        "width_range_m": [
+          0.01265905424952507,
+          0.08454956932406696
+        ],
+        "median_error_at_400px": 8.463117690502862,
+        "p90_error_at_400px": 11.76386928643666
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 104,
+        "median_outline_mean_distance_px": 2.3828125,
+        "control_minus12_px": 3.4287109375,
+        "control_plus12_px": 3.6435546875
+      },
+      "independent_aperture": {
+        "count": 34,
+        "width_range_m": [
+          0.01265905424952507,
+          0.10296169704227105
+        ],
+        "median_abs_error_px": 6.690930670856744,
+        "p90_abs_error_px": 10.885431889145286,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/b66158a323ef4639a256340d7813dbc2.mcap",
+      "sha256": "b7f7ceaaa7a0967302053548b03b6def18f8c91bc1056172df783f28292d9454",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 58,
+        "width_range_m": [
+          0.011458293534815311,
+          0.10258622467517853
+        ],
+        "median_error_at_400px": 8.39082409624391,
+        "p90_error_at_400px": 17.315537349560884
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 162,
+        "median_outline_mean_distance_px": 1.705078125,
+        "control_minus12_px": 2.4951171875,
+        "control_plus12_px": 2.5322265625
+      },
+      "independent_aperture": {
+        "count": 40,
+        "width_range_m": [
+          0.011458293534815311,
+          0.10258622467517853
+        ],
+        "median_abs_error_px": 6.009643327485307,
+        "p90_abs_error_px": 12.24546372385754,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/b734026d89a444df8072709d673c54ea.mcap",
+      "sha256": "952632399cc7f9439f74a65082970917e5cf4e1dffb82be33dce40d117afe784",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 4,
+        "width_range_m": [
+          0.1026904433965683,
+          0.10269992053508759
+        ],
+        "median_error_at_400px": 14.671319819422665,
+        "p90_error_at_400px": 29.509790425936185
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 202,
+        "median_outline_mean_distance_px": 1.79345703125,
+        "control_minus12_px": 3.4150390625,
+        "control_plus12_px": 3.3779296875
+      },
+      "independent_aperture": {
+        "count": 3,
+        "width_range_m": [
+          0.1026904433965683,
+          0.1027630639886282
+        ],
+        "median_abs_error_px": 5.841140074494433,
+        "p90_abs_error_px": 6.949679433660231,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/bcb4bb59aaab446cbc7d07a071ccff9b.mcap",
+      "sha256": "52078a6ed976a36cabe251b79531cee22156821630ba44b5dc7596d0e3f867bf",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 20,
+        "width_range_m": [
+          0.015195419080555439,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 16.963761966357147,
+        "p90_error_at_400px": 35.48214756023183
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 168,
+        "median_outline_mean_distance_px": 1.5029296875,
+        "control_minus12_px": 2.572265625,
+        "control_plus12_px": 3.8798828125
+      },
+      "independent_aperture": {
+        "count": 27,
+        "width_range_m": [
+          0.01557313185185194,
+          0.10004499993079814
+        ],
+        "median_abs_error_px": 11.756984132260897,
+        "p90_abs_error_px": 176.91056985787495,
+        "errors_over_16px": 9
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/c2afea5ee9644facba161547eb6601bd.mcap",
+      "sha256": "3b0acab6be3c214a0e350c85794f8ab4e5e6d02f33e03e0977be45bad79b1612",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 34,
+        "width_range_m": [
+          0.028459599241614342,
+          0.10269992053508759
+        ],
+        "median_error_at_400px": 8.081257645930478,
+        "p90_error_at_400px": 21.06686229034987
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 196,
+        "median_outline_mean_distance_px": 2.044921875,
+        "control_minus12_px": 2.7001953125,
+        "control_plus12_px": 2.5419921875
+      },
+      "independent_aperture": {
+        "count": 30,
+        "width_range_m": [
+          0.028459599241614342,
+          0.10271802527113046
+        ],
+        "median_abs_error_px": 6.3646335542257475,
+        "p90_abs_error_px": 11.059666390093447,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/c459e1a688b64fc4989ccef17670e034.mcap",
+      "sha256": "7efd20af26acded91c0d0d683bb5c39b86da96691d2e51183b3086f813f1e424",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 6,
+        "width_range_m": [
+          0.03178134399762154,
+          0.10273116830803192
+        ],
+        "median_error_at_400px": 10.681584961554442,
+        "p90_error_at_400px": 14.983422759943672
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 178,
+        "median_outline_mean_distance_px": 1.40966796875,
+        "control_minus12_px": 2.1533203125,
+        "control_plus12_px": 2.326171875
+      },
+      "independent_aperture": {
+        "count": 33,
+        "width_range_m": [
+          0.01661168970167637,
+          0.1028229221701622
+        ],
+        "median_abs_error_px": 7.315812277778548,
+        "p90_abs_error_px": 9.851581481375286,
+        "errors_over_16px": 2
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/c45c56e931f24b1ea33266e1b3f533c0.mcap",
+      "sha256": "3a6799f11562ad614f82730fc94169da6cf4f59dfd9029fb6132a8983dff8e31",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 36,
+        "width_range_m": [
+          0.009030830022752562,
+          0.10287018120288849
+        ],
+        "median_error_at_400px": 8.811148600287869,
+        "p90_error_at_400px": 31.87043031327638
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 124,
+        "median_outline_mean_distance_px": 1.48876953125,
+        "control_minus12_px": 2.4833984375,
+        "control_plus12_px": 3.25
+      },
+      "independent_aperture": {
+        "count": 64,
+        "width_range_m": [
+          0.0022833060938864946,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 6.968533739683878,
+        "p90_abs_error_px": 123.67584506214102,
+        "errors_over_16px": 10
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/c8894aa81adc4698874547934e2663e3.mcap",
+      "sha256": "c9b1ca9fb119118d0cd4f2aebdce75e7d9f4e4db6d5f2440cd5bb9e178a29b0d",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 86,
+        "width_range_m": [
+          0.02675769478082657,
+          0.10269128222141016
+        ],
+        "median_error_at_400px": 6.859686789123476,
+        "p90_error_at_400px": 13.373619075322008
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 220,
+        "median_outline_mean_distance_px": 1.47998046875,
+        "control_minus12_px": 2.1630859375,
+        "control_plus12_px": 2.33203125
+      },
+      "independent_aperture": {
+        "count": 73,
+        "width_range_m": [
+          0.02675769478082657,
+          0.10276322343392401
+        ],
+        "median_abs_error_px": 3.413818332061453,
+        "p90_abs_error_px": 9.431899262645612,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/d5d94ac75d294870bb510400387c1b59.mcap",
+      "sha256": "ef0fb224eb32c54b36ee93f49f5095904ea647fdd4f48cca20652ef6d4e36685",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 6,
+        "width_range_m": [
+          0.027320824563503265,
+          0.05808174690865513
+        ],
+        "median_error_at_400px": 5.910141525342755,
+        "p90_error_at_400px": 14.732330489630035
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 122,
+        "median_outline_mean_distance_px": 2.552734375,
+        "control_minus12_px": 4.28125,
+        "control_plus12_px": 4.4140625
+      },
+      "independent_aperture": {
+        "count": 3,
+        "width_range_m": [
+          0.027320824563503265,
+          0.061934302568727964
+        ],
+        "median_abs_error_px": 7.27671115681278,
+        "p90_abs_error_px": 9.08243362994765,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/d6df29853c564c2088b4b087f8a3381f.mcap",
+      "sha256": "66e7fa391fe303a363cb6be03933133c73ac74cdf8ee5d092ae84946a7ee4193",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 10,
+        "width_range_m": [
+          0.10259570181369781,
+          0.10262413322925568
+        ],
+        "median_error_at_400px": 14.159282799045108,
+        "p90_error_at_400px": 29.527117636178108
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 316,
+        "median_outline_mean_distance_px": 1.3388671875,
+        "control_minus12_px": 2.544921875,
+        "control_plus12_px": 3.1484375
+      },
+      "independent_aperture": {
+        "count": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/e12f08c627134705be8f37bbce41d441.mcap",
+      "sha256": "5b30489480440dfa825cbe621b79a9fe113ec0b5edc430003477f77d876d1487",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 10,
+        "width_range_m": [
+          0.033666715025901794,
+          0.10236932491938297
+        ],
+        "median_error_at_400px": 17.131719154427575,
+        "p90_error_at_400px": 34.52034507461721
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 214,
+        "median_outline_mean_distance_px": 1.4658203125,
+        "control_minus12_px": 2.9111328125,
+        "control_plus12_px": 3.091796875
+      },
+      "independent_aperture": {
+        "count": 12,
+        "width_range_m": [
+          0.03458447754383087,
+          0.10266170896965275
+        ],
+        "median_abs_error_px": 4.089033999683053,
+        "p90_abs_error_px": 9.804667584520773,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/e25b07d3c4e3418584200e13c6927317.mcap",
+      "sha256": "f5e7fa172f0b70cfddf78b1a55652fef02cd49375d618d71a7bb08ee22f2d10a",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 364,
+        "median_outline_mean_distance_px": 1.3359375,
+        "control_minus12_px": 2.8603515625,
+        "control_plus12_px": 3.9697265625
+      },
+      "independent_aperture": {
+        "count": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/e4ab621144c44611b384fbba3fa99749.mcap",
+      "sha256": "efbcb8206345f553c2d85eafd9bc1aa36507e8f10a158e405747ee7f9fbf83f5",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 22,
+        "width_range_m": [
+          0.10270939767360687,
+          0.1028418242931366
+        ],
+        "median_error_at_400px": 6.013033902239061,
+        "p90_error_at_400px": 50.87707357258564
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 358,
+        "median_outline_mean_distance_px": 1.5859375,
+        "control_minus12_px": 2.7431640625,
+        "control_plus12_px": 3.328125
+      },
+      "independent_aperture": {
+        "count": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/eb38dc82bf35443ca04e7a1fb2e5de55.mcap",
+      "sha256": "cce8c75d9eca7016ab869717b7c2fff771f384e0c5a1688595063243734e37e0",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 6,
+        "width_range_m": [
+          0.013291975337531665,
+          0.0740818902850151
+        ],
+        "median_error_at_400px": 8.720302382516541,
+        "p90_error_at_400px": 31.187883570356085
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 142,
+        "median_outline_mean_distance_px": 1.33447265625,
+        "control_minus12_px": 2.388671875,
+        "control_plus12_px": 2.30078125
+      },
+      "independent_aperture": {
+        "count": 40,
+        "width_range_m": [
+          0.013291975337531665,
+          0.10266480146685975
+        ],
+        "median_abs_error_px": 7.361957325473739,
+        "p90_abs_error_px": 16.590915666547147,
+        "errors_over_16px": 4
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/f23f3f4d94f64ebc947f3e95f2f45826.mcap",
+      "sha256": "54d17c88de9ec3f99f03ed07f6a59ce43533abe1dc1c6b9a41e3169a7c1c470d",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 44,
+        "width_range_m": [
+          0.01678563944059854,
+          0.10297195383600967
+        ],
+        "median_error_at_400px": 11.280517369623594,
+        "p90_error_at_400px": 15.92747505574365
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 148,
+        "median_outline_mean_distance_px": 1.61181640625,
+        "control_minus12_px": 2.6259765625,
+        "control_plus12_px": 3.2216796875
+      },
+      "independent_aperture": {
+        "count": 47,
+        "width_range_m": [
+          0.0,
+          0.1002674080454631
+        ],
+        "median_abs_error_px": 7.932227734557614,
+        "p90_abs_error_px": 11.624755577396087,
+        "errors_over_16px": 3
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/f2d4c32a64884a4b9a599b55a3a07abb.mcap",
+      "sha256": "c0c24f52725f4ea898e8403bc0f1cf6ecf939f2e26c7a5f4d8c57b313d81e45a",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 10,
+        "width_range_m": [
+          0.02991802990436554,
+          0.10275993219217529
+        ],
+        "median_error_at_400px": 8.278052467432143,
+        "p90_error_at_400px": 45.918190801073834
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 152,
+        "median_outline_mean_distance_px": 1.361328125,
+        "control_minus12_px": 2.458984375,
+        "control_plus12_px": 2.716796875
+      },
+      "independent_aperture": {
+        "count": 29,
+        "width_range_m": [
+          0.005095310043543577,
+          0.10287962108850479
+        ],
+        "median_abs_error_px": 6.367235303531288,
+        "p90_abs_error_px": 25.41169508860954,
+        "errors_over_16px": 4
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/f3ce0861aeb04c539541b6f6e35f4ae4.mcap",
+      "sha256": "f1444530c2ae7944e760b6ccb85a4bb530c095b919c08a20e47df3228841cece",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 68,
+        "width_range_m": [
+          0.016085686162114143,
+          0.10244186756753962
+        ],
+        "median_error_at_400px": 5.125748542296666,
+        "p90_error_at_400px": 13.51260700083517
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 158,
+        "median_outline_mean_distance_px": 1.79541015625,
+        "control_minus12_px": 2.5029296875,
+        "control_plus12_px": 2.6767578125
+      },
+      "independent_aperture": {
+        "count": 56,
+        "width_range_m": [
+          0.016085686162114143,
+          0.10258622467517853
+        ],
+        "median_abs_error_px": 3.26596395951681,
+        "p90_abs_error_px": 8.794616093587877,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/fd63089189974c3f9cf7b9b13b3dd7cf.mcap",
+      "sha256": "a74da77ed3b524a0c320ad74f07e176739d0c9c4a075eb91e8ec5a2da5b99db0",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 30,
+        "width_range_m": [
+          0.014048709534108639,
+          0.07752972869181847
+        ],
+        "median_error_at_400px": 10.213234467803499,
+        "p90_error_at_400px": 13.937203385714312
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 130,
+        "median_outline_mean_distance_px": 2.712890625,
+        "control_minus12_px": 2.6611328125,
+        "control_plus12_px": 3.236328125
+      },
+      "independent_aperture": {
+        "count": 33,
+        "width_range_m": [
+          0.004677936434745789,
+          0.10287962108850479
+        ],
+        "median_abs_error_px": 5.160022320821724,
+        "p90_abs_error_px": 8.207902275320823,
+        "errors_over_16px": 0
+      },
+      "independent_linkage_markers": {
+        "width_range": [
+          0.004664474632591009,
+          0.1029362827539444
+        ],
+        "markers": [
+          {
+            "marker": 0,
+            "n": 174,
+            "median_dxdy": [
+              -0.7996085000183015,
+              1.3481468625072353
+            ],
+            "median_distance": 4.006220475820954
+          },
+          {
+            "marker": 1,
+            "n": 128,
+            "median_dxdy": [
+              -1.1572441622960241,
+              0.8833118934180249
+            ],
+            "median_distance": 4.330741424825996
+          },
+          {
+            "marker": 2,
+            "n": 168,
+            "median_dxdy": [
+              1.6737708684539143,
+              -0.3598339726061397
+            ],
+            "median_distance": 2.6433944505744895
+          },
+          {
+            "marker": 3,
+            "n": 106,
+            "median_dxdy": [
+              1.7389230011885957,
+              -0.5740162751347384
+            ],
+            "median_distance": 1.935918366611789
+          }
+        ]
+      },
+      "review_outcome": "geometry_supported_by_linkage_markers",
+      "visual_review": "Inspected the stable aperture frames with projected V3 pad silhouettes. Blue surroundings, occlusion or poor pad colour contrast can confound the colour detector."
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/54b4a1d08c3b440c892381ff1ea6dda7.mcap",
+      "sha256": "182c60fa2a2161158a26ce2c428812e567e25e19ace9605eb6ea337ff645f9c7",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 64,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 30.97695172078559,
+        "p90_error_at_400px": 44.848085735365615
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 200,
+        "median_outline_mean_distance_px": 4.263671875,
+        "control_minus12_px": 4.38671875,
+        "control_plus12_px": 4.33203125
+      },
+      "independent_aperture": {
+        "count": 70,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 106.38577284843112,
+        "p90_abs_error_px": 121.36664846648482,
+        "errors_over_16px": 63
+      },
+      "review_outcome": "reject_encoder_fault"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/b16a9597562d45f4a46d438240f2d664.mcap",
+      "sha256": "f9b4418db03ad14235efbc8e7c1ad76bedb6ad11641f5d78ef6a4ba2e0c1ba96",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 76,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 16.461561344428222,
+        "p90_error_at_400px": 45.65646591145295
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 202,
+        "median_outline_mean_distance_px": 3.798828125,
+        "control_minus12_px": 4.02734375,
+        "control_plus12_px": 3.552734375
+      },
+      "independent_aperture": {
+        "count": 65,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 83.40620151855254,
+        "p90_abs_error_px": 125.48525533592543,
+        "errors_over_16px": 51
+      },
+      "review_outcome": "reject_encoder_fault"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/d40eba0ef67346a88f46ea56b8b22baa.mcap",
+      "sha256": "d2151c8e6ba4c399b877b5e287b904e37b00805656072c811e92f2a311b59268",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 200,
+        "median_outline_mean_distance_px": 1.9853515625,
+        "control_minus12_px": 2.0517578125,
+        "control_plus12_px": 1.89794921875
+      },
+      "independent_aperture": {
+        "count": 6,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 124.68003995090706,
+        "p90_abs_error_px": 186.99931197763271,
+        "errors_over_16px": 6
+      },
+      "review_outcome": "reject_encoder_fault"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/e82a1651bad54187935cd9cb6ced0615.mcap",
+      "sha256": "84fbea7ab6849036c9d67a980013dc866908b9baccb24e1304b35d3fb49aab83",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 40,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 38.17783637390118,
+        "p90_error_at_400px": 52.88675985950336
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 206,
+        "median_outline_mean_distance_px": 1.849609375,
+        "control_minus12_px": 2.76953125,
+        "control_plus12_px": 2.5224609375
+      },
+      "independent_aperture": {
+        "count": 24,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 74.88690577857568,
+        "p90_abs_error_px": 111.08042377206776,
+        "errors_over_16px": 14
+      },
+      "review_outcome": "reject_encoder_fault"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0010/19826c585a5d44c6a022cfa4c04a8249.mcap",
+      "sha256": "83ebdf7ef8ba1484d9489a7b7e66dbf7b9d656a9aac60cf1a81c20954da3f632",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 108,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 30.93642133253216,
+        "p90_error_at_400px": 49.068859456240936
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 206,
+        "median_outline_mean_distance_px": 3.181640625,
+        "control_minus12_px": 3.37890625,
+        "control_plus12_px": 2.70703125
+      },
+      "independent_aperture": {
+        "count": 27,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 16.438538280582634,
+        "p90_abs_error_px": 114.76684696195436,
+        "errors_over_16px": 15
+      },
+      "review_outcome": "reject_encoder_fault"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0013/3ca644d9fbc642f9849a1cb649eb32ca.mcap",
+      "sha256": "d8b240ba0169c0d2ae6338c5aa33a34f49d8f8376c93919759e2fd92f00aeec3",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 8,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 36.37342243874396,
+        "p90_error_at_400px": 43.5264447800605
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 200,
+        "median_outline_mean_distance_px": 2.34765625,
+        "control_minus12_px": 2.701171875,
+        "control_plus12_px": 2.4970703125
+      },
+      "independent_aperture": {
+        "count": 8,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 0.8135056507788505,
+        "p90_abs_error_px": 119.41571008880743,
+        "errors_over_16px": 2
+      },
+      "review_outcome": "reject_encoder_fault"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0010/0eb1db5733144057bce2648f390212ff.mcap",
+      "sha256": "7d4e6689b5353b3b08ddea10438778c681de40cdfc1c911048320c7ea449eca1",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 8,
+        "width_range_m": [
+          0.046915644004644534,
+          0.050118740648031235
+        ],
+        "median_error_at_400px": 9.782780911901046,
+        "p90_error_at_400px": 30.856030599348543
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 142,
+        "median_outline_mean_distance_px": 1.3818359375,
+        "control_minus12_px": 2.0146484375,
+        "control_plus12_px": 2.6240234375
+      },
+      "independent_aperture": {
+        "count": 8,
+        "width_range_m": [
+          0.02659647725522518,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 132.02935925766764,
+        "p90_abs_error_px": 211.28170791324843,
+        "errors_over_16px": 7
+      },
+      "independent_linkage_markers": {
+        "width_range": [
+          0.025939719830227588,
+          0.10300199687480927
+        ],
+        "markers": [
+          {
+            "marker": 0,
+            "n": 119,
+            "median_dxdy": [
+              -0.5743101565431701,
+              0.9118067839616515
+            ],
+            "median_distance": 2.0493043110725573
+          },
+          {
+            "marker": 1,
+            "n": 98,
+            "median_dxdy": [
+              -0.7391155241020186,
+              0.6822865276859886
+            ],
+            "median_distance": 6.573526447355281
+          },
+          {
+            "marker": 2,
+            "n": 156,
+            "median_dxdy": [
+              0.6542152632402747,
+              0.11671765792084443
+            ],
+            "median_distance": 2.3253176111603375
+          },
+          {
+            "marker": 3,
+            "n": 113,
+            "median_dxdy": [
+              1.2467320369421202,
+              -0.19972430889642112
+            ],
+            "median_distance": 1.470230572917118
+          }
+        ]
+      },
+      "review_outcome": "geometry_supported_by_linkage_markers",
+      "visual_review": "Inspected the stable aperture frames with projected V3 pad silhouettes. Blue surroundings, occlusion or poor pad colour contrast can confound the colour detector."
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0010/1d6a3555aea542fcb8edd1928f075240.mcap",
+      "sha256": "ff2e95dfd4ad3741b0937dbfcab904cb65af69e25a8785750fd140df541fcc21",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 6,
+        "width_range_m": [
+          0.030120434078005697,
+          0.03424134477972984
+        ],
+        "median_error_at_400px": 3.8395505026536294,
+        "p90_error_at_400px": 9.332944503037055
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 156,
+        "median_outline_mean_distance_px": 1.4775390625,
+        "control_minus12_px": 2.05859375,
+        "control_plus12_px": 2.640625
+      },
+      "independent_aperture": {
+        "count": 17,
+        "width_range_m": [
+          0.029727506809449206,
+          0.10279978811740875
+        ],
+        "median_abs_error_px": 3.6226775641372626,
+        "p90_abs_error_px": 188.78090164669774,
+        "errors_over_16px": 7
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0010/20092a1d3f5141939822caaa171e9b81.mcap",
+      "sha256": "cbf55dceeb2faa0b2d65c4a63068827c25b590e756363147976339c0ccd8736c",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 16,
+        "width_range_m": [
+          0.03561418130993843,
+          0.04845631122589111
+        ],
+        "median_error_at_400px": 9.321641186700788,
+        "p90_error_at_400px": 20.67538532002472
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 148,
+        "median_outline_mean_distance_px": 1.1943359375,
+        "control_minus12_px": 2.1748046875,
+        "control_plus12_px": 2.1904296875
+      },
+      "independent_aperture": {
+        "count": 33,
+        "width_range_m": [
+          0.030265407511873885,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 62.4375995133465,
+        "p90_abs_error_px": 199.85124023726345,
+        "errors_over_16px": 21
+      },
+      "independent_linkage_markers": {
+        "width_range": [
+          0.030260924203059196,
+          0.10300199687480927
+        ],
+        "markers": [
+          {
+            "marker": 0,
+            "n": 149,
+            "median_dxdy": [
+              -0.5513583964459556,
+              0.5423660537291255
+            ],
+            "median_distance": 1.6238831325816199
+          },
+          {
+            "marker": 1,
+            "n": 105,
+            "median_dxdy": [
+              -0.8790982516287613,
+              0.577316953649472
+            ],
+            "median_distance": 1.2100247445324137
+          },
+          {
+            "marker": 2,
+            "n": 112,
+            "median_dxdy": [
+              1.0855355743362907,
+              -0.1906416494384615
+            ],
+            "median_distance": 1.4108782013778005
+          },
+          {
+            "marker": 3,
+            "n": 60,
+            "median_dxdy": [
+              1.8509101898182507,
+              -0.9550197031157239
+            ],
+            "median_distance": 9.359796878807273
+          }
+        ]
+      },
+      "review_outcome": "geometry_supported_by_linkage_markers",
+      "visual_review": "Inspected the stable aperture frames with projected V3 pad silhouettes. Blue surroundings, occlusion or poor pad colour contrast can confound the colour detector."
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0010/60abd02c4095486e97041b01f47a6bbb.mcap",
+      "sha256": "f90009069471f76f271b83e109a55b9ec188d65b0349271ddf1fc5462b3dc744",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 22,
+        "width_range_m": [
+          0.04153744876384735,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 5.656352476053588,
+        "p90_error_at_400px": 37.8399020320374
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 182,
+        "median_outline_mean_distance_px": 1.595703125,
+        "control_minus12_px": 2.734375,
+        "control_plus12_px": 3.1796875
+      },
+      "independent_aperture": {
+        "count": 44,
+        "width_range_m": [
+          0.039586812257766724,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 2.5243295954760754,
+        "p90_abs_error_px": 4.579135679657475,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0018/1a6654e4cb844bc4b852622556de043e.mcap",
+      "sha256": "a654ca7de2925227f5cd2d3c0a6df0190bdf7d5721176c9c7c906fcf9ce557a2",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 24,
+        "width_range_m": [
+          0.027655091136693954,
+          0.10298396646976471
+        ],
+        "median_error_at_400px": 11.009319233269968,
+        "p90_error_at_400px": 39.501123415385194
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 100,
+        "median_outline_mean_distance_px": 1.5400390625,
+        "control_minus12_px": 2.4248046875,
+        "control_plus12_px": 2.5556640625
+      },
+      "independent_aperture": {
+        "count": 10,
+        "width_range_m": [
+          0.03911301450601804,
+          0.10299316048622131
+        ],
+        "median_abs_error_px": 1.369895655179775,
+        "p90_abs_error_px": 28.57879017286341,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0018/1fbfb107b62347f8a84cef5763fb15d4.mcap",
+      "sha256": "5209c2c9830bc7a98e13196a23c4fdad3838d620a1509c4ab1f029eb7bd1be47",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 12,
+        "width_range_m": [
+          0.028092015191756834,
+          0.07803676427476937
+        ],
+        "median_error_at_400px": 16.28110298859184,
+        "p90_error_at_400px": 31.771121335273016
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 86,
+        "median_outline_mean_distance_px": 1.556640625,
+        "control_minus12_px": 2.4658203125,
+        "control_plus12_px": 2.4443359375
+      },
+      "independent_aperture": {
+        "count": 8,
+        "width_range_m": [
+          0.02809912897646427,
+          0.07790681719779968
+        ],
+        "median_abs_error_px": 38.37373524290598,
+        "p90_abs_error_px": 111.95927382784106,
+        "errors_over_16px": 6
+      },
+      "independent_linkage_markers": {
+        "width_range": [
+          0.028059182628198717,
+          0.10300199687480927
+        ],
+        "markers": [
+          {
+            "marker": 0,
+            "n": 100,
+            "median_dxdy": [
+              -0.1782684998154167,
+              1.604535192140247
+            ],
+            "median_distance": 1.9927903215749199
+          },
+          {
+            "marker": 1,
+            "n": 89,
+            "median_dxdy": [
+              -0.26836905164680047,
+              1.169744276608725
+            ],
+            "median_distance": 1.3555924698180577
+          },
+          {
+            "marker": 2,
+            "n": 81,
+            "median_dxdy": [
+              0.6308134690349334,
+              0.4663859694425696
+            ],
+            "median_distance": 2.793513100544364
+          },
+          {
+            "marker": 3,
+            "n": 43,
+            "median_dxdy": [
+              0.32593978232742415,
+              0.31961131087699357
+            ],
+            "median_distance": 10.28308402556433
+          }
+        ]
+      },
+      "review_outcome": "geometry_supported_by_linkage_markers",
+      "visual_review": "Inspected the stable aperture frames with projected V3 pad silhouettes. Blue surroundings, occlusion or poor pad colour contrast can confound the colour detector."
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0021/4b09b15f499d4c7f8a2abe5766ae9c3d.mcap",
+      "sha256": "4b401b2f6b54d70db2448f2bd0fcb0ba0bbce23bfa87d00da89a6300e70a1921",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 2,
+        "width_range_m": [
+          0.04896081984043121,
+          0.04896081984043121
+        ],
+        "median_error_at_400px": 21.191918630254325,
+        "p90_error_at_400px": 34.017765968926895
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 82,
+        "median_outline_mean_distance_px": 1.38720703125,
+        "control_minus12_px": 1.80517578125,
+        "control_plus12_px": 2.0166015625
+      },
+      "independent_aperture": {
+        "count": 9,
+        "width_range_m": [
+          0.023413764714343744,
+          0.07907616558795136
+        ],
+        "median_abs_error_px": 1.7736242735361998,
+        "p90_abs_error_px": 99.96085259995294,
+        "errors_over_16px": 3
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0021/8a9ed11e5b3d44dba7801e3c16798505.mcap",
+      "sha256": "5c291b31f65dd145c7b2013269549b4c505e7afa3d4970c6610d6d23192e9b6d",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 106,
+        "median_outline_mean_distance_px": 1.412109375,
+        "control_minus12_px": 1.78271484375,
+        "control_plus12_px": 2.048828125
+      },
+      "independent_aperture": {
+        "count": 7,
+        "width_range_m": [
+          0.028582129627466202,
+          0.04882213845849037
+        ],
+        "median_abs_error_px": 0.8783516752953631,
+        "p90_abs_error_px": 1.6614408041345714,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0026/668ea24e21684c89bbc9399ccdf93bed.mcap",
+      "sha256": "4294f1cb633d7f6a19c284ac96587a760a3798f44bdedaefdde1cfa59bb6330a",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 6,
+        "width_range_m": [
+          0.04613989992079807,
+          0.04996004116019761
+        ],
+        "median_error_at_400px": 2.5397686402704576,
+        "p90_error_at_400px": 3.7117122949258583
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 172,
+        "median_outline_mean_distance_px": 1.3271484375,
+        "control_minus12_px": 1.96728515625,
+        "control_plus12_px": 2.107421875
+      },
+      "independent_aperture": {
+        "count": 12,
+        "width_range_m": [
+          0.029398608534060268,
+          0.04996004116019761
+        ],
+        "median_abs_error_px": 0.7836025220180147,
+        "p90_abs_error_px": 3.0507646530540455,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0026/f2105ecde53f4b9895c9e692494a64bd.mcap",
+      "sha256": "243cf1000e94985b27f8d2214a5a7208a92e632153d6391f4b63a0ef834f6786",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 2,
+        "width_range_m": [
+          0.03687609944851799,
+          0.03687609944851799
+        ],
+        "median_error_at_400px": 24.429214110130815,
+        "p90_error_at_400px": 34.27781242993913
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 156,
+        "median_outline_mean_distance_px": 1.119140625,
+        "control_minus12_px": 1.69091796875,
+        "control_plus12_px": 1.421875
+      },
+      "independent_aperture": {
+        "count": 1,
+        "width_range_m": [
+          0.0453250470754802,
+          0.0453250470754802
+        ],
+        "median_abs_error_px": 116.58158685743277,
+        "p90_abs_error_px": 116.58158685743277,
+        "errors_over_16px": 1
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0027/a099a2cadc2f4a18b26b8322be2d3c2d.mcap",
+      "sha256": "450c1c6014235229c62a41153df14dae95dd2ad45cba46d86e3d3ec81aea39ed",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 0
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 150,
+        "median_outline_mean_distance_px": 1.28759765625,
+        "control_minus12_px": 2.1064453125,
+        "control_plus12_px": 2.2392578125
+      },
+      "independent_aperture": {
+        "count": 14,
+        "width_range_m": [
+          0.026936393231153488,
+          0.07103346288204193
+        ],
+        "median_abs_error_px": 1.7240364047709846,
+        "p90_abs_error_px": 99.53478021394986,
+        "errors_over_16px": 4
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_snacks/0026/56d0237279794bd0adf6efb465e3df4c.mcap",
+      "sha256": "167b2ad3bb714d9b8ebd41d212bb533fa363b5899f5f9ac1ba9327b4db3bf2af",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 12,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 17.117492954536964,
+        "p90_error_at_400px": 34.482826901860975
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 208,
+        "median_outline_mean_distance_px": 1.48876953125,
+        "control_minus12_px": 2.732421875,
+        "control_plus12_px": 3.3115234375
+      },
+      "independent_aperture": {
+        "count": 15,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 8.508412963981527,
+        "p90_abs_error_px": 35.37591266151441,
+        "errors_over_16px": 5
+      },
+      "review_outcome": "reject_encoder_fault"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_snacks/0030/4d8664434c5b44c0b36081e5333a8362.mcap",
+      "sha256": "165690199ed9cb20e74caa9993ef0dfabc5b4f603ecac1ccaa20ec1f9658fc49",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 24,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 39.398913378298985,
+        "p90_error_at_400px": 41.27649074751658
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 204,
+        "median_outline_mean_distance_px": 1.92578125,
+        "control_minus12_px": 2.1728515625,
+        "control_plus12_px": 2.1103515625
+      },
+      "independent_aperture": {
+        "count": 25,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 80.14451049042862,
+        "p90_abs_error_px": 122.75434213935762,
+        "errors_over_16px": 19
+      },
+      "review_outcome": "reject_encoder_fault"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_soft_objects/0034/73eedfb5abf14c1a8bdeca460337bb28.mcap",
+      "sha256": "883470cab92e21df739175a5ba515cd09e14db2a1acb09d856f019eb08bd29c0",
+      "hand": 0,
+      "evidence": "supported",
+      "silhouette_centroids": {
+        "pad_observations": 34,
+        "width_range_m": [
+          0.03174293029379238,
+          0.10290206274415752
+        ],
+        "median_error_at_400px": 3.15105002035681,
+        "p90_error_at_400px": 13.12663747979962
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 156,
+        "median_outline_mean_distance_px": 1.3330078125,
+        "control_minus12_px": 2.7412109375,
+        "control_plus12_px": 2.734375
+      },
+      "independent_aperture": {
+        "count": 41,
+        "width_range_m": [
+          0.01827017217874527,
+          0.1029146646911274
+        ],
+        "median_abs_error_px": 1.3302034642684077,
+        "p90_abs_error_px": 7.483361873090104,
+        "errors_over_16px": 0
+      },
+      "review_outcome": "geometry_supported"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/4d104e6b0b9644f68a2599f2ed7147e2.mcap",
+      "sha256": "fd7a85c72c0e3f346f51b1e7a1e77911cee77f39bd710ccacbd4259e0ec72d0a",
+      "hand": 0,
+      "evidence": "review",
+      "silhouette_centroids": {
+        "pad_observations": 36,
+        "width_range_m": [
+          0.10300199687480927,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 36.44337839059135,
+        "p90_error_at_400px": 46.44409470911497
+      },
+      "gray_outline": {
+        "visible_pad_outlines": 74,
+        "median_outline_mean_distance_px": 2.1259765625,
+        "control_minus12_px": 2.1533203125,
+        "control_plus12_px": 1.9892578125
+      },
+      "independent_aperture": {
+        "count": 51,
+        "width_range_m": [
+          0.0,
+          0.10300199687480927
+        ],
+        "median_abs_error_px": 141.73378271602633,
+        "p90_abs_error_px": 166.05553486758913,
+        "errors_over_16px": 51
+      },
+      "review_outcome": "reject_encoder_fault"
+    }
+  ],
+  "pin_reference": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/01a3a76b0c194652941550a82997eeb0.mcap",
+  "pin_method": "Four silver pivot heads in the parallelogram linkage. Use local bright blobs, empirically calibrate each marker residual on a distinct labelled V3 recording, then compare median xy errors on stable encoder intervals in the five selected candidates. Calculated at width 400 pixels.",
+  "counts": {
+    "ambiguous_left_group": 96,
+    "supported_nonconstant_in_left_group": 88,
+    "encoder_faults_in_left_group": 8,
+    "separate_left_fault_group": 1,
+    "supported_right_group": 7
+  }
+}

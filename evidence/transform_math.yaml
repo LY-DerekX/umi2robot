@@ -1,0 +1,10 @@
+item: transform_math
+claim: 位姿到 TCP 的变换乘法顺序和方向正确，四元数按 xyzw 解释
+scope: 全部数据源（不含任何真实设备参数）
+basis: 手算参照样例，见 tests/test_reference_tcp.py 的文件说明
+samples: 两个构造样例：绕 x 轴 90° 的四元数，相机在 (1, 2, 0.5) 绕 x 轴 90° 且 TCP 在相机 z 轴前方 0.1 m
+method: 代码结果与手算结果比对，并确认乘反、方向反两种错误写法得不到手算结果
+result: 旋转矩阵与手算一致，TCP 世界坐标为 (1, 1.9, 0.5)，两种错误写法都对不上
+uncertainty: 数值误差在 numpy 默认容差内。只验证变换数学，不证明任何设备的 TCP 参数正确
+conclusion: 通过
+version: geom-1

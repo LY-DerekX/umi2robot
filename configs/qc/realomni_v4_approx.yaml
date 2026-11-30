@@ -1,0 +1,124 @@
+# 允许限定录制的近似 TCP，L0 记录 warn；其余必需检查和物理语义证据要求保留。
+version: qc-realomni-v4-approx-0.1
+purpose: realomni_v4_approximate_offline
+stages:
+  L0:
+    required:
+    - l0_readable
+    - l0_topics
+    - l0_time_semantics
+    - l0_units
+    - l0_width_range
+    - l0_width_constant
+    - l0_device_version
+    critical:
+    - l0_readable
+    - l0_topics
+    - l0_time_semantics
+    - l0_units
+    - l0_width_range
+    - l0_width_constant
+    - l0_device_version
+    na_exempt: []
+    diagnostic:
+    - l0_calibration
+    - l0_gaps
+    - l0_pose_jumps
+    - l0_frame_change
+    - l0_bitrate
+    - l0_pose_gyro
+  L1:
+    required:
+    - l1_grid
+    - l1_values
+    - l1_image_refs
+    - l1_interp_span
+    - l1_min_length
+    - l1_provenance
+    - l1_motion
+    - l1_gripper
+    critical:
+    - l1_grid
+    - l1_values
+    - l1_image_refs
+    - l1_interp_span
+    - l1_min_length
+    - l1_provenance
+    na_exempt: []
+    diagnostic:
+    - l1_retention
+  L2:
+    required:
+    - l2_finalized
+    - l2_readable
+    - l2_features
+    - l2_stats
+    - l2_roundtrip
+    - l2_manifest
+    critical:
+    - l2_finalized
+    - l2_readable
+    - l2_features
+    - l2_stats
+    - l2_roundtrip
+    - l2_manifest
+    na_exempt: []
+    diagnostic:
+    - l2_visual
+evidence:
+  semantics:
+  - transform_math
+  - tcp_params:{device_version}
+  - reference_point:{source}
+  - clock_relation:{source}
+  - image_width_sync:{source}
+  - opening_range:{source}
+  - hand_frames:{source}
+  accuracy:
+  - scale_error:{device_version}
+  - pose_sync_error:{device_version}
+thresholds:
+  L0:
+    gaps:
+      invalid_if_over_ms: 50
+    pose_jumps:
+      invalid_if_over_m: 0.05
+    frame_change:
+      repeat_mad: 1.0
+    bitrate:
+      bpp_h264_note: 0.08
+    pose_gyro:
+      min_excitation_rad_s: 0.5
+      min_peak_ratio: 2.0
+      window_s: 8
+    units:
+      gripper_range_m:
+      - 0.0
+      - 0.103
+      gripper_range_tolerance_m: 0.0003
+      gripper_range_tolerance_basis: 厂商规格开合转轴旋转精度 ±0.2°（docs.genrobot.ai/products/das-gripper）乘数据集
+        URDF DAS_Gripper_V3 全开端 dW/dq 85.4 mm/rad，约 ±0.30 mm；假设转轴与手指关节 1:1 转动，未核实。证据登记见
+        opening_range:realomni
+      gripper_range_reject_fraction: 0.5
+    tcp:
+      allow_approximate: true
+  L1:
+    grid:
+      step_tolerance_ns: 1
+    image_refs:
+      max_offset_ms: 16.7
+    interp_span:
+      pose_max_ms: 50
+      width_max_ms: 30
+    min_length:
+      seconds: 2.0
+    rotation:
+      tol: 0.0001
+    motion:
+      speed_p99_max_mps: 1.5
+  L2:
+    roundtrip_tol:
+      position_m: 0.0001
+      rot6d: 0.0001
+      gripper_m: 0.0001
+    visual_sample_ratio: 0.05

@@ -1,0 +1,15 @@
+# flip_cup_upright 任务交付，V4 分支：两手明确标 V4 的录制，沿用 V4 型号级近似配置。步骤见同目录 README.md。
+id: flip_cup_upright_v4
+source: configs/sources/realomni_v4_family_approx.yaml
+convert: configs/convert/realomni_v4_family_approx.yaml
+qc: configs/qc/realomni_v4_approx.yaml
+robot_qc:
+  config: configs/robot_qc/bi_so101_pilot.yaml
+data:
+  root: RealOmni UMI data
+  manifest: configs/tasks/flip_cup_upright/v4.csv
+hash_raw_content: true
+workers: 16
+run_root: ../../../runs
+acceptance:
+  config: configs/acceptance/acc-v4-family-approx-0.1.yaml

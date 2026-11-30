@@ -1,0 +1,5 @@
+# Visual review 2026-11-05: the right gripper changes opening while all 1,960 encoder values stay fixed.
+# Evidence, exact source digest and original frame digests: evidence/reviews/realomni_00928_right.json
+# sensor_fault denotes unusable opening data; hardware vs recording/mapping failure is not established.
+"Organize_Clutter/desktop_object_sorting/00002/00928.mcap":
+  right: sensor_fault

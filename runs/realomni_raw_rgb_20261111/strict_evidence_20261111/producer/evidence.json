@@ -1,0 +1,215 @@
+{
+  "retrieved_at": "2026-11-11",
+  "producer": {
+    "official_documentation": "https://docs.genrobot.ai/products/matrix-studio",
+    "image_repository": "genrobot/matrix-studio",
+    "tag": "0.2.10",
+    "immutable_image_reference": "genrobot/matrix-studio@sha256:8415f61d82c01f91e40afcc5d698da8a2b9fef9e1e02ae8a816aa2342e133661",
+    "manifest_digest": "sha256:8415f61d82c01f91e40afcc5d698da8a2b9fef9e1e02ae8a816aa2342e133661",
+    "manifest_url": "https://registry-1.docker.io/v2/genrobot/matrix-studio/manifests/sha256:8415f61d82c01f91e40afcc5d698da8a2b9fef9e1e02ae8a816aa2342e133661",
+    "dockerhub_tag_url": "https://hub.docker.com/r/genrobot/matrix-studio/tags?name=0.2.10",
+    "config_digest": "sha256:7772ae847bc94b3c3a073924962e38ca8cf1083d66e4623504dc658e413dc1e0",
+    "image_created_at": "2026-02-06T11:13:43.246769934+08:00",
+    "provenance_note": "Official Matrix Studio documentation links genrobot/matrix-studio. Public registry manifest and selected source layers fetched and SHA256-verified. No image run; no deobfuscation; no source repository commit is available for this closed distribution."
+  },
+  "sources": [
+    {
+      "name": "mcap_convert_to_rosbag2.py",
+      "archived_path": "/tmp/realomni-producer-contract/mcap_convert_to_rosbag2.py",
+      "layer_index": 52,
+      "layer_digest": "sha256:7317400f5c09c1e69a8ada5e8d43bc6478cb3104f4027b257d53151257896508",
+      "path_in_layer": "build/src/mcap_convert_to_rosbag2.py",
+      "file_sha256": "069201e02d81fee72f55ddb8d54c94b4dcae8edabe321a23df9b78616bac73ea",
+      "source_status": "plain build source shipped in OCI layer; obfuscated runtime copy later created"
+    },
+    {
+      "name": "merge_odom_to_mcap.py",
+      "archived_path": "/tmp/realomni-producer-contract/merge_odom_to_mcap.py",
+      "layer_index": 55,
+      "layer_digest": "sha256:7cd68b98bc9561443181c2bc56510ab913a43e1f160a6b5caf06497ee6b10928",
+      "path_in_layer": "build/src/merge_odom_to_mcap.py",
+      "file_sha256": "d75751f19030b52d6cf55b98c49db97c7558de3b7cda31cbb3dde96d7dfe7c8b",
+      "source_status": "plain build source shipped in OCI layer; obfuscated runtime copy later created"
+    },
+    {
+      "name": "pipeline_main.py",
+      "archived_path": "/tmp/realomni-producer-contract/pipeline_main.py",
+      "layer_index": 57,
+      "layer_digest": "sha256:52264b22efbb207c043e1754d472045d18732ea54ad4c9f29ecd63e808722e2b",
+      "path_in_layer": "build/src/pipeline/main.py",
+      "file_sha256": "1cdbeb4e85df2af6cfaebf88674d38c461efc1756276bfe3b70bfbab0d9abb64",
+      "source_status": "plain build source shipped in OCI layer; obfuscated runtime copy later created"
+    },
+    {
+      "name": "pipeline_ros_commands.py",
+      "archived_path": "/tmp/realomni-producer-contract/pipeline_ros_commands.py",
+      "layer_index": 57,
+      "layer_digest": "sha256:52264b22efbb207c043e1754d472045d18732ea54ad4c9f29ecd63e808722e2b",
+      "path_in_layer": "build/src/pipeline/ros_commands.py",
+      "file_sha256": "ea17a71299fd0a0c6a5c3ee3fb4e8defb6e9675c5db431ae9861f58e812d292a",
+      "source_status": "plain build source shipped in OCI layer; obfuscated runtime copy later created"
+    },
+    {
+      "name": "historical_merge_odom_to_mcap.py",
+      "archived_path": "/tmp/realomni-producer-contract/historical_merge_odom_to_mcap.py",
+      "layer_index": 19,
+      "layer_digest": "sha256:b6801ea1a8c095a9c2b85b885761bd09865442acb09f1431299c622df5c2ecef",
+      "path_in_layer": "app/scripts/merge_odom_to_mcap.py",
+      "file_sha256": "9fc5a1f9765521288f8a0db6ecf5c428de4123266824abc4958a6419f4cfb3df",
+      "source_status": "historical overwritten source revision shipped in OCI layer"
+    }
+  ],
+  "confirmed_software_conventions": [
+    {
+      "claim": "Position values used for eef_pose and RobotInfo.base_link are in metres by the producer software convention.",
+      "evidence_kind": "direct units in producer validation plus exact unchanged serialization dataflow",
+      "support": [
+        {
+          "source": "merge_odom_to_mcap.py",
+          "start_line": 100,
+          "end_line": 105,
+          "text": "# - 人手快速挥动的最大平移速度约 2-3 m/s\n# - 人手快速转动的最大角速度约 5-10 rad/s（约 300-600°/s）\n# - VIO 估计失败时可能出现瞬间跳跃几米甚至更多的情况\n\n# 平移速度阈值 (m/s) - 超过此值认为轨迹异常\nMAX_TRANSLATION_VELOCITY = 3.0  # m/s，考虑到手持设备快速移动"
+        },
+        {
+          "source": "merge_odom_to_mcap.py",
+          "start_line": 183,
+          "end_line": 194,
+          "text": "def validate_trajectory(odom_data: List[Dict], \n                       max_trans_vel: float = MAX_TRANSLATION_VELOCITY,\n                       max_ang_vel: float = MAX_ANGULAR_VELOCITY) -> Tuple[bool, str, dict]:\n    \"\"\"\n    验证轨迹数据的有效性，检测是否有异常快速变化（可能是VIO估计失败）\n    \n    Args:\n        odom_data: 位姿数据列表\n        max_trans_vel: 最大允许平移速度 (m/s)\n        max_ang_vel: 最大允许角速度 (rad/s)\n        \n    Returns:"
+        },
+        {
+          "source": "merge_odom_to_mcap.py",
+          "start_line": 222,
+          "end_line": 235,
+          "text": "        \n        # 计算时间间隔 (秒)\n        dt = (curr['timestamp_ns'] - prev['timestamp_ns']) / 1e9\n        \n        if dt <= 0:\n            print_warning(f\"帧 {i} 时间间隔为 0 或负值，跳过\")\n            continue\n        \n        # 计算平移距离和速度\n        dx = curr['position']['x'] - prev['position']['x']\n        dy = curr['position']['y'] - prev['position']['y']\n        dz = curr['position']['z'] - prev['position']['z']\n        distance = np.sqrt(dx**2 + dy**2 + dz**2)\n        trans_vel = distance / dt"
+        },
+        {
+          "source": "merge_odom_to_mcap.py",
+          "start_line": 458,
+          "end_line": 479,
+          "text": "        for idx, odom in enumerate(odom_data):\n            timestamp_ns = odom['timestamp_ns']\n\n            # 创建 Pose 消息\n            pose_msg = Pose()\n            pose_msg.position.x = odom['position']['x']\n            pose_msg.position.y = odom['position']['y']\n            pose_msg.position.z = odom['position']['z']\n            pose_msg.orientation.x = odom['orientation']['x']\n            pose_msg.orientation.y = odom['orientation']['y']\n            pose_msg.orientation.z = odom['orientation']['z']\n            pose_msg.orientation.w = odom['orientation']['w']\n\n            # 创建 RobotInfo 消息\n            robot_info = RobotInfo()\n            robot_info.frame_id = \"robot_info\"\n            robot_info.robot_name = \"das_gripper\"\n\n            # 设置 base_link\n            base_link = RobotLinkInfo()\n            base_link.name = \"base_link\"\n            base_link.transform.CopyFrom(pose_msg)"
+        },
+        {
+          "source": "merge_odom_to_mcap.py",
+          "start_line": 589,
+          "end_line": 615,
+          "text": "        for idx, odom in enumerate(odom_data):\n            timestamp_ns = odom['timestamp_ns']\n\n            # 1. 生成世界坐标系位姿消息\n            pose_msg_world = Pose()\n            pose_msg_world.position.x = odom['position']['x']\n            pose_msg_world.position.y = odom['position']['y']\n            pose_msg_world.position.z = odom['position']['z']\n            pose_msg_world.orientation.x = odom['orientation']['x']\n            pose_msg_world.orientation.y = odom['orientation']['y']\n            pose_msg_world.orientation.z = odom['orientation']['z']\n            pose_msg_world.orientation.w = odom['orientation']['w']\n\n            pose_in_frame_world = PoseInFrame()\n            pose_in_frame_world.pose.CopyFrom(pose_msg_world)\n            pose_in_frame_world.frame_id = \"world\"\n\n            header_world = Header()\n            header_world.timestamp = int(timestamp_ns)\n            header_world.module_name = \"VIO\"\n            header_world.sequence_num = idx\n            header_world.topic_name = \"/robot0/vio/eef_pose\"\n            header_world.expect_hz = float(expect_hz)\n            header_world.version = vio_version\n            pose_in_frame_world.header.CopyFrom(header_world)\n            world_msgs.append(\n                (pose_in_frame_world, int(timestamp_ns), int(timestamp_ns)))"
+        }
+      ],
+      "scope": "Confirms represented unit, not VIO metric accuracy or device calibration; corpus applicability should also be checked with shipped viewer and raw eef/base_link equivalence."
+    },
+    {
+      "claim": "Original camera and IMU Header.timestamp is treated as nanoseconds and mapped directly to ROS Header.stamp.",
+      "evidence_kind": "direct statement and code",
+      "support": [
+        {
+          "source": "mcap_convert_to_rosbag2.py",
+          "start_line": 126,
+          "end_line": 145,
+          "text": "    Note:\n        - Linear acceleration is converted from g to m/s² (multiplied by 9.80665)\n        - Angular velocity is assumed to be in rad/s (standard unit)\n    \"\"\"\n    # Extract timestamp from header (in nanoseconds)\n    timestamp_ns = decoded_msg.header.timestamp\n    \n    # Get Quaternion type\n    QuaternionMsg = typestore.types['geometry_msgs/msg/Quaternion']\n    \n    # Conversion factor: 1g = 9.80665 m/s²\n    GRAVITY = 9.80665\n    \n    # Create ROS2 Imu message\n    imu_msg = ImuMsg(\n        header=HeaderMsg(\n            stamp=TimeMsg(\n                sec=int(timestamp_ns // 1e9),\n                nanosec=int(timestamp_ns % 1e9),\n            ),"
+        },
+        {
+          "source": "mcap_convert_to_rosbag2.py",
+          "start_line": 187,
+          "end_line": 192,
+          "text": "    # Extract timestamp from header or direct timestamp field\n    if hasattr(decoded_msg, 'header') and decoded_msg.header:\n        timestamp_ns = decoded_msg.header.timestamp\n    else:\n        print(f\"✗ No timestamp found in message: {decoded_msg}\")\n        timestamp_ns = 0"
+        },
+        {
+          "source": "mcap_convert_to_rosbag2.py",
+          "start_line": 285,
+          "end_line": 294,
+          "text": "    # Create ROS2 CompressedImage message\n    compressed_img_msg = CompressedImageMsg(\n        header=HeaderMsg(\n            stamp=TimeMsg(\n                sec=int(timestamp_ns // 1e9),\n                nanosec=int(timestamp_ns % 1e9),\n            ),\n            frame_id=frame_id,\n        ),\n        format=output_format,"
+        }
+      ],
+      "scope": "No acquisition-event (exposure start/mid/end), epoch or hardware clock accuracy defined."
+    },
+    {
+      "claim": "VIO eef_pose Header.timestamp is nanoseconds; RTABMap pose timestamps read as seconds are multiplied by 1e9 and reused for MCAP Header/log_time/publish_time.",
+      "evidence_kind": "direct code and comments",
+      "support": [
+        {
+          "source": "pipeline_ros_commands.py",
+          "start_line": 256,
+          "end_line": 278,
+          "text": "def export_poses(db_path: str, work_dir: str) -> Optional[str]:\n    \"\"\"\n    导出位姿数据\n\n    Args:\n        db_path: 数据库路径\n        work_dir: 工作目录\n\n    Returns:\n        poses 文件路径，失败返回 None\n    \"\"\"\n    from .utils import find_poses_file\n\n    # 切换到工作目录并导出\n    original_dir = os.getcwd()\n    os.chdir(work_dir)\n\n    try:\n        run_command(f'rtabmap-export --poses \"{db_path}\"', check=False)\n    finally:\n        os.chdir(original_dir)\n\n    # 查找生成的文件"
+        },
+        {
+          "source": "merge_odom_to_mcap.py",
+          "start_line": 377,
+          "end_line": 405,
+          "text": "                    # 格式: timestamp x y z qx qy qz qw id\n                    parts = line.split()\n                    if len(parts) < 8:\n                        print_warning(f\"跳过无效行 {data_line_num}: {line}\")\n                        continue\n\n                    try:\n                        timestamp_sec = float(parts[0])\n                        x = float(parts[1])\n                        y = float(parts[2])\n                        z = float(parts[3])\n                        qx = float(parts[4])\n                        qy = float(parts[5])\n                        qz = float(parts[6])\n                        qw = float(parts[7])\n                        # id = int(parts[8]) if len(parts) > 8 else data_line_num\n\n                        # 时间戳从秒转换为纳秒\n                        timestamp_ns = int(timestamp_sec * 1_000_000_000)\n\n                        odom_entry = {\n                            'timestamp_ns': timestamp_ns,\n                            'position': {\n                                'x': x,\n                                'y': y,\n                                'z': z,\n                            },\n                            'orientation': {\n                                'x': qx,"
+        },
+        {
+          "source": "merge_odom_to_mcap.py",
+          "start_line": 606,
+          "end_line": 615,
+          "text": "            header_world = Header()\n            header_world.timestamp = int(timestamp_ns)\n            header_world.module_name = \"VIO\"\n            header_world.sequence_num = idx\n            header_world.topic_name = \"/robot0/vio/eef_pose\"\n            header_world.expect_hz = float(expect_hz)\n            header_world.version = vio_version\n            pose_in_frame_world.header.CopyFrom(header_world)\n            world_msgs.append(\n                (pose_in_frame_world, int(timestamp_ns), int(timestamp_ns)))"
+        }
+      ],
+      "scope": "Serialization convention only; original sensor event timestamp semantics are retained but not further specified."
+    },
+    {
+      "claim": "Producer intends pose timestamps to align to original sensor header time, rather than processing runtime.",
+      "evidence_kind": "direct historical source comment and code",
+      "support": [
+        {
+          "source": "historical_merge_odom_to_mcap.py",
+          "start_line": 136,
+          "end_line": 160,
+          "text": "                for connection, timestamp, rawdata in reader.messages(connections=connections):\n                    # 反序列化消息\n                    msg = self.typestore.deserialize_cdr(rawdata, connection.msgtype)\n                    \n                    # 提取位姿数据\n                    pose = msg.pose.pose\n                    \n                    # 使用消息 header.stamp 中的时间戳（与原始传感器数据对齐）\n                    # 而不是 rosbag 记录时间（那是脚本运行时的时间）\n                    header_timestamp_ns = msg.header.stamp.sec * 1_000_000_000 + msg.header.stamp.nanosec\n                    \n                    odom_entry = {\n                        'timestamp_ns': header_timestamp_ns,  # 使用 header.stamp 时间戳\n                        'position': {\n                            'x': pose.position.x,\n                            'y': pose.position.y,\n                            'z': pose.position.z,\n                        },\n                        'orientation': {\n                            'x': pose.orientation.x,\n                            'y': pose.orientation.y,\n                            'z': pose.orientation.z,\n                            'w': pose.orientation.w,\n                        }\n                    }"
+        },
+        {
+          "source": "historical_merge_odom_to_mcap.py",
+          "start_line": 267,
+          "end_line": 294,
+          "text": "            timestamp_ns = odom['timestamp_ns']\n            \n            # 创建 Pose 消息\n            pose_msg = Pose()\n            pose_msg.position.x = odom['position']['x']\n            pose_msg.position.y = odom['position']['y']\n            pose_msg.position.z = odom['position']['z']\n            pose_msg.orientation.x = odom['orientation']['x']\n            pose_msg.orientation.y = odom['orientation']['y']\n            pose_msg.orientation.z = odom['orientation']['z']\n            pose_msg.orientation.w = odom['orientation']['w']\n            \n            # 创建 PoseInFrame 消息\n            pose_in_frame = PoseInFrame()\n            pose_in_frame.pose.CopyFrom(pose_msg)\n            pose_in_frame.frame_id = \"world\"  # 默认参考系为 world\n            \n            # 设置 Header\n            header = Header()\n            header.timestamp = int(timestamp_ns)\n            header.module_name = \"VIO\"\n            header.sequence_num = idx\n            header.topic_name = \"/robot0/vio/eef_pose\"\n            header.expect_hz = float(expect_hz)\n            \n            pose_in_frame.header.CopyFrom(header)\n            \n            pose_in_frame_msgs.append((pose_in_frame, int(timestamp_ns), int(timestamp_ns)))"
+        }
+      ],
+      "scope": "Earlier overwritten source revision in same shipped image. Supports intended convention, not proof every corpus file was produced by this exact revision."
+    },
+    {
+      "claim": "Producer bimanual pipeline treats device pose timestamps as comparable on one recorded axis: it selects the later first timestamp and removes earlier rows without clock offset/drift rescaling.",
+      "evidence_kind": "behavior-derived software contract",
+      "support": [
+        {
+          "source": "pipeline_main.py",
+          "start_line": 62,
+          "end_line": 75,
+          "text": "def align_poses_timestamps(poses_file: str, nodes1: int, nodes2: int,\n                           cropped_mcap1: str, cropped_mcap2: str) -> Tuple[bool, int, int]:\n    \"\"\"\n    对齐merge_poses.txt中两组pose的有效起始时间戳\n    \n    直接基于poses.txt的第一行时间戳，以较晚的开始时间戳为基准，\n    删除另一个设备中早于基准的所有数据\n    \n    Args:\n        poses_file: poses文件路径\n        nodes1: Device 1的节点数（第一组pose的行数）\n        nodes2: Device 2的节点数（第二组pose的行数）\n        cropped_mcap1: Device 1的MCAP文件路径（未使用，保留以兼容接口）\n        cropped_mcap2: Device 2的MCAP文件路径（未使用，保留以兼容接口）"
+        },
+        {
+          "source": "pipeline_main.py",
+          "start_line": 98,
+          "end_line": 129,
+          "text": "                    timestamp_sec = float(parts[0])\n                    timestamp_ns = int(timestamp_sec * 1_000_000_000)\n                    \n                    # 记录第一个设备的第一行时间戳\n                    if data_line_num == 1:\n                        first_timestamp1_ns = timestamp_ns\n                        # print_info(f\"Device 1 第一行时间戳: {timestamp_sec:.6f} s\")\n                    \n                    # 记录第二个设备的第一行时间戳\n                    if data_line_num == nodes1 + 1:\n                        first_timestamp2_ns = timestamp_ns\n                        # print_info(f\"Device 2 第一行时间戳: {timestamp_sec:.6f} s\")\n                        break  # 已经找到两个设备的起始时间戳，可以退出\n                except ValueError:\n                    continue\n        \n        if first_timestamp1_ns is None or first_timestamp2_ns is None:\n            print_warning(\"无法读取两个设备的起始时间戳，跳过时间戳对齐\")\n            return False, nodes1, nodes2\n        \n        # 确定基准时间戳（较晚的起始时间戳）\n        if first_timestamp1_ns >= first_timestamp2_ns:\n            # Device 1较晚，以Device 1为基准，删除Device 2中早于基准的数据\n            base_timestamp_ns = first_timestamp1_ns\n            adjust_group_name = \"Device 2\"\n            adjust_start_idx = nodes1\n            adjust_end_idx = nodes1 + nodes2\n        else:\n            # Device 2较晚，以Device 2为基准，删除Device 1中早于基准的数据\n            base_timestamp_ns = first_timestamp2_ns\n            adjust_group_name = \"Device 1\"\n            adjust_start_idx = 0"
+        },
+        {
+          "source": "pipeline_main.py",
+          "start_line": 166,
+          "end_line": 172,
+          "text": "                try:\n                    timestamp_sec = float(parts[0])\n                    timestamp_ns = int(timestamp_sec * 1_000_000_000)\n                    \n                    # 如果时间戳早于基准，标记为删除\n                    if timestamp_ns < base_timestamp_ns:\n                        lines_to_delete.append(line_idx)"
+        }
+      ],
+      "scope": "Common recorded timestamp coordinate convention. Does not establish oscillator synchronization, measured residual skew, UTC epoch, or semantic exposure time."
+    }
+  ],
+  "independent_corroboration": {
+    "datakit_commit": "df2d8a289627f77eb9ce9e4ad3573d9901460922",
+    "bimanual_consumer_url": "https://github.com/genrobot-ai/das-datakit/blob/df2d8a289627f77eb9ce9e4ad3573d9901460922/scripts/convert_result_to_mp4.py",
+    "description": "Official DataKit aligns both devices camera/pose/magnetic_encoder via Header.timestamp without clock transformation. Parent reviewer also traced official viewer raw baseLink coordinates to X(m)/Y(m) labels."
+  },
+  "not_confirmed": [
+    "Physical exposure/acquisition timestamp event",
+    "UTC/boot/device epoch declaration for historical corpus",
+    "Measured per-stream clock offsets/drift/skew bound",
+    "Exact historical producer build used for each pilot MCAP",
+    "Absolute pose physical calibration/accuracy"
+  ],
+  "recommended_truthful_scope": {
+    "pose_unit": "m",
+    "timestamp_unit": "ns",
+    "timestamp_semantics": "recorded protobuf Header.timestamp",
+    "clock_domain": "common recorded Header time axis as interpreted by official producer/consumer software",
+    "physical_synchronization_accuracy": "unknown; do not claim verified exposure timing",
+    "warning": "Only mark verified fields if source-spec verification means documented software representation. Do not convert this evidence into measured timing/calibration guarantees."
+  }
+}

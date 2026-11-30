@@ -1,0 +1,23 @@
+# 两台 SO-101（LeRobot bi_so_follower）录的数据集的导入模板，不连接或操作硬件。输出和 UMI 数据是同一套双手结构：
+# state/action 各 20 维（左手 10 维在前、右手 10 维在后），图像是 observation.images.left_wrist / right_wrist。
+name: so101
+adapter_version: so101-import-v1
+device_version: SO101
+bimanual_config: configs/robots/bi_so101.yaml   # 两条臂的运动学、夹爪标定、关节零位修正和 TCP 定义
+state_key: observation.state
+action_key: action
+# 列布局是 LeRobot bi_so_follower 的定义：先左臂六列，再右臂六列，每条臂依次是
+# shoulder_pan, shoulder_lift, elbow_flex, wrist_flex, wrist_roll, gripper（列名带 left_/right_ 前缀和 .pos 后缀）。
+# 每条臂的腕部相机在 LeRobot 配置里命名为 wrist，录下来就是 observation.images.left_wrist / right_wrist；
+# 不属于某条臂的相机（例如头部相机）没有前缀，UMI 数据里没有对应的画面，导入时不用。
+arms:
+  left:  {arm_indices: [0, 1, 2, 3, 4], gripper_index: 5, image_key: observation.images.left_wrist}
+  right: {arm_indices: [6, 7, 8, 9, 10], gripper_index: 11, image_key: observation.images.right_wrist}
+# 关节单位要是角度（LeRobot 的 use_degrees: true，这个版本的默认值），夹爪是 0–100。拿到数据后用
+# scripts/probe_so101_dataset.py 按读数的最小步长核对单位，并核对数据是不是用配置里那份校准文件录的。
+# LeRobot 遥操作录制的 action 是发给从臂的目标位置。
+action_semantics: joint_position_target
+camera: {model: unknown, K: null, unresolved: true}   # 腕部相机没有内参标定；原始 RGB 用途不需要（configs/qc/so101_raw_rgb.yaml）
+session: {gap_s: 1800}
+# action_arm_indices/action_gripper_index 可按臂覆盖动作列布局；缺省沿用 state 的布局。
+# timestamp/video_pts 仅是 frame_grid；不是曝光时间，也不证明物理指令延迟。

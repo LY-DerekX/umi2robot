@@ -1,0 +1,186 @@
+{
+ "record": "so101_gripper_geometry",
+ "source": {
+  "repository": "https://github.com/TheRobotStudio/SO-ARM100",
+  "commit": "a758567",
+  "license": "Apache-2.0",
+  "directory": "Simulation/SO101"
+ },
+ "files_sha256": {
+  "so101_new_calib.urdf": "3a65d2d35e68a8d2f0c2cc176d19b884506543c93ba72980145b80abe276022c",
+  "wrist_roll_follower_so101_v1.stl": "4b17b410a12d64ec39554abc3e8054d8a97384b2dc4a8d95a5ecb2a93670f5f4",
+  "moving_jaw_so101_v1.stl": "785a9dded2f474bc1d869e0d3dae398a3dcd9c0c345640040472210d2861fa9d"
+ },
+ "frames": {
+  "parent_link": "gripper_link",
+  "tip_link": "gripper_frame_link",
+  "jaw_joint": "gripper",
+  "tip_origin_in_parent_m": [
+   -0.0079,
+   -0.000218,
+   -0.098127
+  ],
+  "jaw_pivot_in_parent_m": [
+   0.0202,
+   0.0188,
+   -0.0234
+  ],
+  "jaw_axis_in_parent": [
+   0.0,
+   -1.0,
+   -4e-06
+  ],
+  "jaw_limits_deg": [
+   -10.0,
+   100.0
+  ]
+ },
+ "findings": [
+  "The tip frame origin lies on the fixed jaw's inner pad landing (flat face), not midway between the jaws.",
+  "At a jaw angle of 0 deg the two pad landings are parallel; the moving jaw is the only moving part.",
+  "Without pads the CAD jaws touch at about -11.41 deg; the perpendicular opening peaks at about 110.12 mm near 98.6 deg."
+ ],
+ "geometry": {
+  "fixed_face_to_pivot_m": 0.0281,
+  "pivot_to_moving_face_m": 0.0123,
+  "pivot_to_station_m": 0.074727,
+  "fixed_tip_beyond_station_m": 0.005866,
+  "moving_tip_m": 0.08109,
+  "fixed_tip_centre_tip_m": [
+   0.00216,
+   0.0,
+   0.0063
+  ],
+  "closing_axis_tip": [
+   -1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "opening_definition": "Perpendicular to the fixed pad face: the smallest gap between the two pad faces from the tip frame's height to the fingertip; the moving tip's distance once it has risen above that height.",
+ "model_vs_mesh": {
+  "rows": [
+   {
+    "angle_deg": -12,
+    "mesh_opening_mm": -0.793,
+    "model_opening_mm": -0.791
+   },
+   {
+    "angle_deg": -11,
+    "mesh_opening_mm": 0.553,
+    "model_opening_mm": 0.553
+   },
+   {
+    "angle_deg": -10,
+    "mesh_opening_mm": 1.908,
+    "model_opening_mm": 1.906
+   },
+   {
+    "angle_deg": -8,
+    "mesh_opening_mm": 4.638,
+    "model_opening_mm": 4.634
+   },
+   {
+    "angle_deg": -5,
+    "mesh_opening_mm": 8.784,
+    "model_opening_mm": 8.779
+   },
+   {
+    "angle_deg": -2,
+    "mesh_opening_mm": 12.981,
+    "model_opening_mm": 12.977
+   },
+   {
+    "angle_deg": 0,
+    "mesh_opening_mm": 15.8,
+    "model_opening_mm": 15.8
+   },
+   {
+    "angle_deg": 2,
+    "mesh_opening_mm": 18.399,
+    "model_opening_mm": 18.402
+   },
+   {
+    "angle_deg": 5,
+    "mesh_opening_mm": 22.282,
+    "model_opening_mm": 22.291
+   },
+   {
+    "angle_deg": 10,
+    "mesh_opening_mm": 28.769,
+    "model_opening_mm": 28.787
+   },
+   {
+    "angle_deg": 15,
+    "mesh_opening_mm": 35.363,
+    "model_opening_mm": 35.389
+   },
+   {
+    "angle_deg": 20,
+    "mesh_opening_mm": 42.174,
+    "model_opening_mm": 42.209
+   },
+   {
+    "angle_deg": 25,
+    "mesh_opening_mm": 49.328,
+    "model_opening_mm": 49.374
+   },
+   {
+    "angle_deg": 30,
+    "mesh_opening_mm": 56.984,
+    "model_opening_mm": 57.041
+   },
+   {
+    "angle_deg": 33,
+    "mesh_opening_mm": 61.903,
+    "model_opening_mm": 61.949
+   },
+   {
+    "angle_deg": 36,
+    "mesh_opening_mm": 66.246,
+    "model_opening_mm": 65.813
+   },
+   {
+    "angle_deg": 40,
+    "mesh_opening_mm": 71.252,
+    "model_opening_mm": 70.801
+   },
+   {
+    "angle_deg": 50,
+    "mesh_opening_mm": 82.796,
+    "model_opening_mm": 82.312
+   },
+   {
+    "angle_deg": 60,
+    "mesh_opening_mm": 92.679,
+    "model_opening_mm": 92.176
+   },
+   {
+    "angle_deg": 70,
+    "mesh_opening_mm": 100.599,
+    "model_opening_mm": 100.093
+   },
+   {
+    "angle_deg": 80,
+    "mesh_opening_mm": 106.317,
+    "model_opening_mm": 105.822
+   },
+   {
+    "angle_deg": 90,
+    "mesh_opening_mm": 109.649,
+    "model_opening_mm": 109.19
+   },
+   {
+    "angle_deg": 100,
+    "mesh_opening_mm": 110.47,
+    "model_opening_mm": 110.094
+   }
+  ],
+  "max_abs_difference_mm": 0.506,
+  "note": "Mesh gaps come from sampled surface points of the official STL files, independent of the formula except for moving_tip_m, which is fitted to the closing angles (-12..-2 deg). Above about 34 deg the mesh value follows the rounded end of the moving pad landing, the formula a sharp corner; the roughly 0.5 mm difference is that rounding."
+ },
+ "limits": [
+  "CAD nominal: printed parts, added pads and servo backlash are not in these files.",
+  "Reading-to-angle calibration and pad thickness are per arm (scripts/calibrate_so101_gripper.py)."
+ ]
+}

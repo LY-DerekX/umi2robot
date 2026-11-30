@@ -1,0 +1,18 @@
+# flip_cup_upright 任务交付，V3 恢复分支：左右腕标定与已知 V3 录制成对一致的录制。步骤见同目录 README.md。
+id: flip_cup_upright_v3_recovered
+source: configs/sources/realomni_v3_recovered.yaml
+convert: configs/convert/realomni_v3_recovered.yaml
+qc: configs/qc/realomni_v3_recovered.yaml
+robot_qc:
+  config: configs/robot_qc/bi_so101_pilot.yaml
+data:
+  root: RealOmni UMI data
+  manifest: configs/tasks/flip_cup_upright/v3_recovered.csv
+hash_raw_content: true
+workers: 16
+run_root: ../../../runs
+acceptance:
+  config: configs/acceptance/acc-v3-recovered-approx-0.1.yaml
+reviews:
+  opening_constant: configs/reviews/realomni_v3_recovered_constant_openings.json
+  recording_exclusions: configs/reviews/realomni_v3_recovered_recording_exclusions.json

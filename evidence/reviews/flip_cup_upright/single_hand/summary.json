@@ -1,0 +1,46 @@
+{
+  "task": "flip_cup_upright",
+  "counts": {
+    "raw_recordings": 506,
+    "off_task_within_uncertain": 2,
+    "confirmed_single": 2,
+    "confirmed_multi_only": 501,
+    "uncertain": 3,
+    "whole_recording_single": 1
+  },
+  "by_scene": {
+    "kitchen": {
+      "raw_recordings": 168,
+      "off_task_within_uncertain": 1,
+      "confirmed_single": 1,
+      "confirmed_multi_only": 165,
+      "uncertain": 2,
+      "whole_recording_single": 0
+    },
+    "living_room": {
+      "raw_recordings": 169,
+      "off_task_within_uncertain": 1,
+      "confirmed_single": 1,
+      "confirmed_multi_only": 167,
+      "uncertain": 1,
+      "whole_recording_single": 1
+    },
+    "bedroom": {
+      "raw_recordings": 169,
+      "off_task_within_uncertain": 0,
+      "confirmed_single": 0,
+      "confirmed_multi_only": 169,
+      "uncertain": 0,
+      "whole_recording_single": 0
+    }
+  },
+  "unit": "one original MCAP recording",
+  "definition_zh": {
+    "confirmed_single": "从该次尝试的原始摆放开始，一个夹爪独立将同一只侧倒的杯扶正，并在松开撤离后保持站立。另一夹爪可以入镜或移动。",
+    "confirmed_multi_only": "可见两爪共同操作同一目标杯；包括一只先移杯或调整摆位、另一只接手扶正。未找到符合严格单手定义的一次。",
+    "uncertain": "画面或任务不足以判定目标动作，可包含遮挡、未完成或任务标签与实拍不符。",
+    "whole_recording_single": "从头至尾仅同一只夹爪操作物体。另一只夹爪仅在观察移动或保持静止；若它另行挪动其他物体，这项记 false。",
+    "scope": "录像按原始目录中的杯子任务核查，不预设目标杯材质或操作台表面。判定以双腕抽帧及关键过程的视频核查为依据，开口记录仅用于辅助。",
+    "time": "窗口以各自MCAP最早消息log_time为起点，单位为秒，时间边界近似。若将另一只手已经把杯子摆好后的末段作为可单独裁切的子任务，应与这里的严格计数分开。"
+  }
+}

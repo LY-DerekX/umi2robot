@@ -1,0 +1,26 @@
+{
+  "task": "flip_cup_upright",
+  "repo": "genrobot2025/10Kh-RealOmin-OpenData",
+  "revision": "fcbc0d38550e134f273426aa7c9cc2b491270bc4",
+  "source": "previous_official_download_verified_against_cached_huggingface_sha256",
+  "new_remote_downloads": 0,
+  "raw_file_count": 506,
+  "total_bytes": 9205948511,
+  "scenes": {
+    "kitchen": {
+      "files": 168,
+      "bytes": 2957726539
+    },
+    "living_room": {
+      "files": 169,
+      "bytes": 3100123854
+    },
+    "bedroom": {
+      "files": 169,
+      "bytes": 3148098118
+    }
+  },
+  "files_with_all_six_channels": 506,
+  "single_hand_segments_screened": true,
+  "single_hand_review": "single_hand_review/summary.json"
+}

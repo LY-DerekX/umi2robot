@@ -1,0 +1,66 @@
+# EgoQC 放行策略与阈值（v0.2）
+# 规则版本 = version 加本文件内容摘要，随每个结论记录。改了本文件，之前的结论不再算数，要重新检查。
+version: qc-0.2
+purpose: realomni_round1               # 本数据源（RealOmni）、本训练用途（首轮绝对表示的管线验证）
+
+# 每个放行点要求哪些检查。规则：
+# - required 里缺结果、证据不足、检查出错、不在 na_exempt 里的“不适用”，都判“证据不足”，不放行
+# - critical 不通过且不能修正，判“不建议直接使用”。能修正的判“修正后可用”，修正后重新检查
+# - diagnostic 只进报告，不参与放行。用人工确认的样本校准后才可能移进 required
+stages:
+  L0:                                  # 整份文件：只拦致命问题。局部缺口、跳变转成无效区间，交给 prepare 切段
+    required: [l0_readable, l0_topics, l0_time_semantics, l0_units, l0_width_range, l0_width_constant, l0_device_version, l0_calibration]
+    critical: [l0_readable, l0_topics, l0_time_semantics, l0_units, l0_width_range, l0_width_constant, l0_device_version]
+    na_exempt: []
+    diagnostic: [l0_gaps, l0_pose_jumps, l0_frame_change, l0_bitrate, l0_pose_gyro]
+  L1:                                  # 已对齐片段：决定能不能写库。查的就是要写进库的数据
+    required: [l1_grid, l1_values, l1_image_refs, l1_interp_span, l1_min_length, l1_provenance, l1_motion, l1_gripper]
+    critical: [l1_grid, l1_values, l1_image_refs, l1_interp_span, l1_min_length, l1_provenance]
+    na_exempt: []
+    diagnostic: [l1_retention]
+  L2:                                  # 合并后的库：决定能不能发布给训练
+    required: [l2_finalized, l2_readable, l2_features, l2_stats, l2_roundtrip, l2_manifest]
+    critical: [l2_finalized, l2_readable, l2_features, l2_stats, l2_roundtrip, l2_manifest]
+    na_exempt: []
+    diagnostic: [l2_visual]
+
+# 证据分级：三级用于展示，判定依据是具体证据项。项目名里的 {device_version}、{source} 按发布清单每一行替换，
+# 只有覆盖到的设备版本和数据源才能升级。“格式正确”= 三个放行点都放行
+evidence:
+  semantics:
+    - transform_math                     # 变换数学已验证：手算的轴向旋转与 TCP 偏移（tests/test_reference_tcp.py），不含真实设备参数
+    - "tcp_params:{device_version}"      # 该设备版本的 TCP 参数已对照 URDF 和实物核实
+    - "reference_point:{source}"         # 位姿参考点（如夹爪中间相机光心）已核实
+    - "clock_relation:{source}"          # 各路时间戳含义与时钟关系已核实
+    - "image_width_sync:{source}"        # 人工确认的开合时刻对照编码器，图像与开口的时间关系已核实
+    - "opening_range:{source}"           # 开口名义范围与容差的来源、不确定度已核实（第 2 层的设备范围）
+    - "hand_frames:{source}"             # 两只手的位姿在同一个世界系下已核实（厂商没有明说；见 docs/ADAPTERS.md）
+  accuracy:
+    - "scale_error:{device_version}"     # 已知尺寸标定物测得的尺度误差
+    - "pose_sync_error:{device_version}" # 位姿与图像的同步误差已测量
+
+thresholds:                            # 初始值多为推断或沿用开源 EgoQC 默认值，阶段 1、2 按实际数据再调
+  L0:
+    gaps: {invalid_if_over_ms: 50}                  # 超过即标为无效区间，不否决整份文件
+    pose_jumps: {invalid_if_over_m: 0.05}
+    frame_change: {repeat_mad: 1.0}                 # 诊断：画面变化程度，不等于真实曝光帧率
+    bitrate: {bpp_h264_note: 0.08}                  # 诊断：压缩预算提示，不等于清晰度
+    pose_gyro: {min_excitation_rad_s: 0.5, min_peak_ratio: 2.0, window_s: 8}   # 激励弱或峰值不明显时返回证据不足
+    units:                                          # 开口范围只在这里定义一次，L1 与 prepare 共用
+      gripper_range_m: [0.0, 0.103]                 # 名义范围：数据集 README 编码器字段注释“0-0.103m, 0 means closed”，见 evidence/opening_range__realomni.yaml
+      gripper_range_tolerance_m: 3.0e-4             # 绝对容差（米）。null = 未登记：任一有效样本越出名义范围即整份拒绝
+      gripper_range_tolerance_basis: "厂商规格开合转轴旋转精度 ±0.2°（docs.genrobot.ai/products/das-gripper）乘数据集 URDF DAS_Gripper_V3 全开端 dW/dq 85.4 mm/rad，约 ±0.30 mm；假设转轴与手指关节 1:1 转动，未核实。证据登记见 opening_range:realomni"
+                                                    # 填容差必须同时填依据（厂商规格或证据项）。容差内保留原值并计数，超出容差的样本由 prepare 局部切段，不裁剪
+      gripper_range_reject_fraction: 0.5            # 任一必需开口流中，超出容差的有效有限样本占比 ≥ 此值即整份拒绝，按系统性错误（单位/量程或传感器）处理，逐流判断。
+                                                    # 保守的工程规则，不核实单位：缩小方向的单位错误、大半时间近闭合的录制、范围内的错误数值都拦不住，单位声明仍须有来源依据
+  L1:
+    grid: {step_tolerance_ns: 1}
+    image_refs: {max_offset_ms: 16.7}
+    interp_span: {pose_max_ms: 50, width_max_ms: 30}
+    min_length: {seconds: 2.0}
+    rotation: {tol: 1.0e-4}
+    motion: {speed_p99_max_mps: 1.5}
+    # l1_gripper 使用 L0.units 的同一开口范围与容差，这里不再重复定义
+  L2:
+    roundtrip_tol: {position_m: 1.0e-4, rot6d: 1.0e-4, gripper_m: 1.0e-4}
+    visual_sample_ratio: 0.05

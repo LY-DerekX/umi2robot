@@ -1,0 +1,61 @@
+# V4 全部录制的近似离线处理：按型号统一的相对时间偏移，corrected_time = recorded_time + offset_ns，仅在准备阶段应用一次。
+fps: 30
+clock:
+  reference: null
+image:
+  max_offset_ms: 16.7
+  size:
+  - 400
+  - 324
+interpolation:
+  position: linear
+  rotation: slerp
+  gripper: linear
+  pose_max_span_ms: 50
+  width_max_span_ms: 30
+segmentation:
+  gap_ms: 50
+  reset_jump_m: 0.05
+  min_segment_s: 2.0
+view:
+  version: v4-approx-origin-time-abs-v2
+  state:
+  - tcp_xyz
+  - rot6d_first_two_columns
+  - gripper_width
+  action: future_state
+  offset_frames: 1
+  latency_ms: 0
+  tail: drop
+lerobot:
+  robot_type: das_gripper
+  image_key: observation.images.wrist
+  use_videos: true
+  workers: 8
+  recompute_quantile_stats: true
+  # 多 worker 并发时：帧直接送编码器（不落临时 PNG），每路编码器限 2 线程，避免几十个进程抢满 64 核。
+  streaming_encoding: true
+  encoder_threads: 2
+allow_approximate_tcp: true
+# 合并时只在全库重算数值特征的全局统计；图像统计沿用各分片（worker 内按帧采样）的汇总值。
+# 否则合并后要逐段重新解码视频算图像分位数，两千多段时单线程要数小时且越来越慢。
+skip_image_quantiles: true
+empirical_alignment:
+  version: realomni-v4-device-relative-alignment-1
+  status: estimated_relative_alignment
+  scope: device
+  device_version: V4
+  reference_clock: realomni_recorded_header
+  offsets_ns:
+    image.left: -36858740
+    image.right: -36858740
+    width.left: 10641260
+    width.right: 10641260
+  method: corrected_time = mapped_recorded_header + offset_ns; pose times unchanged. Device value = mean of
+    the two hands' d984ac estimates. Image latency re-checked on 7 other V4 recordings (systematic, mostly
+    within +-5 ms of this value); encoder offset carried from d984ac.
+  limitations:
+  - One device-level estimate for every V4 recording; per-recording residuals are not corrected.
+  - Relative alignment estimates, not exposure timestamps or hardware clock offsets.
+  - 'Do not also subtract these shifts from query times: each correction applies exactly once.'
+  basis: evidence/sources/realomni_v4_family_scope.json

@@ -1,0 +1,944 @@
+{
+  "selection": "Included single-segment source recordings in the v4, v3_recovered and v3_explicit parent release manifests, sorted by segment_id, slice [28:56].",
+  "sampling": "From each released per-recording shard, decoded the left/right wrist MP4s at identical relative frame indices including both boundaries, with 12 samples at 0, 4, 10, 18, 28, 40, 52, 64, 75, 85, 93 and 100 percent of the frame span (rounded). Each timestamp in the observation is relative to the start of that exported episode at 30 fps. The transparent-cup recording also received a close inspection of the first grasp. Video paths are relative to this run directory.",
+  "criteria": "同一目标杯起始侧倒，看到接近、操作和扶正，最后双爪移开，后续可见杯口朝上并持续站立。判定涵盖多类杯具。",
+  "counts": {
+    "complete": 28,
+    "partial": 0,
+    "uncertain": 0
+  },
+  "segments": [
+    {
+      "segment_id": "670604cfe6589740",
+      "recording_id": "330e71b0bab3cdf7eb53",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 471,
+      "sampled_frame_indices": [
+        0,
+        19,
+        47,
+        85,
+        132,
+        188,
+        244,
+        301,
+        352,
+        400,
+        437,
+        470
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/330e71b0bab3cdf7eb53/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/330e71b0bab3cdf7eb53/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "床面棋盘格布上，浅绿长杯起初横躺在红、黑杯之间。右腕看到夹起杯身，左腕在 11.73 秒可见向上的杯口，13.33 秒起两爪退远，绿杯持续站立。"
+    },
+    {
+      "segment_id": "6cb2b56407b28e2e",
+      "recording_id": "6641cd09dccb494d376b",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 450,
+      "sampled_frame_indices": [
+        0,
+        18,
+        45,
+        81,
+        126,
+        180,
+        233,
+        287,
+        337,
+        382,
+        418,
+        449
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/6641cd09dccb494d376b/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/6641cd09dccb494d376b/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "方格桌布前方的红色浅边纸杯先横躺，约 6 秒被夹持，9.57–12.73 秒由倾斜转为杯口朝上。最后两帧两腕均退开，桌面上的同一杯仍站稳。"
+    },
+    {
+      "segment_id": "6e20d87a896cf746",
+      "recording_id": "6986b106aff1df1d5603",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 443,
+      "sampled_frame_indices": [
+        0,
+        18,
+        44,
+        80,
+        124,
+        177,
+        230,
+        283,
+        332,
+        376,
+        411,
+        442
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/6986b106aff1df1d5603/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/6986b106aff1df1d5603/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "蓝色织物上红色金属口长杯起初横躺在绿杯旁。两腕依次靠近，右腕在 11.07 秒能看到向上的金属杯口，12.53–14.73 秒空爪远离，杯子保持直立。"
+    },
+    {
+      "segment_id": "74141ad436ba10b6",
+      "recording_id": "06e543a37c67197a1ec5",
+      "parent_run": "v3_explicit",
+      "shard_episode": 0,
+      "frames": 419,
+      "sampled_frame_indices": [
+        0,
+        17,
+        42,
+        75,
+        117,
+        167,
+        217,
+        268,
+        314,
+        355,
+        389,
+        418
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_explicit/lerobot/shards/06e543a37c67197a1ec5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_explicit/lerobot/shards/06e543a37c67197a1ec5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "彩色床面左前方的深绿色杯先侧倒。左腕靠近取杯，右腕在 8.93、10.47 秒记录杯口转向上方，11.83–13.93 秒双爪退开后杯子立在前缘。"
+    },
+    {
+      "segment_id": "75561c68d151526e",
+      "recording_id": "982f192c52e6c990814e",
+      "parent_run": "v3_explicit",
+      "shard_episode": 0,
+      "frames": 440,
+      "sampled_frame_indices": [
+        0,
+        18,
+        44,
+        79,
+        123,
+        176,
+        228,
+        281,
+        329,
+        373,
+        408,
+        439
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_explicit/lerobot/shards/982f192c52e6c990814e/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_explicit/lerobot/shards/982f192c52e6c990814e/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "沙发垫上有两个相似的铜色杯，右腕选择其中靠前的横卧杯。约 7.60–10.97 秒两腕把目标移到前缘并扶正，后方另一只仍倒着，12.43–14.63 秒目标独立站立。"
+    },
+    {
+      "segment_id": "77bdbe07442b99ab",
+      "recording_id": "6edeced1fc1239e53183",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 451,
+      "sampled_frame_indices": [
+        0,
+        18,
+        45,
+        81,
+        126,
+        180,
+        234,
+        288,
+        338,
+        382,
+        418,
+        450
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/6edeced1fc1239e53183/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/6edeced1fc1239e53183/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "蓝色床面中央的红色保温杯先侧躺，左腕近景能辨认杯底标记。两爪接触同一杯，11.27 秒右腕看到金属杯口朝上，12.73–15.00 秒杯在前缘独立站立。"
+    },
+    {
+      "segment_id": "7853f95bec2e88e3",
+      "recording_id": "2b15ac54b2494d775137",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 421,
+      "sampled_frame_indices": [
+        0,
+        17,
+        42,
+        76,
+        118,
+        168,
+        218,
+        269,
+        315,
+        357,
+        391,
+        420
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/2b15ac54b2494d775137/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/2b15ac54b2494d775137/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "方格桌布上前方的白绿印花纸杯横卧。左腕先接近，右腕在 8.97–10.50 秒看到杯沿从倾斜转为开口向上，11.90–14.00 秒双爪移开，纸杯站稳。"
+    },
+    {
+      "segment_id": "7acd7bb99d8fd1e2",
+      "recording_id": "3e3e50b35246702679c4",
+      "parent_run": "v3_explicit",
+      "shard_episode": 0,
+      "frames": 419,
+      "sampled_frame_indices": [
+        0,
+        17,
+        42,
+        75,
+        117,
+        167,
+        217,
+        268,
+        314,
+        355,
+        389,
+        418
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_explicit/lerobot/shards/3e3e50b35246702679c4/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_explicit/lerobot/shards/3e3e50b35246702679c4/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "床面上黑色长杯起初横卧在白色杯旁，右腕取起，左腕在 8.93 秒看到黑色杯口正对镜头。10.47 秒起两爪后退，到 13.93 秒同一杯仍站立。"
+    },
+    {
+      "segment_id": "7b983f76a848267a",
+      "recording_id": "1149549fd21eef19e285",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 474,
+      "sampled_frame_indices": [
+        0,
+        19,
+        47,
+        85,
+        132,
+        189,
+        246,
+        303,
+        355,
+        402,
+        440,
+        473
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/1149549fd21eef19e285/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/1149549fd21eef19e285/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "卡通粉桌上红色花纹、白边纸杯起初与其他杯并排侧倒。左腕在 4.40–6.30 秒夹取，右腕在 10.10 秒拍到开口朝上，13.40–15.77 秒两爪离开后仍立在桌前。"
+    },
+    {
+      "segment_id": "82541dcca37836e4",
+      "recording_id": "26feb21d6bc2061f4cf9",
+      "parent_run": "v3_explicit",
+      "shard_episode": 0,
+      "frames": 455,
+      "sampled_frame_indices": [
+        0,
+        18,
+        45,
+        82,
+        127,
+        182,
+        236,
+        291,
+        340,
+        386,
+        422,
+        454
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_explicit/lerobot/shards/26feb21d6bc2061f4cf9/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_explicit/lerobot/shards/26feb21d6bc2061f4cf9/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "床面上白色杯旁的黑色长杯先横躺。约 6 秒右腕夹持，9.70 秒左腕可辨认其圆形开口，12.87–15.13 秒两腕已退到远处，杯口朝上。"
+    },
+    {
+      "segment_id": "851b8fd0fe812395",
+      "recording_id": "0bb0a5eb4a0866887c9a",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 441,
+      "sampled_frame_indices": [
+        0,
+        18,
+        44,
+        79,
+        123,
+        176,
+        229,
+        282,
+        330,
+        374,
+        409,
+        440
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/0bb0a5eb4a0866887c9a/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/0bb0a5eb4a0866887c9a/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "蓝褐格桌布前方的红纸杯起始侧倒。左腕接近杯身，右腕在 9.40–12.47 秒将杯从斜持转为开口朝上，13.63 和 14.67 秒双爪已脱离，杯站立不动。"
+    },
+    {
+      "segment_id": "853b3d2b191bdfc6",
+      "recording_id": "99cae82452d45e5ce6e9",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 432,
+      "sampled_frame_indices": [
+        0,
+        17,
+        43,
+        78,
+        121,
+        172,
+        224,
+        276,
+        323,
+        366,
+        401,
+        431
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/99cae82452d45e5ce6e9/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/99cae82452d45e5ce6e9/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "床面上红色与浅绿长杯之间的深绿短杯起初侧卧。左腕取起后靠近另一爪，9.20 秒右腕见杯口朝上，10.77–14.37 秒两爪撤离后短杯持续站立。"
+    },
+    {
+      "segment_id": "85481dba4ad52648",
+      "recording_id": "696b1321358834aaf97b",
+      "parent_run": "v4",
+      "shard_episode": 0,
+      "frames": 464,
+      "sampled_frame_indices": [
+        0,
+        19,
+        46,
+        83,
+        130,
+        185,
+        241,
+        296,
+        347,
+        394,
+        431,
+        463
+      ],
+      "videos": {
+        "left": {
+          "file": "v4/lerobot/shards/696b1321358834aaf97b/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v4/lerobot/shards/696b1321358834aaf97b/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "花纹布上黄盖瓶后、黑色筒旁带白色套的透明杯起初横卧。加查 131–184 帧可看到左爪接近并夹住该杯，随后双腕将它移到前方扶起，13.13–15.43 秒两爪分开，透明杯在布上独立站立。",
+      "additional_review_frames": [
+        0,
+        98,
+        131,
+        156,
+        170,
+        184
+      ]
+    },
+    {
+      "segment_id": "8819e83877da2c78",
+      "recording_id": "30636a3112ebe50edb73",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 417,
+      "sampled_frame_indices": [
+        0,
+        17,
+        42,
+        75,
+        116,
+        166,
+        216,
+        266,
+        312,
+        354,
+        387,
+        416
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/30636a3112ebe50edb73/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/30636a3112ebe50edb73/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "棋盘纹布上的深绿色短杯起初侧躺在浅绿和黑色长杯之间。右腕靠近夹取，10.40 秒左腕可见向上的杯口，11.80–13.87 秒两爪退回，短杯仍立在布面。"
+    },
+    {
+      "segment_id": "8c74b82930950f41",
+      "recording_id": "a61d6f22c6a637424cff",
+      "parent_run": "v4",
+      "shard_episode": 0,
+      "frames": 917,
+      "sampled_frame_indices": [
+        0,
+        37,
+        92,
+        165,
+        256,
+        366,
+        476,
+        586,
+        687,
+        779,
+        852,
+        916
+      ],
+      "videos": {
+        "left": {
+          "file": "v4/lerobot/shards/a61d6f22c6a637424cff/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v4/lerobot/shards/a61d6f22c6a637424cff/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "粉色圆桌上浅绿色杯起初横躺于蓝黑容器旁。双腕靠近，8.53 秒右腕清楚拍到向上的杯口，12.20 秒夹爪已撤回，末帧 30.53 秒仍直立在原处。"
+    },
+    {
+      "segment_id": "8d356ebcc4a49541",
+      "recording_id": "a05bc7efe9fea31b5758",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 446,
+      "sampled_frame_indices": [
+        0,
+        18,
+        44,
+        80,
+        125,
+        178,
+        231,
+        285,
+        334,
+        378,
+        414,
+        445
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/a05bc7efe9fea31b5758/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/a05bc7efe9fea31b5758/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "桌前红纸杯起初横倒，左腕在 4.17–5.93 秒接近并夹起杯身。9.50–12.60 秒向上翻正，13.80 和 14.83 秒两腕退开，桌上的红杯保持站立。"
+    },
+    {
+      "segment_id": "8de9e74d26ac8d13",
+      "recording_id": "98a51b3bd907a58d2cd7",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 395,
+      "sampled_frame_indices": [
+        0,
+        16,
+        39,
+        71,
+        110,
+        158,
+        205,
+        252,
+        296,
+        335,
+        366,
+        394
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/98a51b3bd907a58d2cd7/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/98a51b3bd907a58d2cd7/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "粉色格桌上白绿图案纸杯先侧躺，右侧另有一只已站立的红杯。操作的是白绿杯，6.83–8.40 秒右腕拍到它转为开口向上，9.87–13.13 秒两爪退出后该杯仍站立。"
+    },
+    {
+      "segment_id": "8e7014bb6cb3e4b7",
+      "recording_id": "165bb9fc03249d175c8c",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 443,
+      "sampled_frame_indices": [
+        0,
+        18,
+        44,
+        80,
+        124,
+        177,
+        230,
+        283,
+        332,
+        376,
+        411,
+        442
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/165bb9fc03249d175c8c/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/165bb9fc03249d175c8c/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "桌前带金色竖标的红纸杯起初横倒，左腕夹住并向右前方移，右腕在 11.07 与 12.53 秒看到由斜持到开口向上，13.70–14.73 秒双爪退开后杯保持站立。"
+    },
+    {
+      "segment_id": "8f0687f0ddbd1860",
+      "recording_id": "30efc5f024e22b2d6011",
+      "parent_run": "v4",
+      "shard_episode": 0,
+      "frames": 481,
+      "sampled_frame_indices": [
+        0,
+        19,
+        48,
+        86,
+        134,
+        192,
+        250,
+        307,
+        360,
+        408,
+        446,
+        480
+      ],
+      "videos": {
+        "left": {
+          "file": "v4/lerobot/shards/30efc5f024e22b2d6011/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v4/lerobot/shards/30efc5f024e22b2d6011/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "雏菊桌布上白口红色腰带杯先横卧，右腕取起后两爪在桌前翻转，10.23 秒杯沿向上。12.00–16.00 秒夹爪远离同一杯，纸杯保持直立。"
+    },
+    {
+      "segment_id": "906d4f2d474dcf68",
+      "recording_id": "d78a6c3ec8574f6a93db",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 417,
+      "sampled_frame_indices": [
+        0,
+        17,
+        42,
+        75,
+        116,
+        166,
+        216,
+        266,
+        312,
+        354,
+        387,
+        416
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/d78a6c3ec8574f6a93db/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/d78a6c3ec8574f6a93db/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "棋盘布上有白色文字的黑色长杯起初侧倒在白杯旁，右腕近景看到夹住字样处。8.87–10.40 秒左腕看到银色杯口朝上，11.80–13.87 秒双爪已撤开，长杯直立。"
+    },
+    {
+      "segment_id": "940b3d7820faa27a",
+      "recording_id": "03af4060fa474dfda3b4",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 450,
+      "sampled_frame_indices": [
+        0,
+        18,
+        45,
+        81,
+        126,
+        180,
+        233,
+        287,
+        337,
+        382,
+        418,
+        449
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/03af4060fa474dfda3b4/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/03af4060fa474dfda3b4/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "粉色卡通桌上白边棕色纸杯在花纹杯堆内侧躺。左腕约 6 秒夹住并移到前缘，9.57–11.23 秒右腕拍到杯口转向上方。12.73–14.97 秒双爪已撤离，纸杯持续直立。"
+    },
+    {
+      "segment_id": "94cc24c8a45561ff",
+      "recording_id": "78823bb587090441336b",
+      "parent_run": "v3_explicit",
+      "shard_episode": 0,
+      "frames": 452,
+      "sampled_frame_indices": [
+        0,
+        18,
+        45,
+        81,
+        126,
+        180,
+        235,
+        289,
+        338,
+        383,
+        419,
+        451
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_explicit/lerobot/shards/78823bb587090441336b/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_explicit/lerobot/shards/78823bb587090441336b/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "沙发座面上有两只铜色杯。右腕在约 6 秒取起其中一只侧卧杯并移到前部，11.27–12.77 秒左腕可见杯口和内壁，最后两帧双爪松开退远，目标仍直立，另一铜色杯仍横卧。"
+    },
+    {
+      "segment_id": "998aaaea2964964d",
+      "recording_id": "5c160478d034b14a1f1d",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 447,
+      "sampled_frame_indices": [
+        0,
+        18,
+        45,
+        80,
+        125,
+        178,
+        232,
+        285,
+        334,
+        379,
+        415,
+        446
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/5c160478d034b14a1f1d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/5c160478d034b14a1f1d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "蓝色床布上的浅绿保温杯在红、黑杯之间横卧。右腕近景可见拾取，9.50–11.13 秒左腕看到金属边与杯口朝上，12.63–14.87 秒双腕退离，浅绿杯在前缘保持直立。"
+    },
+    {
+      "segment_id": "9cc3923ab87b31c1",
+      "recording_id": "89154937e476d329e9be",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 480,
+      "sampled_frame_indices": [
+        0,
+        19,
+        48,
+        86,
+        134,
+        192,
+        249,
+        307,
+        359,
+        407,
+        445,
+        479
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/89154937e476d329e9be/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/89154937e476d329e9be/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "卡通桌上棕色白边杯起初横躺在红色纸杯旁，4.47–6.40 秒左腕近景拍到夹取。10.23 秒右腕可见杯口朝上，11.97–15.97 秒两爪退出后杯在桌前站稳。"
+    },
+    {
+      "segment_id": "a017f8d93de3c4b6",
+      "recording_id": "6b0c9b2b306dc43b1aac",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 447,
+      "sampled_frame_indices": [
+        0,
+        18,
+        45,
+        80,
+        125,
+        178,
+        232,
+        285,
+        334,
+        379,
+        415,
+        446
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/6b0c9b2b306dc43b1aac/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/6b0c9b2b306dc43b1aac/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "格纹桌上带金色竖标的红杯先横倒，左腕靠近并将杯拉到桌前。9.50–11.13 秒右腕近景拍到杯口从倾斜转向上方，13.83–14.87 秒两腕已退开，红杯仍站立。"
+    },
+    {
+      "segment_id": "a08d59bfc5160599",
+      "recording_id": "4d36d4ed00df241ad083",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 443,
+      "sampled_frame_indices": [
+        0,
+        18,
+        44,
+        80,
+        124,
+        177,
+        230,
+        283,
+        332,
+        376,
+        411,
+        442
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/4d36d4ed00df241ad083/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/4d36d4ed00df241ad083/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "蓝布上黑色印字长杯起初侧倒在浅绿与白杯旁，右腕靠近并夹起。9.43–11.07 秒左腕看到杯口向上，12.53–14.73 秒两爪已退开，长杯直立在前缘。"
+    },
+    {
+      "segment_id": "a19bf9dc8931e2fa",
+      "recording_id": "c3f970b6e9ad4eae639f",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 444,
+      "sampled_frame_indices": [
+        0,
+        18,
+        44,
+        80,
+        124,
+        177,
+        230,
+        284,
+        332,
+        377,
+        412,
+        443
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/c3f970b6e9ad4eae639f/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/c3f970b6e9ad4eae639f/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "床面深绿短杯起初侧躺在一只已经站立的红杯旁。左腕取的是深绿短杯，11.07 秒右腕可见杯口向上，12.57–14.77 秒双爪退开，深绿杯站稳，红杯仍在原位。"
+    },
+    {
+      "segment_id": "a3c11ca5e9cd9dba",
+      "recording_id": "8da726e61ff5babf635f",
+      "parent_run": "v3_recovered",
+      "shard_episode": 0,
+      "frames": 455,
+      "sampled_frame_indices": [
+        0,
+        18,
+        45,
+        82,
+        127,
+        182,
+        236,
+        291,
+        340,
+        386,
+        422,
+        454
+      ],
+      "videos": {
+        "left": {
+          "file": "v3_recovered/lerobot/shards/8da726e61ff5babf635f/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        },
+        "right": {
+          "file": "v3_recovered/lerobot/shards/8da726e61ff5babf635f/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "粉桌上棕色白边杯起初横躺在红杯和格纹杯旁，左腕取起后移至桌前。9.70–11.33 秒右腕可见杯口转向上方，12.87–15.13 秒双腕撤离，棕杯仍站立。"
+    }
+  ]
+}

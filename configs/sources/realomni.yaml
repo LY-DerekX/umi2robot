@@ -1,0 +1,47 @@
+# RealOmni-Open 适配器。默认配置用于发现缺失证据，会在 L0 hold；不能当作已验证标定。
+name: realomni
+adapter_version: realomni-stream-v2
+root: "RealOmni UMI data"               # 实验配置的 data.root 会覆盖这里
+manifest: realomni_manifest.csv
+scene_dirs: [bedroom, kitchen, living_room, study]
+device_version: unknown                 # 按录制或已核实设备清单填写，不能由目录名称猜 V3/V4
+session:
+  gap_s: 1800                           # 缺少设备号/统一绝对时钟时保守回退 task + chunk
+hands: {left: robot0, right: robot1}
+use_hands: [left, right]                # 双手：state/action 按这个顺序拼接；两只手同一时刻都有效才保留
+topics:
+  image: /{robot}/sensor/camera0/compressed
+  pose: /{robot}/vio/eef_pose
+  gripper: /{robot}/sensor/magnetic_encoder
+  imu: /{robot}/sensor/imu
+# 适配器逐录制保留 camera_info、robot_info、system_info 的来源与变化。
+# stage 1 有 12/14 份含 camera_info，但标定为 640×480、视频为 1600×1300，适用关系仍待核实。
+# 明确的设备版本标识可被提取；通用 das_gripper 名称不推定为 V3。
+timestamp:
+  field: header.timestamp
+  unit: ns                             # 官方 DataKit 代码契约推断；不等于曝光时刻或物理同步已确认
+  semantics: header                    # 只确认使用消息头；不同流可在 streams 中覆盖
+  clock: unknown
+  verified: false
+  basis: evidence/sources/realomni_public_contract.json  # 解析单位依据；完整时钟契约仍未核实
+reference_clock: null
+clocks: {}                             # 异时钟需显式 to/offset_ns/scale/origin_ns/target_origin_ns/method
+camera:
+  codec: h264                           # 样本消息数据与实际解码确认；图像大小从解码帧读取
+  model: unknown
+  K: null                              # 外部已核实内参 3×3，及对应分辨率、畸变/模型版本
+  unresolved: true
+  basis: evidence/sources/realomni_public_contract.json  # 仅字段格式与 T_b_c 方向，不确认本批参数适用性
+gripper:
+  unit: m                              # 官方数据格式：magnetic_encoder.value 为两指间距，单位米
+  scale: 1.0
+  offset: 0.0
+  basis: evidence/sources/realomni_gripper_unit.json  # 单位依据；不证明容差、精度或位姿单位
+pose:
+  unit: unknown                        # 确认后填 m/cm/mm；适配器统一输出 m
+  reference: camera0_optical_center     # 发布方数据集坐标文档定义的参考点；不代表光学坐标轴或 TCP
+  world_frame: unknown                 # 每录制世界系定义及重置行为需来源证据
+  basis: evidence/sources/realomni_public_contract.json
+tcp_model: {}                          # 明确参考点到 TCP 的版本化变换；支持固定/开口相关/table/hands
+read_imu: false
+imu_unit: unknown

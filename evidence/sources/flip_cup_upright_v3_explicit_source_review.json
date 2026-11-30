@@ -1,0 +1,732 @@
+{
+  "scope": "21 stable explicit V3 dual-hand flip_cup_upright MCAPs, with SHA256 and per-source review for approximate offline TCP training. Assembly, physical exposure and target robot accuracy are unmeasured.",
+  "counts": {
+    "hold_for_review": 9,
+    "submit_to_existing_offline_QC": 12
+  },
+  "frame_rate_hz": 30,
+  "image_disagreement_hold_threshold_ms": 16.666666666666668,
+  "recording_rule": "Submit recordings only with both wrist reprojections supported and a previously validated ordered V3 camera pair. A sufficiently confident image offset on either wrist beyond half one target frame from the family correction is held. A low-confidence estimate can use the family correction when the same ordered pair has at least two independent recordings with passing timing evidence on that wrist. Sources still require pipeline L0/L1/L2 release.",
+  "width_evidence": "The 28 evaluated wrists had no independent width estimates satisfying the project moving-frame validation across temporal folds. Each of the three calibrated ordered camera pairs had independent source recordings supporting the approximate family width shift. See v3_explicit_timing.json for every donor, wrist and value.",
+  "offsets_ns": {
+    "image.left": -33000000,
+    "image.right": -33000000,
+    "width.left": 12000000,
+    "width.right": 12000000
+  },
+  "basis_files": [
+    {
+      "path": "runs/flip_cup_upright_bimanual_20261126/inputs/v3_explicit.csv",
+      "sha256": "b1fa599a08ad9d09d9c19c2d2c1c66bc410c820c4eca3c3e3f8d187506ca6735"
+    },
+    {
+      "path": "runs/flip_cup_upright_bimanual_20261126/inputs/v3_explicit_wrist_geometry.json",
+      "sha256": "4ae690c3d81d06d7334d5d5769e97cc19f4e37ac51025bd13dd49b8f6388ae98"
+    },
+    {
+      "path": "runs/flip_cup_upright_bimanual_20261126/inputs/v3_explicit_timing.json",
+      "sha256": "f9fcf2016d5c2c7b1de56e97e1b18ae3f92032dad24f6cbe93ebf1300f4f9ff6"
+    },
+    {
+      "path": "evidence/sources/realomni_v3_recovered_geometry.json",
+      "sha256": "e54e67291df68b635d2761d01568b14c2663ee85323b865b9c240986b7bebbda"
+    },
+    {
+      "path": "evidence/sources/realomni_v3_recovered_timing.json",
+      "sha256": "b6dbbce0571c2fd4c57b28b7b198c87485c384d59cc1d773ba2ffae55f684c55"
+    },
+    {
+      "path": "evidence/sources/realomni_public_contract.json",
+      "sha256": "d664875195300c4a47dcb29f0755437a466711eeadadecdad2464f4073a9004e"
+    },
+    {
+      "path": "configs/tcp/realomni_v3_recovered_candidate.json",
+      "sha256": "d2fd99ac3637527e78c5340f51eb5a463a76503e3199c1d09a0018a2d4816009"
+    },
+    {
+      "path": "configs/convert/realomni_v3_recovered.yaml",
+      "sha256": "e76b9398347572601dc3f55c5f45b8ed38c6ec80006239ab9eb611e29ef64d50"
+    },
+    {
+      "path": "scripts/check_recovered_v3_wrist.py",
+      "sha256": "43f4b805df3378a40a60e766486597d3c9f9d0727e9eae8bc9c5e4fb57bfe087"
+    },
+    {
+      "path": "scripts/estimate_image_latency.py",
+      "sha256": "cb7ce504470963107fc5a92fc52cfab224dbd84613ae3ab146c6cc4b39a3d0da"
+    },
+    {
+      "path": "scripts/estimate_v3_aperture_latency.py",
+      "sha256": "9acfc562261e7df9cd78cd5fd39549eda18d1ce6a3d7ce761765a94605c18907"
+    }
+  ],
+  "decisions": [
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/000d56366de24495968514f6c9c41006.mcap",
+      "source_sha256": "ee357e9426f4a7de7baea4abdd6403d4aab4ad588accd568f0e3f9b0852130b7",
+      "size_bytes": 18646507,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "bb099f8d0d022dd59560f31ced46eeb2f048583a583ba0b4222a2de0ae03e16e",
+        null
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "error"
+      },
+      "timing_by_hand": {},
+      "image_family_fallbacks": [],
+      "width_alignment_basis": null,
+      "status": "hold_for_review",
+      "reasons": [
+        "missing_right_camera_intrinsics_and_unverified_right_TCP_geometry"
+      ]
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/0f2d854d4a4142369854af82a719ae29.mcap",
+      "source_sha256": "d6b7b3e625dc9b211378ae33279681da5de95981675367759cc13a4a03b49c3e",
+      "size_bytes": 19097146,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "bb099f8d0d022dd59560f31ced46eeb2f048583a583ba0b4222a2de0ae03e16e",
+        null
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "error"
+      },
+      "timing_by_hand": {},
+      "image_family_fallbacks": [],
+      "width_alignment_basis": null,
+      "status": "hold_for_review",
+      "reasons": [
+        "missing_right_camera_intrinsics_and_unverified_right_TCP_geometry"
+      ]
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/12f0b74fefef4468a891c008d00e814a.mcap",
+      "source_sha256": "564f54af5f995399e1067ecc93bc732f76920e1046e692ec22153d0f0e21b73f",
+      "size_bytes": 16791373,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "d129a965b39e499abea927da9867afd5734d38125dfa8cf1a3f4d7a289780431",
+        "0e5ba8fe7673fe0fa9caf3f200b5a3c7be1963f8d1af6635c1a825757cb0fe29"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -37.72632802285622,
+          "peak_ncc": 0.978754593902304,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 4.726328022856222,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -30.622564279569954,
+          "peak_ncc": 0.9639770404395174,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 2.3774357204300465,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/159e29aaaba245d59362bdc9b1b432e5.mcap",
+      "source_sha256": "189454e6ce37376548386fa8017c32c56104869c0772472fd97b124b7dce16dd",
+      "size_bytes": 17203301,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "d129a965b39e499abea927da9867afd5734d38125dfa8cf1a3f4d7a289780431",
+        "0e5ba8fe7673fe0fa9caf3f200b5a3c7be1963f8d1af6635c1a825757cb0fe29"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -30.732173043655497,
+          "peak_ncc": 0.9712868391448951,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 2.2678269563445035,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -26.024074749945868,
+          "peak_ncc": 0.9556063351017747,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 6.975925250054132,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/31f4fd1a09ac492dad6ea24f647eaa12.mcap",
+      "source_sha256": "90fd29efbda12418e709877e9b7efa95c42bd3f1fe3ebec1324e1267bb93761e",
+      "size_bytes": 20422421,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "bb099f8d0d022dd59560f31ced46eeb2f048583a583ba0b4222a2de0ae03e16e",
+        null
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "error"
+      },
+      "timing_by_hand": {},
+      "image_family_fallbacks": [],
+      "width_alignment_basis": null,
+      "status": "hold_for_review",
+      "reasons": [
+        "missing_right_camera_intrinsics_and_unverified_right_TCP_geometry"
+      ]
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/3f50f9e0850a4fab840ab101d4b2b17a.mcap",
+      "source_sha256": "ffa04f1d8d956eed699cd0a23be895188f5f144444f609d1b252acc317ff5298",
+      "size_bytes": 19592824,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "9b5122f8cec5f88fc95b3462691c805afcd90e79a56eb2dbc8ae519532674f38",
+        "92f026e6f45e17e17d1fec408efb80d2901892281535ee8f9d0611f7acaaab0d"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -32.74659277694871,
+          "peak_ncc": 0.9704357606508275,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 0.2534072230512905,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -37.23423800407679,
+          "peak_ncc": 0.7911027629477629,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 4.2342380040767935,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/4b2aff5deef749d88f22ccd2bebba958.mcap",
+      "source_sha256": "4e9f66ab85e97432c0c15d7b696930f9bf22151eae3fc3a6c0b59cf4a1673981",
+      "size_bytes": 18791835,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "bb099f8d0d022dd59560f31ced46eeb2f048583a583ba0b4222a2de0ae03e16e",
+        null
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "error"
+      },
+      "timing_by_hand": {},
+      "image_family_fallbacks": [],
+      "width_alignment_basis": null,
+      "status": "hold_for_review",
+      "reasons": [
+        "missing_right_camera_intrinsics_and_unverified_right_TCP_geometry"
+      ]
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/601f9c4bac734d62887077b1d794ed11.mcap",
+      "source_sha256": "69db552ee887736264eeadaacd5f841182ab63f4b9b4469e9faf4f6166a22f9d",
+      "size_bytes": 18721266,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "d129a965b39e499abea927da9867afd5734d38125dfa8cf1a3f4d7a289780431",
+        "0e5ba8fe7673fe0fa9caf3f200b5a3c7be1963f8d1af6635c1a825757cb0fe29"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -32.54715960815346,
+          "peak_ncc": 0.9809198471129605,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 0.4528403918465429,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -31.01776917312301,
+          "peak_ncc": 0.9557720206303821,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 1.9822308268769895,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/65fa914967434738a43b616ecd3d46ef.mcap",
+      "source_sha256": "63ccda8483a2db4cb4e421bb990ca1d2138e24dc3bf410903fef2b9be3f6503b",
+      "size_bytes": 18598750,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "d129a965b39e499abea927da9867afd5734d38125dfa8cf1a3f4d7a289780431",
+        "0e5ba8fe7673fe0fa9caf3f200b5a3c7be1963f8d1af6635c1a825757cb0fe29"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -33.34402324538798,
+          "peak_ncc": 0.9693258072778719,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 0.3440232453879801,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -26.53323513153554,
+          "peak_ncc": 0.9615963290036696,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 6.466764868464459,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/90ff696baf0a4d4f85d2e0bec6b3ba91.mcap",
+      "source_sha256": "190ee29baecfab938171087b8d73618c4c4540267c0081cebc157c670707566f",
+      "size_bytes": 17245072,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "d129a965b39e499abea927da9867afd5734d38125dfa8cf1a3f4d7a289780431",
+        "0e5ba8fe7673fe0fa9caf3f200b5a3c7be1963f8d1af6635c1a825757cb0fe29"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -33.85488933188355,
+          "peak_ncc": 0.9793282402475979,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 0.8548893318835482,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -23.07888593550392,
+          "peak_ncc": 0.9603701450475651,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 9.92111406449608,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/91a67243aceb4182aad19d784e4925c8.mcap",
+      "source_sha256": "d6a1782c09c1d174f5b5f816842038d7838638cdc729417273f4df980ee0d55b",
+      "size_bytes": 18385973,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "9b5122f8cec5f88fc95b3462691c805afcd90e79a56eb2dbc8ae519532674f38",
+        "92f026e6f45e17e17d1fec408efb80d2901892281535ee8f9d0611f7acaaab0d"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -26.391996333066032,
+          "peak_ncc": 0.9751052244058194,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 6.608003666933968,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -29.738346737162228,
+          "peak_ncc": 0.8813365764779264,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 3.261653262837772,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/92bc23e715c44f768a22aae1d258c646.mcap",
+      "source_sha256": "be6c3cf50a2b68d221a105651d4848f2b659f7b56007068a61b4ad6ca0d5ebb9",
+      "size_bytes": 18521096,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "bb099f8d0d022dd59560f31ced46eeb2f048583a583ba0b4222a2de0ae03e16e",
+        null
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "error"
+      },
+      "timing_by_hand": {},
+      "image_family_fallbacks": [],
+      "width_alignment_basis": null,
+      "status": "hold_for_review",
+      "reasons": [
+        "missing_right_camera_intrinsics_and_unverified_right_TCP_geometry"
+      ]
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/9ecd228d58354bcabd76055ff721114e.mcap",
+      "source_sha256": "6b037ad2d1c3419eb7fbb71d05de412d9af4f5caa0817490e43fdd25fde6aff8",
+      "size_bytes": 19951688,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "9b5122f8cec5f88fc95b3462691c805afcd90e79a56eb2dbc8ae519532674f38",
+        "49227827e1ffe19f16049e51089f521c2c39a93b6bbb2ef0b2da12983ee83799"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -34.82944255606908,
+          "peak_ncc": 0.9697062473076695,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 1.8294425560690826,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -28.36076394023534,
+          "peak_ncc": 0.9505308402829856,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 4.639236059764659,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/c14b25135fed464b91673146d32c1468.mcap",
+      "source_sha256": "d78a11e850b0c15f3b315f762092eae6b4843ea5c24adf533fa8bfee3ae2f7b6",
+      "size_bytes": 18781781,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "9b5122f8cec5f88fc95b3462691c805afcd90e79a56eb2dbc8ae519532674f38",
+        "92f026e6f45e17e17d1fec408efb80d2901892281535ee8f9d0611f7acaaab0d"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -35.59780835708663,
+          "peak_ncc": 0.9724425927922229,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 2.5978083570866275,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -22.896318024965147,
+          "peak_ncc": 0.5049645527887882,
+          "accepted_image_estimate": false,
+          "absolute_disagreement_ms": 10.103681975034853,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [
+        {
+          "hand": "right",
+          "reason": "recording_image_estimate_below_existing_confidence_criteria",
+          "same_pair_independent_reference_recordings": [
+            {
+              "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/3f50f9e0850a4fab840ab101d4b2b17a.mcap",
+              "source_sha256": "ffa04f1d8d956eed699cd0a23be895188f5f144444f609d1b252acc317ff5298",
+              "delta_ms": -37.23423800407679,
+              "peak_ncc": 0.7911027629477629
+            },
+            {
+              "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/91a67243aceb4182aad19d784e4925c8.mcap",
+              "source_sha256": "d6a1782c09c1d174f5b5f816842038d7838638cdc729417273f4df980ee0d55b",
+              "delta_ms": -29.738346737162228,
+              "peak_ncc": 0.8813365764779264
+            }
+          ]
+        }
+      ],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/c47411d1940244d1bf807f7fb02efc1d.mcap",
+      "source_sha256": "872e1d50db72aff930d8009c3512aa065ae5e86c17a8dd558d47441e6cf31a02",
+      "size_bytes": 17524493,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "d129a965b39e499abea927da9867afd5734d38125dfa8cf1a3f4d7a289780431",
+        "0e5ba8fe7673fe0fa9caf3f200b5a3c7be1963f8d1af6635c1a825757cb0fe29"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -33.589169056065245,
+          "peak_ncc": 0.9737923518160899,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 0.589169056065245,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -21.48549436447854,
+          "peak_ncc": 0.9678407752792209,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 11.51450563552146,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/ce65e63865cc46b4aeb1ff059a1427e5.mcap",
+      "source_sha256": "807d71fc729dffc8ab6e6b4673924002159c9528904288764217b6f31355413b",
+      "size_bytes": 19261358,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "bb099f8d0d022dd59560f31ced46eeb2f048583a583ba0b4222a2de0ae03e16e",
+        null
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "error"
+      },
+      "timing_by_hand": {},
+      "image_family_fallbacks": [],
+      "width_alignment_basis": null,
+      "status": "hold_for_review",
+      "reasons": [
+        "missing_right_camera_intrinsics_and_unverified_right_TCP_geometry"
+      ]
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/d6a9b95dbfdc424e8abd9b3bc4d9a67e.mcap",
+      "source_sha256": "6459149b88b3d8249b93a1e01c87c9a6523066111d147e9f895ba82d930fd4fa",
+      "size_bytes": 19336321,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "bb099f8d0d022dd59560f31ced46eeb2f048583a583ba0b4222a2de0ae03e16e",
+        null
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "error"
+      },
+      "timing_by_hand": {},
+      "image_family_fallbacks": [],
+      "width_alignment_basis": null,
+      "status": "hold_for_review",
+      "reasons": [
+        "missing_right_camera_intrinsics_and_unverified_right_TCP_geometry"
+      ]
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/e333acf6b55741469cd1b9bbe63bedb0.mcap",
+      "source_sha256": "15b3eadc523d0a6b443965e22f67fab82fe4c94994a47a8825f57bb0585980cf",
+      "size_bytes": 17261583,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "d129a965b39e499abea927da9867afd5734d38125dfa8cf1a3f4d7a289780431",
+        "0e5ba8fe7673fe0fa9caf3f200b5a3c7be1963f8d1af6635c1a825757cb0fe29"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -32.69193677471083,
+          "peak_ncc": 0.9649768328509598,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 0.3080632252891675,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -21.64714031255531,
+          "peak_ncc": 0.9604582277452836,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 11.352859687444688,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/e751b4483b7a4644957182aeba87feb7.mcap",
+      "source_sha256": "dafd1447c9ebb88abea000a51dc0ca6d26be80eb2f16d8bed5f03fd315e67a7b",
+      "size_bytes": 17944584,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "d129a965b39e499abea927da9867afd5734d38125dfa8cf1a3f4d7a289780431",
+        "0e5ba8fe7673fe0fa9caf3f200b5a3c7be1963f8d1af6635c1a825757cb0fe29"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -33.60729663198066,
+          "peak_ncc": 0.9650414489475175,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 0.6072966319806596,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -8.477136568718272,
+          "peak_ncc": 0.9643149511850573,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 24.522863431281728,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "hold_for_review",
+      "reasons": [
+        "right_image_shift_disagreement_exceeds_half_output_frame"
+      ]
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/f2f5d46aea2b45d2b69af5f46826efe6.mcap",
+      "source_sha256": "506b6df947bb2c475ea38d58844befee279df599720ab8a5b4ea01e65bcf48e9",
+      "size_bytes": 16676294,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "d129a965b39e499abea927da9867afd5734d38125dfa8cf1a3f4d7a289780431",
+        "0e5ba8fe7673fe0fa9caf3f200b5a3c7be1963f8d1af6635c1a825757cb0fe29"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -29.461855297978055,
+          "peak_ncc": 0.9446285961577283,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 3.5381447020219454,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -36.56062876717742,
+          "peak_ncc": 0.9651777733935667,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 3.5606287671774197,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "submit_to_existing_offline_QC",
+      "reasons": []
+    },
+    {
+      "source_path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/f5262c7b48fb4360ab968bc085a04213.mcap",
+      "source_sha256": "74fbd27508836dca565e890296d5220af62dc83278127b2091fd759219f7c306",
+      "size_bytes": 20709171,
+      "explicit_version": "V3",
+      "visual_label": "confirmed_multi_only",
+      "ordered_camera_sha256": [
+        "9b5122f8cec5f88fc95b3462691c805afcd90e79a56eb2dbc8ae519532674f38",
+        "49227827e1ffe19f16049e51089f521c2c39a93b6bbb2ef0b2da12983ee83799"
+      ],
+      "geometry_by_hand": {
+        "0": "supported",
+        "1": "supported"
+      },
+      "timing_by_hand": {
+        "left": {
+          "image_offset_ms": -27.35952649038446,
+          "peak_ncc": 0.9726359643094855,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 5.640473509615539,
+          "accepted_width_estimate": false
+        },
+        "right": {
+          "image_offset_ms": -64.60694098307147,
+          "peak_ncc": 0.8703794272337533,
+          "accepted_image_estimate": true,
+          "absolute_disagreement_ms": 31.606940983071468,
+          "accepted_width_estimate": false
+        }
+      },
+      "image_family_fallbacks": [],
+      "width_alignment_basis": "previous same ordered calibration pair measurements",
+      "status": "hold_for_review",
+      "reasons": [
+        "right_image_shift_disagreement_exceeds_half_output_frame"
+      ]
+    }
+  ]
+}

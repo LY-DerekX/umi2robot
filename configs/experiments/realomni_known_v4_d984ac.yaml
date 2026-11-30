@@ -1,0 +1,12 @@
+# 已确认单位/记录时间契约的单录制检查；TCP 未确认，预期 L0 hold。
+# 沿用现有原始 RGB 用途：相机内参为诊断，单位/TCP/L1/L2仍是必需检查。
+id: realomni_known_v4_d984ac_contract
+source: configs/sources/realomni_known_v4_d984ac.yaml
+convert: configs/convert/default.yaml
+qc: configs/qc/realomni_raw_rgb.yaml
+data:
+  root: "RealOmni UMI data"
+  manifest: configs/manifests/realomni_known_v4_d984ac.csv
+hash_raw_content: true
+workers: 1
+run_root: ../../runs

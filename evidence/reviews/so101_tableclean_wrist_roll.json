@@ -1,0 +1,71 @@
+{
+ "record": "so101_wrist_roll_zero_review",
+ "reviewed": "2026-11-19",
+ "arm": {
+  "id": "determ_follower_arm",
+  "lerobot_calibration": "configs/robots/calibration/determ_follower_arm.json",
+  "lerobot_calibration_sha256": "551f113854dfe84fc4582405cddf10b7ef309ff7c92102204503d3bf3bd6f1a4"
+ },
+ "dataset": {
+  "repository": "https://huggingface.co/datasets/DerekLX/lerobot_tableclean",
+  "revision": "3fa525b82ec778d481b84fa9f9c822a49212e08b",
+  "local_copy": "SO101 data/DerekLX__lerobot_tableclean",
+  "info_sha256": "4aee390ae4533be06700aecf5ec3b4cf3273862ee27960d34e9ff88f90fa62fa"
+ },
+ "question": "Which way is the gripper turned about the fingers when LeRobot reports wrist_roll = 0 on this arm?",
+ "frames": [
+  {
+   "episode": 0,
+   "frame": 543,
+   "camera": "observation.images.head",
+   "image": "evidence/reviews/so101_tableclean_ep0_f0543_head.png",
+   "image_sha256": "e6b3120947a72195dc624e9f60681a3fccc107ee04b3854304c746570efeb597",
+   "wrist_roll_reading_deg": -8.84,
+   "seen": "Overhead view: the wrist camera plate (white square, four holes, black board) lies on top of the gripper, facing up; the gripper holds a cup standing on the table."
+  },
+  {
+   "episode": 0,
+   "frame": 299,
+   "camera": "observation.images.right_wrist",
+   "image": "evidence/reviews/so101_tableclean_ep0_f0299_wrist.png",
+   "image_sha256": "919bedb143670513f3e4839268adb05bb4f51dd283f9271ba6902caf83f00170",
+   "wrist_roll_reading_deg": -3.38,
+   "gripper_reading": 28.4,
+   "seen": "Wrist view, upright: table receding towards the top, both jaws at the bottom. The jaw on the right has moved outwards compared with frame 0."
+  },
+  {
+   "episode": 0,
+   "frame": 0,
+   "camera": "observation.images.right_wrist",
+   "image": "evidence/reviews/so101_tableclean_ep0_f0000_wrist.png",
+   "image_sha256": "44803d0891196376d403f564ded1b84915db67cc9914500490b6a7e071bdd2db",
+   "wrist_roll_reading_deg": -7.43,
+   "gripper_reading": 1.5,
+   "seen": "Wrist view with the jaws closed: the left jaw is where it is in frame 299, so the left jaw is the fixed one and the right jaw the moving one."
+  }
+ ],
+ "findings": [
+  "With wrist_roll readings near 0 (dataset median -0.9 deg, 1st to 99th percentile -21 to 10) the wrist camera is on top of the gripper and the jaws open left-right.",
+  "In the URDF the camera side is horizontal at wrist_roll = 0 and up at -87.2 deg. LeRobot does not sweep wrist_roll during calibration; its zero is the roll the gripper had in the 'middle' pose.",
+  "In the wrist image the fixed jaw is on the left and the moving jaw on the right, as the TCP axes in configs/robots/so101.yaml assume."
+ ],
+ "decision": {
+  "joint_zero_offsets": {
+   "wrist_roll": -87.2
+  },
+  "meaning": "URDF angle = reading + offset",
+  "uncertainty_deg": 10,
+  "basis_of_uncertainty": "Read from images and from where the operator kept the wrist; not measured.",
+  "to_settle": "On the arm, hold the gripper with the jaw plane level and the camera on top, read wrist_roll; the offset is -87.2 minus that reading."
+ },
+ "numbers": {
+  "without_offset_roll_of_camera_side_from_upright_deg_p50": -87,
+  "with_offset": [
+   -6.2,
+   0.6,
+   12.0
+  ],
+  "probe": "evidence/sources/so101_tableclean_probe.json (scripts/probe_so101_dataset.py)"
+ },
+ "not_settled": "Shoulder lift, elbow and wrist flex zeros. The base was fixed directly on the table (operator's statement, 2026-11-19), yet the model puts the fingertip up to 45 mm below the base's own bottom at 26-30 cm reach, so at least one of these zeros is off. Shoulder lift alone would need about -8 deg, the elbow alone about -12 deg; the recordings cannot tell how the error is split. To be measured with scripts/so101_hardware_check.py touch."
+}

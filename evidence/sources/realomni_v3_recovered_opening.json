@@ -1,0 +1,965 @@
+{
+  "scope": "745 recovered RealOmni V3 candidates, both hands",
+  "manifest": "configs/manifests/realomni_v3_recovered.csv",
+  "manifest_sha256": "d80538f0e0a818781ee8a861534333bfe779101c224885128f4ab20249b30e26",
+  "method": {
+    "script": "scripts/audit_realomni_v3_opening_plateaus.py",
+    "width": "Contiguous identical encoder readings, split on gaps exceeding 100ms or time resets. At least 1.5s below 1mm or above 102mm; at least 3s at other positions.",
+    "video": "Full decodes, evaluate bilateral pad separation at a minimum 140ms spacing in 400x324 frames. Also screen keyframes separately. Ignore first/last 150ms of each plateau. Inspect actual left and right finger locations on all proposed intervals over 22px.",
+    "limit": "A held-open encoder value is not sufficient evidence of failure. Occlusion and poor colour contrast can conceal movement. Sparse sampling cannot rule out brief faults or slow calibration drift."
+  },
+  "counts": {
+    "recordings": 745,
+    "hands": 1490,
+    "recordings_with_a_plateau": 456,
+    "recordings_with_high_plateau": 452,
+    "recordings_with_low_plateau": 8,
+    "plateaus": 1081,
+    "plateaus_with_no_bilateral_colour_detection": 291,
+    "plateaus_with_at_least_four_bilateral_detections": 715,
+    "entire_recording_constant_opening_faults": 11,
+    "changing_but_invalid_opening_recordings": 1
+  },
+  "confirmed_issues": [
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/54b4a1d08c3b440c892381ff1ea6dda7.mcap",
+      "source_sha256": "182c60fa2a2161158a26ce2c428812e567e25e19ace9605eb6ea337ff645f9c7",
+      "hand": "left",
+      "disposition": "reject_recording",
+      "issue": "constant_encoder_with_visible_finger_motion",
+      "interval_ns": [
+        1770114125850578000,
+        1770114182010654000
+      ],
+      "value_m": 0.10300199687480927,
+      "review_frame_header_ns": [
+        1770114132580843000,
+        1770114158581766000,
+        1770114126013799000,
+        1770114128580608000
+      ]
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/b16a9597562d45f4a46d438240f2d664.mcap",
+      "source_sha256": "f9b4418db03ad14235efbc8e7c1ad76bedb6ad11641f5d78ef6a4ba2e0c1ba96",
+      "hand": "left",
+      "disposition": "reject_recording",
+      "issue": "constant_encoder_with_visible_finger_motion",
+      "interval_ns": [
+        1770114554370613000,
+        1770114611290594000
+      ],
+      "value_m": 0.10300199687480927,
+      "review_frame_header_ns": [
+        1770114588165135000,
+        1770114598165517000,
+        1770114554530466000,
+        1770114582164890000
+      ]
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/d40eba0ef67346a88f46ea56b8b22baa.mcap",
+      "source_sha256": "d2151c8e6ba4c399b877b5e287b904e37b00805656072c811e92f2a311b59268",
+      "hand": "left",
+      "disposition": "reject_recording",
+      "issue": "constant_encoder_with_visible_finger_motion",
+      "interval_ns": [
+        1770095620327583000,
+        1770095676507767000
+      ],
+      "value_m": 0.10300199687480927,
+      "review_frame_header_ns": [
+        1770095639088806000,
+        1770095633088714000
+      ]
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0008/e82a1651bad54187935cd9cb6ced0615.mcap",
+      "source_sha256": "84fbea7ab6849036c9d67a980013dc866908b9baccb24e1304b35d3fb49aab83",
+      "hand": "left",
+      "disposition": "reject_recording",
+      "issue": "constant_encoder_with_visible_finger_motion",
+      "interval_ns": [
+        1770085568849543000,
+        1770085627049491000
+      ],
+      "value_m": 0.10300199687480927,
+      "review_frame_header_ns": [
+        1770085613213493000,
+        1770085616213582000,
+        1770085579212142000,
+        1770085571211833000
+      ]
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0010/19826c585a5d44c6a022cfa4c04a8249.mcap",
+      "source_sha256": "83ebdf7ef8ba1484d9489a7b7e66dbf7b9d656a9aac60cf1a81c20954da3f632",
+      "hand": "left",
+      "disposition": "reject_recording",
+      "issue": "constant_encoder_with_visible_finger_motion",
+      "interval_ns": [
+        1770073044856530000,
+        1770073103156541000
+      ],
+      "value_m": 0.10300199687480927,
+      "review_frame_header_ns": [
+        1770073088686033000,
+        1770073086685976000,
+        1770073045184448000,
+        1770073045017782000
+      ]
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0010/2b64a18e2afe4fa5994d07767db8fa92.mcap",
+      "source_sha256": "584168f7be801b5b3204102f14da413291dfefd9d14ba0e9ee8d74df7acc3fd0",
+      "hand": "right",
+      "disposition": "reject_recording",
+      "issue": "constant_encoder_with_visible_finger_motion",
+      "interval_ns": [
+        1770076276494478000,
+        1770076331574439000
+      ],
+      "value_m": 0.10300199687480927,
+      "review_frame_header_ns": [
+        1770076314160750000,
+        1770076315160764000,
+        1770076278159423000,
+        1770076277159404000
+      ]
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0010/91f089b716f24ef083adc97183305919.mcap",
+      "source_sha256": "03c021b79273227e716cc427ad64c662525cc7dd19c5b81a3bb2a1b87939d1a1",
+      "hand": "right",
+      "disposition": "reject_recording",
+      "issue": "constant_encoder_with_visible_finger_motion",
+      "interval_ns": [
+        1770077802415091000,
+        1770077857734402000
+      ],
+      "value_m": 0.10300199687480927,
+      "review_frame_header_ns": [
+        1770077830215598000,
+        1770077831215639000,
+        1770077805214686000,
+        1770077804214660000
+      ]
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0010/d4491115be68432babd35460ca53e2c1.mcap",
+      "source_sha256": "7df322745b27a516bf498d6a9d7174c7e52e16862ba30cb237bcb617b4ccd94a",
+      "hand": "right",
+      "disposition": "reject_recording",
+      "issue": "constant_encoder_with_visible_finger_motion",
+      "interval_ns": [
+        1770077665294461000,
+        1770077719154435000
+      ],
+      "value_m": 0.10300199687480927,
+      "review_frame_header_ns": [
+        1770077693477319000,
+        1770077691477243000,
+        1770077718478225000,
+        1770077666476386000
+      ]
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0013/3ca644d9fbc642f9849a1cb649eb32ca.mcap",
+      "source_sha256": "d8b240ba0169c0d2ae6338c5aa33a34f49d8f8376c93919759e2fd92f00aeec3",
+      "hand": "left",
+      "disposition": "reject_recording",
+      "issue": "constant_encoder_with_visible_finger_motion",
+      "interval_ns": [
+        1770091097369478000,
+        1770091153529580000
+      ],
+      "value_m": 0.10300199687480927,
+      "review_frame_header_ns": [
+        1770091136094992000,
+        1770091097526712000
+      ]
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_snacks/0026/56d0237279794bd0adf6efb465e3df4c.mcap",
+      "source_sha256": "167b2ad3bb714d9b8ebd41d212bb533fa363b5899f5f9ac1ba9327b4db3bf2af",
+      "hand": "left",
+      "disposition": "reject_recording",
+      "issue": "constant_encoder_with_visible_finger_motion",
+      "interval_ns": [
+        1770258088485138000,
+        1770258147185407000
+      ],
+      "value_m": 0.10300199687480927,
+      "review_frame_header_ns": [
+        1770258140284594000,
+        1770258115283633000,
+        1770258091282572000,
+        1770258136284363000
+      ]
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_snacks/0030/4d8664434c5b44c0b36081e5333a8362.mcap",
+      "source_sha256": "165690199ed9cb20e74caa9993ef0dfabc5b4f603ecac1ccaa20ec1f9658fc49",
+      "hand": "left",
+      "disposition": "reject_recording",
+      "issue": "constant_encoder_with_visible_finger_motion",
+      "interval_ns": [
+        1770280643540418000,
+        1770280700840375000
+      ],
+      "value_m": 0.10300199687480927,
+      "review_frame_header_ns": [
+        1770280676333375000,
+        1770280675333338000,
+        1770280643698757000,
+        1770280699334264000
+      ]
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/4d104e6b0b9644f68a2599f2ed7147e2.mcap",
+      "source_sha256": "fd7a85c72c0e3f346f51b1e7a1e77911cee77f39bd710ccacbd4259e0ec72d0a",
+      "hand": "left",
+      "disposition": "exclude_recording",
+      "issue": "encoder_open_close_mapping_disagrees_with_video_and_clips_active_motion",
+      "interval_ns": [
+        1772533579793101000,
+        1772533613013229000
+      ],
+      "demonstration_windows": [
+        {
+          "interval_ns": [
+            1772533579793101000,
+            1772533583833171000
+          ],
+          "width_m": 0.0,
+          "bilateral_detection_frames": 23,
+          "image_pad_gap_range_px": [
+            171.96359047914962,
+            172.9593385208354
+          ],
+          "review_frame_header_ns": [
+            1772533581139791000,
+            1772533582486481000
+          ]
+        },
+        {
+          "interval_ns": [
+            1772533583853555000,
+            1772533586173214000
+          ],
+          "width_m": 0.10300199687480927,
+          "bilateral_detection_frames": 10,
+          "image_pad_gap_range_px": [
+            21.925022359821128,
+            120.68235419327371
+          ],
+          "review_frame_header_ns": [
+            1772533585452364000,
+            1772533584952366000,
+            1772533584285698000,
+            1772533584119001000
+          ]
+        },
+        {
+          "interval_ns": [
+            1772533587573158000,
+            1772533591773246000
+          ],
+          "width_m": 0.10300199687480927,
+          "bilateral_detection_frames": 16,
+          "image_pad_gap_range_px": [
+            78.1469917515769,
+            128.5631520119225
+          ],
+          "review_frame_header_ns": [
+            1772533588619163000,
+            1772533588785843000,
+            1772533587952482000,
+            1772533587785796000
+          ]
+        },
+        {
+          "interval_ns": [
+            1772533591793197000,
+            1772533593313193000
+          ],
+          "width_m": 0.0,
+          "bilateral_detection_frames": 8,
+          "image_pad_gap_range_px": [
+            145.80543114089224,
+            148.2493657990029
+          ],
+          "review_frame_header_ns": [
+            1772533592299862333,
+            1772533592806527666
+          ]
+        },
+        {
+          "interval_ns": [
+            1772533593333190000,
+            1772533599413201000
+          ],
+          "width_m": 0.10300199687480927,
+          "bilateral_detection_frames": 31,
+          "image_pad_gap_range_px": [
+            25.045925245098033,
+            138.69264540596353
+          ],
+          "review_frame_header_ns": [
+            1772533596619543000,
+            1772533596452810000,
+            1772533596952800000,
+            1772533593619361000
+          ]
+        },
+        {
+          "interval_ns": [
+            1772533600713187000,
+            1772533609413214000
+          ],
+          "width_m": 0.10300199687480927,
+          "bilateral_detection_frames": 44,
+          "image_pad_gap_range_px": [
+            22.35272467470611,
+            131.227048443413
+          ],
+          "review_frame_header_ns": [
+            1772533607286506000,
+            1772533607119845000,
+            1772533605619764000,
+            1772533605453134000
+          ]
+        },
+        {
+          "interval_ns": [
+            1772533609433174000,
+            1772533613013229000
+          ],
+          "width_m": 0.0,
+          "bilateral_detection_frames": 20,
+          "image_pad_gap_range_px": [
+            157.84916973409742,
+            160.39802585498268
+          ],
+          "review_frame_header_ns": [
+            1772533610626525666,
+            1772533611819877333
+          ]
+        }
+      ]
+    }
+  ],
+  "cleared_visual_motion_proposals": [
+    {
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/b371e4f6fbcc4213b0e9ad47a27cd773.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1770809159694196000,
+        1770809167894185000
+      ],
+      "reviewed_frames_ns": [
+        1770809164013941000,
+        1770809164513943000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0001/bff06192d14c46a88d8c07aedac36ec6.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1771137585922417000,
+        1771137589162411000
+      ],
+      "reviewed_frames_ns": [
+        1771137587410468000,
+        1771137588910473000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0001/d4026b08067f4794b89a5c4660fa17b0.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1771158329733033000,
+        1771158336172758000
+      ],
+      "reviewed_frames_ns": [
+        1771158329999131000,
+        1771158335665831000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0001/f049735addb54bdc8e1c68c972d0a037.mcap",
+      "hand": "right",
+      "interval_ns": [
+        1771137741764228000,
+        1771137744404227000
+      ],
+      "reviewed_frames_ns": [
+        1771137742583134000,
+        1771137742083085000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0002/588648391e6544b1b7a989544ea87c45.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1771049022302026000,
+        1771049027321982000
+      ],
+      "reviewed_frames_ns": [
+        1771049026800702000,
+        1771049023133866000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0002/ad7c941801a84badac105b33e1d7c479.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1771056414301111000,
+        1771056419641183000
+      ],
+      "reviewed_frames_ns": [
+        1771056415960032000,
+        1771056419460226000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0002/b52462d7da284cc5b9b155de4c6ecfc9.mcap",
+      "hand": "right",
+      "interval_ns": [
+        1771047756706913000,
+        1771047760986891000
+      ],
+      "reviewed_frames_ns": [
+        1771047758237350000,
+        1771047758570688000,
+        1771047758404013000,
+        1771047757570653000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0002/c151202b84f84339be8f84c7654b39a7.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1771054810760949000,
+        1771054815337940000
+      ],
+      "reviewed_frames_ns": [
+        1771054812575312000,
+        1771054812908659000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0002/cba2dc7e8547420abc867b21e962ebc4.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1771032849465104000,
+        1771032853785106000
+      ],
+      "reviewed_frames_ns": [
+        1771032852454522000,
+        1771032849954383000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0002/d3722eebc7e04bf784383dba164bbeaa.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1771034169585047000,
+        1771034174125076000
+      ],
+      "reviewed_frames_ns": [
+        1771034170081471000,
+        1771034172414928000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0010/20092a1d3f5141939822caaa171e9b81.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1770808354255192000,
+        1770808358475057000
+      ],
+      "reviewed_frames_ns": [
+        1770808355676298000,
+        1770808354676253000,
+        1770808356843007000,
+        1770808356176326000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0010/20092a1d3f5141939822caaa171e9b81.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1770808370594894000,
+        1770808372914987000
+      ],
+      "reviewed_frames_ns": [
+        1770808371676894000,
+        1770808371510231000,
+        1770808372010270000,
+        1770808372176888000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0010/20092a1d3f5141939822caaa171e9b81.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1770808378854942000,
+        1770808383254977000
+      ],
+      "reviewed_frames_ns": [
+        1770808381010574000,
+        1770808380843912000,
+        1770808381510595000,
+        1770808381677259000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    },
+    {
+      "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0010/20092a1d3f5141939822caaa171e9b81.mcap",
+      "hand": "left",
+      "interval_ns": [
+        1770808391654925000,
+        1770808395894924000
+      ],
+      "reviewed_frames_ns": [
+        1770808394344392000,
+        1770808392677685000
+      ],
+      "outcome": "fingers remain open in reviewed frames; colour segmentation includes background"
+    }
+  ],
+  "review_evidence": [
+    {
+      "path": "configs/reviews/realomni_v3_recovered_constant_openings.json",
+      "sha256": "a7ef11c103dcc16e28374ced6d09cea85740a310e3cfd747ffab550214ea5326"
+    },
+    {
+      "path": "configs/reviews/realomni_v3_recovered_recording_exclusions.json",
+      "sha256": "095d30c8fb016a58b7b9fa7bca217bf493f9fc732e14364e933aba9bf26dbdb5"
+    },
+    {
+      "path": "evidence/sources/realomni_v3_recovered_constant_openings.png",
+      "sha256": "bdc76c1e457d082445333c0970a0b2034c351c61afb5f07dd3877347a9f5070a"
+    },
+    {
+      "path": "evidence/sources/realomni_v3_recovered_opening_4d104e6b.png",
+      "sha256": "a109783ebdb05760c8deb3ab0fc5c1a1cffd5171d533d6aaf6fa35a2ff007e7e"
+    }
+  ],
+  "full_fps_width_vs_image_crosscheck": [
+    {
+      "role": "candidate",
+      "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/4d104e6b0b9644f68a2599f2ed7147e2.mcap",
+      "side": "robot0",
+      "spearman": -0.844276689550213,
+      "samples": 862,
+      "bands_mm_px": [
+        [
+          -0.1,
+          1,
+          335,
+          [
+            148.18,
+            160.37,
+            172.59
+          ]
+        ],
+        [
+          102,
+          103.5,
+          527,
+          [
+            23.32,
+            64.8,
+            126.98
+          ]
+        ]
+      ]
+    },
+    {
+      "role": "explicit_reference",
+      "path": "[STAGE 3]/domestic_services/kitchen/trash_cleanup/collect_trash/0022/76df11a684fa47ed9303eb5b6fa58ebb.mcap",
+      "side": "robot0",
+      "spearman": -0.7008779534499038,
+      "samples": 1482,
+      "bands_mm_px": [
+        [
+          -0.1,
+          1,
+          318,
+          [
+            150.72,
+            171.3,
+            172.52
+          ]
+        ],
+        [
+          102,
+          103.5,
+          1164,
+          [
+            100.0,
+            118.05,
+            137.18
+          ]
+        ]
+      ]
+    },
+    {
+      "role": "candidate",
+      "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0039/64e3525c5c854b6cb6e03eb6df752b3c.mcap",
+      "side": "robot1",
+      "spearman": 0.9561719699532211,
+      "samples": 834,
+      "bands_mm_px": [
+        [
+          1,
+          15,
+          4,
+          [
+            19.94,
+            20.19,
+            20.28
+          ]
+        ],
+        [
+          15,
+          30,
+          167,
+          [
+            35.5,
+            50.09,
+            51.8
+          ]
+        ],
+        [
+          30,
+          50,
+          204,
+          [
+            59.83,
+            72.62,
+            74.04
+          ]
+        ],
+        [
+          50,
+          75,
+          11,
+          [
+            94.96,
+            108.23,
+            121.67
+          ]
+        ],
+        [
+          75,
+          95,
+          40,
+          [
+            121.34,
+            147.08,
+            152.5
+          ]
+        ],
+        [
+          95,
+          102,
+          27,
+          [
+            157.17,
+            166.46,
+            167.07
+          ]
+        ],
+        [
+          102,
+          103.5,
+          381,
+          [
+            168.39,
+            169.59,
+            171.05
+          ]
+        ]
+      ]
+    },
+    {
+      "role": "explicit_reference",
+      "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/306123cdddd2423e9ad56f68f5f5735d.mcap",
+      "side": "robot1",
+      "spearman": 0.9021872302211396,
+      "samples": 936,
+      "bands_mm_px": [
+        [
+          1,
+          15,
+          143,
+          [
+            20.59,
+            20.85,
+            21.37
+          ]
+        ],
+        [
+          15,
+          30,
+          147,
+          [
+            35.09,
+            50.4,
+            51.11
+          ]
+        ],
+        [
+          30,
+          50,
+          105,
+          [
+            72.4,
+            73.1,
+            73.4
+          ]
+        ],
+        [
+          50,
+          75,
+          2,
+          [
+            112.46,
+            112.78,
+            113.1
+          ]
+        ],
+        [
+          75,
+          95,
+          21,
+          [
+            147.34,
+            148.83,
+            154.9
+          ]
+        ],
+        [
+          95,
+          102,
+          11,
+          [
+            158.83,
+            159.47,
+            164.8
+          ]
+        ],
+        [
+          102,
+          103.5,
+          507,
+          [
+            167.76,
+            168.4,
+            168.85
+          ]
+        ]
+      ]
+    },
+    {
+      "role": "candidate",
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/16553e6aa5764bb08f13223e2b3fd338.mcap",
+      "side": "robot1",
+      "spearman": 0.6217733436639361,
+      "samples": 419,
+      "bands_mm_px": [
+        [
+          50,
+          75,
+          62,
+          [
+            92.86,
+            96.86,
+            102.98
+          ]
+        ],
+        [
+          102,
+          103.5,
+          357,
+          [
+            169.09,
+            169.79,
+            170.32
+          ]
+        ]
+      ]
+    },
+    {
+      "role": "candidate",
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/6bc662c76dc94c988bbeea8147494351.mcap",
+      "side": "robot1",
+      "spearman": 0.5089525861113897,
+      "samples": 294,
+      "bands_mm_px": [
+        [
+          50,
+          75,
+          17,
+          [
+            102.7,
+            102.9,
+            106.5
+          ]
+        ],
+        [
+          75,
+          95,
+          11,
+          [
+            143.99,
+            145.18,
+            146.18
+          ]
+        ],
+        [
+          102,
+          103.5,
+          266,
+          [
+            169.58,
+            170.82,
+            171.28
+          ]
+        ]
+      ]
+    },
+    {
+      "role": "candidate",
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/79280e1cc2a74367b5b407ebbe65fd0b.mcap",
+      "side": "robot1",
+      "spearman": 0.4250485241134231,
+      "samples": 310,
+      "bands_mm_px": [
+        [
+          50,
+          75,
+          20,
+          [
+            110.3,
+            112.11,
+            112.98
+          ]
+        ],
+        [
+          102,
+          103.5,
+          290,
+          [
+            169.0,
+            169.1,
+            169.76
+          ]
+        ]
+      ]
+    },
+    {
+      "role": "candidate",
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/95b7b444afa44280b7f4e26575d2cbfc.mcap",
+      "side": "robot1",
+      "spearman": 0.6843750500337303,
+      "samples": 404,
+      "bands_mm_px": [
+        [
+          50,
+          75,
+          77,
+          [
+            106.72,
+            108.5,
+            111.42
+          ]
+        ],
+        [
+          102,
+          103.5,
+          327,
+          [
+            169.38,
+            169.8,
+            170.91
+          ]
+        ]
+      ]
+    },
+    {
+      "role": "candidate",
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/c058345e9ad540d8adc23da0bc9bb9ec.mcap",
+      "side": "robot1",
+      "spearman": 0.6447526803435346,
+      "samples": 401,
+      "bands_mm_px": [
+        [
+          50,
+          75,
+          66,
+          [
+            102.43,
+            107.9,
+            110.11
+          ]
+        ],
+        [
+          102,
+          103.5,
+          335,
+          [
+            169.34,
+            170.21,
+            170.95
+          ]
+        ]
+      ]
+    },
+    {
+      "role": "candidate",
+      "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/d7ff05082ef24a3bb99f7734061dd9f1.mcap",
+      "side": "robot1",
+      "spearman": 0.6103044990316988,
+      "samples": 391,
+      "bands_mm_px": [
+        [
+          50,
+          75,
+          56,
+          [
+            103.84,
+            104.77,
+            107.0
+          ]
+        ],
+        [
+          102,
+          103.5,
+          335,
+          [
+            169.7,
+            169.99,
+            170.34
+          ]
+        ]
+      ]
+    }
+  ],
+  "full_fps_crosscheck_method": "Individual image detections on stable widths with encoder change <3mm over 140ms, bilateral image gaps in 10–210px. Spearman computed over retained raw width and visible gap. Bands contain lower mm, upper mm, count and gap 10th/50th/90th percentiles (pixels)."
+}

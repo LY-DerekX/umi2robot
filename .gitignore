@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+# Run directories stay local. Exception: five audit files under
+# runs/realomni_raw_rgb_20261111/strict_evidence_20261111/ are force-added
+# (git add -f) because evidence/sources/realomni_known_v4_d984ac_contract.json
+# references them by path and every V3/V4 run records their digests.
+runs/
+*.log
+.DS_Store
+# Raw RealOmni data sits inside this project dir on the SSD; never track it.
+/RealOmni UMI data/
+# Per-task deliveries (raw copies and exported LeRobot datasets). Their recipes,
+# inputs and reviews are tracked under configs/tasks/ and evidence/.
+/RealOmni task data/
+# Local copies of SO-101 LeRobot datasets (downloaded, never tracked).
+/SO101 data/
+# AppleDouble files macOS can leave on exFAT volumes.
+._*

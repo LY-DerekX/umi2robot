@@ -1,0 +1,148 @@
+{
+  "schema_version": "realomni-v4-empirical-corrections-1",
+  "checked_date": "2026-11-12",
+  "status": "conditional_estimates_for_offline_processing",
+  "recording_id": "3b25dc72634f9ee1be72",
+  "device_version": "V4",
+  "source_sha256": "da89529b13f18a6a5af75ebed509d132089bc0c17f6d18528b9912ac8be4c311",
+  "physically_calibrated": false,
+  "projection_centre_in_urdf_root_m": [
+    0.0205,
+    0.001,
+    -0.0033
+  ],
+  "tcp_translation_rule": "p_recorded_local_tcp(w) = p_urdf_root_pad_centroid_midpoint(w) - projection_centre_in_urdf_root_m",
+  "tcp_origin_assumption": "The recorded pose origin is the physical projection centre, while its local axes follow the URDF root axes. This is a conditional model, not a uniquely identified extrinsic calibration.",
+  "tcp_rotation_rule": "Retain chosen CAD pad axes; no new physical orientation calibration is claimed.",
+  "alignment": {
+    "version": "realomni-v4-d984ac-relative-alignment-1",
+    "status": "estimated_relative_alignment",
+    "recording_id": "3b25dc72634f9ee1be72",
+    "device_version": "V4",
+    "source_sha256": "da89529b13f18a6a5af75ebed509d132089bc0c17f6d18528b9912ac8be4c311",
+    "reference_clock": "realomni_recorded_header",
+    "offsets_ns": {
+      "image.left": -37237106,
+      "image.right": -36480373,
+      "width.left": 12762894,
+      "width.right": 8519627
+    },
+    "method": "corrected_time = mapped_recorded_header + offset_ns. Keep pose times unchanged. Image-to-pose shifts come from saved scene-track fits; encoder offsets equal image-to-pose minus image-to-encoder shifts (-50/-45 ms).",
+    "limitations": [
+      "Relative alignment estimates for one recording, not independently measured exposure timestamps or hardware clock offsets.",
+      "Do not also subtract these shifts from query times: apply each correction exactly once to the corresponding stream axis.",
+      "Integer nanoseconds express the chosen parameter, not nanosecond estimation accuracy; image-to-encoder search resolution was 5 ms."
+    ]
+  },
+  "uncertainties": {
+    "physical_accuracy_bound_mm": null,
+    "origin_model_difference_m": [
+      0.0205,
+      0.001,
+      -0.0033
+    ],
+    "origin_model_difference_norm_mm": 20.787977294580635,
+    "opening_mapping_sensitivity_mm_max_approximately": 1.12,
+    "interpretation": "The approximately 20 mm origin-model difference and approximately 1.1 mm width-mapping difference are separate sensitivities, neither is a statistical confidence interval or a total accuracy bound.",
+    "unresolved": [
+      "Single 35-second recording; pose-origin fits depend on track duration, subsampling, selection, VIO error and filtering.",
+      "White-marker mean offsets require a marker-placement assumption. Camera shift and common pin height have an exact ambiguity.",
+      "The 37/37 silhouette improvement includes an additional approximately 1 mm per-side pad-thickness fit, which is not included in the adopted TCP geometry.",
+      "IMU and VIO evidence are not fully independent. A reported 1-2 cm systematic error is not a validated uncertainty bound.",
+      "No shared bimanual world-frame calibration or applicability to the 13 unknown-version recordings is established."
+    ]
+  },
+  "reproduced_checks": {
+    "marker_rms_px": {
+      "viewer": [
+        1.47265,
+        1.54963
+      ],
+      "cad_gap": [
+        3.40547,
+        3.24018
+      ]
+    },
+    "marker_rms_scope": "Free per-marker-offset fit; these are not the residuals of a uniquely identified common camera translation.",
+    "pad_iou": {
+      "zero_offset_mean": 0.26235,
+      "adopted_translation_only_mean": 0.4129,
+      "adopted_translation_only_improved_frames": 34,
+      "joint_translation_and_thickness_mean": 0.47149,
+      "joint_translation_and_thickness_improved_frames": 37,
+      "total_frames": 37,
+      "evaluation": "Same frames used for fitting and scoring, not held-out physical accuracy validation"
+    },
+    "gyro_axis_difference_deg": [
+      0.28,
+      0.34
+    ],
+    "image_to_encoder_shift_ms": [
+      -50,
+      -45
+    ],
+    "image_to_pose_shift_ms": [
+      -37.237106,
+      -36.480373
+    ],
+    "width_timing_tcp_sensitivity_max_mm_approximately": [
+      4.44,
+      2.3
+    ]
+  },
+  "scope_note": "Approved for approximate offline processing by the user; does not supply a passing tcp_params physical-calibration evidence record.",
+  "source_artifacts": [
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/results.json",
+      "sha256": "0e6aff02b94bc773428dbdbbf8534d049b028dd4ff5a261e1978303ae77f805e"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/pad_overlay_check.jpg",
+      "sha256": "ed9da143fa6e64a14da681dfc7a814d15fb0c7a73be4ca79a3d2d16e3671167f"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/robot0_ba.npy",
+      "sha256": "4d02665e10c27137bc1d8e0b777a16289b15b1164f2ce30632f311daebede779"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/robot1_ba.npy",
+      "sha256": "3d7121d7a4727b3d33f4d6761627480cae1636b3d5cbf474e982626c999382be"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/padscan_viewer.npy",
+      "sha256": "ea126dc42e54ec9814963f11f9f4a9e21deff9c313733f3bf848c025942306bc"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/streams.npz",
+      "sha256": "05f4274175ac3569d35727045fbabbb23ce475c41fe56153544b808634d02995"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/scripts/model.py",
+      "sha256": "167c4b66c76d0630e6f91d12c96dade2f2bf4409abe3da41f87241933d2dbf67"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/scripts/dotfit.py",
+      "sha256": "65a1ff42283109cbc21f34dad71d5bfab94449c8af23623e592217075d7d3c8b"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/scripts/padscan.py",
+      "sha256": "7a06cc3cfc8c45a17f163c1a84d98083a1120acacec438edcf8e6aedfddeee27"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/scripts/ba.py",
+      "sha256": "f6816b3357e906eee13977e608f458558cf49168597fa799672311a289f626bd"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/scripts/ba_windows.py",
+      "sha256": "9d1f21fa4f64918bd75e91d0aebda792733c2da2ae870ec05948fd9a64c52774"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/scripts/imu_checks.py",
+      "sha256": "f951e894d5b8630fd243093a960bcb67b48b78d0c5f4ec3b585b8886f184ec2c"
+    },
+    {
+      "uri": "workspace://runs/realomni_tcp_check_20261112/scripts/enc_timing.py",
+      "sha256": "6ac962a7511cc5b7345e58805329961b9b76c0e9972006dae3d71c984779935d"
+    }
+  ]
+}

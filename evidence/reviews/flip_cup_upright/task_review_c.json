@@ -1,0 +1,1055 @@
+{
+  "scope": "最终三父发布库中，以 recording_id 计仅有一个 included 片段的 83 条录像。按 segment_id 字符串升序取从零起的第 56 至 82 项。",
+  "criterion": "目标起初侧倒、接近与操作过程可见、双爪放开撤回后同一容器杯口朝上并在后续画面持续站立。",
+  "method": "直接按所列父发布库左右腕 MP4 及对应 episode 起始时间解码，从当前片段第 0 帧起索引。每只腕摄像头核对 0%、6%、14%、22%、32%、43%、54%、65%、74%、84%、94%、100% 处的帧（按帧数减一四舍五入），5 个片段增看关键阶段，额外帧号另列。视频路径相对于本运行目录。观察限于抽样图像。",
+  "verdict_counts": {
+    "complete": 27
+  },
+  "segments": [
+    {
+      "recording_id": "b85b6c4728b41d454b63",
+      "segment_id": "aad2b47b5cfb0c5c",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/fdcb012f14b34465a1e2425b2f91ed61.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 50,
+      "frames": 472,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 14.8,
+          "to_timestamp": 30.53333333333333
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 29.46666666666667,
+          "to_timestamp": 45.2
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、104 帧的亮绿色长杯横放在棋格布上；151–349 帧可见左腕抬杯、换手及右腕视角中的杯口。396、443、471 帧双爪已向两侧退开，绿色杯独立直立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        28,
+        66,
+        104,
+        151,
+        203,
+        254,
+        306,
+        349,
+        396,
+        443,
+        471
+      ]
+    },
+    {
+      "recording_id": "6d41f94677e3370e50a8",
+      "segment_id": "aad6e651441d6802",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/ed88dd83ca53444983d2c528bba00304.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 31,
+      "frames": 465,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 415.8666666666666,
+          "to_timestamp": 431.3666666666666
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 415.8666666666666,
+          "to_timestamp": 431.3666666666666
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、102 帧粉底白色笑脸把手杯横在粉色铺面；148、251 帧右爪移杯，302 帧左腕可见敞口。343、390、464 帧杯底着面，两个夹爪后撤后杯仍直立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        28,
+        65,
+        102,
+        148,
+        200,
+        251,
+        302,
+        343,
+        390,
+        436,
+        464
+      ]
+    },
+    {
+      "recording_id": "29c3f20acf2d64b02b8a",
+      "segment_id": "aff13912df6a0526",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0004/26ab944529c840ef9cee4a736e0632b8.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 10,
+      "frames": 446,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 131.33333333333334,
+          "to_timestamp": 146.20000000000002
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 131.33333333333334,
+          "to_timestamp": 146.20000000000002
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、142 帧前排绿纹白杯侧壁朝上，能与后方另一只绿纹杯区分；280、335 帧夹爪翻转前排杯，350、375 帧张开后撤。400、445 帧前排杯口朝上，两腕均能看到杯与夹持面分离。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        27,
+        62,
+        98,
+        142,
+        191,
+        240,
+        289,
+        329,
+        374,
+        418,
+        445
+      ],
+      "additional_episode_frame_indices_both_wrists": [
+        0,
+        142,
+        280,
+        335,
+        350,
+        375,
+        400,
+        445
+      ]
+    },
+    {
+      "recording_id": "e7a4f8ed680a589daa85",
+      "segment_id": "c071ea109b1ce916",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/dff66b3437f04f9c8e4b9510db6166df.mcap",
+      "cohort": "v4",
+      "parent_episode_index": 19,
+      "frames": 515,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 295.70000000000005,
+          "to_timestamp": 312.86666666666673
+        },
+        "right": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 295.70000000000005,
+          "to_timestamp": 312.86666666666673
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、113 帧蓝黑色长杯横在圆桌上；164、278 帧夹爪先后夹持杯体，334 帧从右腕能看到杯口。380、432、514 帧两爪退回，蓝黑杯直立在粉格桌布上。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        31,
+        72,
+        113,
+        164,
+        221,
+        278,
+        334,
+        380,
+        432,
+        483,
+        514
+      ]
+    },
+    {
+      "recording_id": "f0e7553aef7f5c20e6a1",
+      "segment_id": "c1b9a0f3541d646f",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/ce2b707bda674b268e47332cbed2164b.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 60,
+      "frames": 470,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 159.8,
+          "to_timestamp": 175.46666666666667
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 174.46666666666667,
+          "to_timestamp": 190.13333333333333
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、112 帧浅绿半透明容器横在红杯与桌垫旁；145、210 帧可见夹爪将它移到桌沿附近，右腕 275–302 帧可见容器开口转向上方。308、325 帧夹爪张开，394、469 帧两手后撤后它仍直立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        28,
+        66,
+        103,
+        150,
+        202,
+        253,
+        305,
+        347,
+        394,
+        441,
+        469
+      ],
+      "additional_episode_frame_indices_both_wrists": [
+        0,
+        92,
+        112,
+        120,
+        130,
+        145,
+        210,
+        325,
+        394,
+        469
+      ],
+      "additional_episode_frame_indices_right_wrist": [
+        265,
+        275,
+        282,
+        288,
+        293,
+        298,
+        302,
+        308,
+        312
+      ]
+    },
+    {
+      "recording_id": "68604eb05e42cced591f",
+      "segment_id": "c1f5dafd33b48dcb",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/ee7f210af1074e85a0f6e2ae5fe9514e.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 28,
+      "frames": 472,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 370.46666666666664,
+          "to_timestamp": 386.2
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 370.46666666666664,
+          "to_timestamp": 386.2
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、104 帧粉底白色把手杯侧躺，203、254 帧被移至粉色铺面前方。349 帧清楚看见杯内，396、443、471 帧杯立在底部且两爪已撤开。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        28,
+        66,
+        104,
+        151,
+        203,
+        254,
+        306,
+        349,
+        396,
+        443,
+        471
+      ]
+    },
+    {
+      "recording_id": "c72c4ad72615a342f082",
+      "segment_id": "c6a8d9d423418875",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/7f2a615d27134b959a21fa0e219a39f9.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 53,
+      "frames": 415,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 59.23333333333333,
+          "to_timestamp": 73.06666666666666
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 73.9,
+          "to_timestamp": 87.73333333333333
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、132 帧墨绿色有棱长杯与旁边亮绿长杯一起横放；178、269 帧夹爪交接墨绿杯，306 帧左腕可见黑色杯内。348、389、414 帧两爪移开，墨绿杯单独直立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        25,
+        58,
+        91,
+        132,
+        178,
+        224,
+        269,
+        306,
+        348,
+        389,
+        414
+      ]
+    },
+    {
+      "recording_id": "8a55dd443864cacb6085",
+      "segment_id": "c707d577d265399c",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/91506e0e10be4dbab5201169e43a16d0.mcap",
+      "cohort": "v4",
+      "parent_episode_index": 10,
+      "frames": 453,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 140.9,
+          "to_timestamp": 156.0
+        },
+        "right": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 140.9,
+          "to_timestamp": 156.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、99 帧素白杯侧倒在蓝黑杯旁；145、244 帧两腕视角先后贴近同一白杯，294 帧右腕看到杯内。334、380、452 帧两爪分开撤回，白杯继续站在圆桌近侧。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        27,
+        63,
+        99,
+        145,
+        194,
+        244,
+        294,
+        334,
+        380,
+        425,
+        452
+      ]
+    },
+    {
+      "recording_id": "9e1cc8633e6725b3830c",
+      "segment_id": "cacbc929bcc3c878",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/384a71c7dc444f278cb2a43caa922831.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 44,
+      "frames": 438,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 593.9666666666666,
+          "to_timestamp": 608.5666666666666
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 593.9666666666666,
+          "to_timestamp": 608.5666666666666
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、96 帧棕色带白沿的杯横在粉色卡通桌面上；140、236 帧夹爪把它移向桌边，284 帧杯口朝上。323、367、437 帧两只夹爪后撤，杯留在原处直立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        26,
+        61,
+        96,
+        140,
+        188,
+        236,
+        284,
+        323,
+        367,
+        411,
+        437
+      ]
+    },
+    {
+      "recording_id": "fd66decffed15e938b78",
+      "segment_id": "cb42456307fc9b68",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/be90ce524507438b919f128567c5eaae.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 64,
+      "frames": 444,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 205.06666666666666,
+          "to_timestamp": 219.86666666666667
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 219.73333333333332,
+          "to_timestamp": 234.53333333333333
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、97 帧亮绿长杯横在红杯、深色杯之间；142、239 帧一爪移杯另一爪接近，288 帧杯口朝上。372、416、443 帧两个夹爪远离，绿色长杯保持直立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        27,
+        62,
+        97,
+        142,
+        190,
+        239,
+        288,
+        328,
+        372,
+        416,
+        443
+      ]
+    },
+    {
+      "recording_id": "a82b497d4649621dd6bb",
+      "segment_id": "cb59e8f33d2bb1b1",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/f8890fb4b57f42499848ff82e1f42380.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 47,
+      "frames": 419,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 636.0999999999999,
+          "to_timestamp": 650.0666666666666
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 636.0999999999999,
+          "to_timestamp": 650.0666666666666
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、92 帧红色长杯横在蓝色铺布上；134、226 帧移杯，两侧夹爪在不同阶段靠近杯体，272、309 帧看到金属杯口。351、393、418 帧双爪撤开，红杯持续立在桌面前部。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        25,
+        59,
+        92,
+        134,
+        180,
+        226,
+        272,
+        309,
+        351,
+        393,
+        418
+      ]
+    },
+    {
+      "recording_id": "ca3548104d85a652f022",
+      "segment_id": "cb74b9a0956ac2ca",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/0203c919b74d41689ee03690765694a1.mcap",
+      "cohort": "v4",
+      "parent_episode_index": 18,
+      "frames": 421,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 281.6666666666667,
+          "to_timestamp": 295.70000000000005
+        },
+        "right": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 281.6666666666667,
+          "to_timestamp": 295.70000000000005
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、92 帧粉身绿沿的长杯横在桌中，前面另有一个较短的粉杯；134、227 帧夹持长杯，273 帧其绿色杯口朝上。311、353、420 帧长杯独立直立，短粉杯仍横放。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        25,
+        59,
+        92,
+        134,
+        181,
+        227,
+        273,
+        311,
+        353,
+        395,
+        420
+      ]
+    },
+    {
+      "recording_id": "16bf519ccbc416f2d350",
+      "segment_id": "ccfc4ec1ac14e7ff",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/12f0b74fefef4468a891c008d00e814a.mcap",
+      "cohort": "v3_explicit",
+      "parent_episode_index": 2,
+      "frames": 415,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 28.066666666666666,
+          "to_timestamp": 41.9
+        },
+        "right": {
+          "video": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 28.066666666666666,
+          "to_timestamp": 41.9
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、91 帧黑色长杯横在红杯与白杯旁；132、224 帧右侧移杯后左侧接近，269 帧左腕可见金属沿及深色杯口。348、389、414 帧双手退后，带白字黑杯留在桌前部直立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        25,
+        58,
+        91,
+        132,
+        178,
+        224,
+        269,
+        306,
+        348,
+        389,
+        414
+      ]
+    },
+    {
+      "recording_id": "5b6a308df6f2358a9934",
+      "segment_id": "d1bf58b1c493bd03",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/20d4825a01c34862931d550760dfa4f3.mcap",
+      "cohort": "v4",
+      "parent_episode_index": 5,
+      "frames": 446,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 62.099999999999994,
+          "to_timestamp": 76.96666666666667
+        },
+        "right": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 62.099999999999994,
+          "to_timestamp": 76.96666666666667
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、98 帧粉身绿口杯横卧于蓝杯、浅色杯之间；142、191 帧移杯，240 帧右腕可见绿色杯内。289、374、445 帧双爪退至两侧，粉绿杯单独立在旁边仍侧倒的白杯前。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        27,
+        62,
+        98,
+        142,
+        191,
+        240,
+        289,
+        329,
+        374,
+        418,
+        445
+      ]
+    },
+    {
+      "recording_id": "1b301f168a6ff7ef6f1c",
+      "segment_id": "d3f16e3dfa5f2cfe",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/181d30928654469bb3cb8952169980b3.mcap",
+      "cohort": "v4",
+      "parent_episode_index": 0,
+      "frames": 472,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0,
+          "to_timestamp": 15.733333333333333
+        },
+        "right": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 0.0,
+          "to_timestamp": 15.733333333333333
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、104 帧浅黄绿色素杯横在粉格圆桌上；151、203 帧两腕先后夹持、移动杯体，254 帧右腕看到杯口转向上方。306、396、471 帧爪已退开，杯仍直立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        28,
+        66,
+        104,
+        151,
+        203,
+        254,
+        306,
+        349,
+        396,
+        443,
+        471
+      ]
+    },
+    {
+      "recording_id": "e8e6911158694067ad36",
+      "segment_id": "d40e3795e97e9ed7",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/ba33706831f548ddaf2299da13cce06a.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 59,
+      "frames": 421,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 145.76666666666668,
+          "to_timestamp": 159.8
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 160.43333333333334,
+          "to_timestamp": 174.46666666666667
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、92 帧红色金属长杯侧倒于格纹铺布；134、227 帧两爪先后靠近并转动杯体，273 帧可见内侧杯口。311、353、420 帧夹爪退出，红杯立在近端，其他长杯仍横放。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        25,
+        59,
+        92,
+        134,
+        181,
+        227,
+        273,
+        311,
+        353,
+        395,
+        420
+      ]
+    },
+    {
+      "recording_id": "988851e2f8e22c4e8753",
+      "segment_id": "d5935645af2d80bc",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/6f9340858326428bbaaab755c3ede067.mcap",
+      "cohort": "v4",
+      "parent_episode_index": 11,
+      "frames": 399,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 156.0,
+          "to_timestamp": 169.3
+        },
+        "right": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 156.0,
+          "to_timestamp": 169.3
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、88 帧蓝黑杯右侧的浅绿素杯侧倒；127、215 帧被先后夹持，259 帧右腕能看到浅绿杯内。295、334、398 帧双爪后撤，目标在桌前保持杯口朝上。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        24,
+        56,
+        88,
+        127,
+        171,
+        215,
+        259,
+        295,
+        334,
+        374,
+        398
+      ]
+    },
+    {
+      "recording_id": "5f2beb6dfee7db94a2e8",
+      "segment_id": "d691aefde469546d",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/12453e191ce84a1d83eba26bbbb50c55.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 26,
+      "frames": 452,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 340.4,
+          "to_timestamp": 355.46666666666664
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 340.4,
+          "to_timestamp": 355.46666666666664
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、99 帧红色长杯横在亮绿长杯旁；144、244 帧由两爪先后挪动，293 帧右腕清楚看到金属杯口。379、424、451 帧爪已退开，目标持续站立于桌前。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        27,
+        63,
+        99,
+        144,
+        194,
+        244,
+        293,
+        334,
+        379,
+        424,
+        451
+      ]
+    },
+    {
+      "recording_id": "cbc9edb9b77bc70c5661",
+      "segment_id": "d6ca8367c17f9dbf",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/c23e794f05164a4b89ac7835972e822a.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 54,
+      "frames": 415,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 73.06666666666666,
+          "to_timestamp": 86.89999999999999
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_timestamp": 87.73333333333333,
+          "to_timestamp": 101.56666666666666
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、91 帧一只黑色长杯横在白色长杯旁，132、178 帧右腕靠近并移动它；224 帧交给对侧，269 帧左腕能见杯内。348、389、414 帧两爪撤开，黑杯持续直立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        25,
+        58,
+        91,
+        132,
+        178,
+        224,
+        269,
+        306,
+        348,
+        389,
+        414
+      ]
+    },
+    {
+      "recording_id": "39e0600e0d60cf282bed",
+      "segment_id": "dbb9a22c9d29e271",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/a1e72c683b874165acc9ff0a1e46defb.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 17,
+      "frames": 430,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 221.36666666666667,
+          "to_timestamp": 235.70000000000002
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 221.36666666666667,
+          "to_timestamp": 235.70000000000002
+        }
+      },
+      "verdict": "complete",
+      "observation": "105、115 帧右腕靠近后可见原先被前排杯部分遮挡的青绿色把手杯，杯身侧卧；125、145 帧夹持，155、210 帧移到前方，279、280 帧开口朝上。335、403、429 帧双爪撤离，青绿色杯口和杯把持续可见。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        26,
+        60,
+        94,
+        137,
+        184,
+        232,
+        279,
+        317,
+        360,
+        403,
+        429
+      ],
+      "additional_episode_frame_indices_both_wrists": [
+        0,
+        95,
+        105,
+        115,
+        125,
+        130,
+        135,
+        140,
+        145,
+        155,
+        210,
+        280,
+        335,
+        429
+      ]
+    },
+    {
+      "recording_id": "4c294c33a379437026f8",
+      "segment_id": "dd34a9b5cbab9734",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0003/d325ee0905134f748caf752558c67d83.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 21,
+      "frames": 381,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 267.6333333333333,
+          "to_timestamp": 280.3333333333333
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 267.6333333333333,
+          "to_timestamp": 280.3333333333333
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、23 帧蓝白杯独自横在粉格桌面近端；53、122 帧移杯，163、205 帧右腕可见杯口逐渐转朝上。247、319、380 帧两爪分离后，蓝白杯留在桌沿以内站立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        23,
+        53,
+        84,
+        122,
+        163,
+        205,
+        247,
+        281,
+        319,
+        357,
+        380
+      ]
+    },
+    {
+      "recording_id": "35692a88cf208c7878bf",
+      "segment_id": "e10f50112f5867fd",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0004/aeecbc8dcbf64601aabce7526b320847.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 16,
+      "frames": 477,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 205.46666666666667,
+          "to_timestamp": 221.36666666666667
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 205.46666666666667,
+          "to_timestamp": 221.36666666666667
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、105 帧蓝色白边印花杯横于粉格桌面；152、205 帧左爪挪杯，257、352 帧由另一侧翻转。400、447、476 帧双爪后撤，蓝杯立于桌前，后排杯保持原位。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        29,
+        67,
+        105,
+        152,
+        205,
+        257,
+        309,
+        352,
+        400,
+        447,
+        476
+      ]
+    },
+    {
+      "recording_id": "80390f3da2650c1a8483",
+      "segment_id": "ecaf3605595d7023",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/7bb7ae4b409c47e69090bb868c34d1d0.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode_index": 34,
+      "frames": 466,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 461.46666666666664,
+          "to_timestamp": 477.0
+        },
+        "right": {
+          "video": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 461.46666666666664,
+          "to_timestamp": 477.0
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、102 帧黑长杯横在白长杯前，149、200 帧右腕将其移出杯群，251、302 帧对侧接住杯身。344 帧左腕可见敞开的金属杯沿，437、465 帧两爪撤离后黑杯仍直立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        28,
+        65,
+        102,
+        149,
+        200,
+        251,
+        302,
+        344,
+        391,
+        437,
+        465
+      ]
+    },
+    {
+      "recording_id": "77ff89256b54eb472940",
+      "segment_id": "ee79c0b70fd556bd",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0003/7aca453c45e24eb4aeb38e1dc3a41b82.mcap",
+      "cohort": "v4",
+      "parent_episode_index": 9,
+      "frames": 549,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 122.60000000000001,
+          "to_timestamp": 140.9
+        },
+        "right": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 122.60000000000001,
+          "to_timestamp": 140.9
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、86、122 帧棕色高杯横在紫白杯之前，桌右缘另有一个起初就直立的矮杯；145、236 帧目标被夹起移动，356 帧右腕能见杯口。400、460、548 帧两爪退回，中央新立的棕色高杯保持不动。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        33,
+        77,
+        121,
+        175,
+        236,
+        296,
+        356,
+        406,
+        460,
+        515,
+        548
+      ],
+      "additional_episode_frame_indices_both_wrists": [
+        0,
+        86,
+        122,
+        145,
+        165,
+        175,
+        400,
+        460,
+        548
+      ]
+    },
+    {
+      "recording_id": "a4cb9cc04acfc04da54a",
+      "segment_id": "f42df7bd583a8c2e",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0003/2e57cd8905ce41a282fd058b62d5c0ad.mcap",
+      "cohort": "v4",
+      "parent_episode_index": 13,
+      "frames": 535,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 184.96666666666667,
+          "to_timestamp": 202.8
+        },
+        "right": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 184.96666666666667,
+          "to_timestamp": 202.8
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、117 帧红白条纹杯横在花朵桌布上；171、230 帧先后被两侧夹持或移动，288、347 帧杯口转朝上。395、449、534 帧双爪撤回，红白杯立在原杯群前方。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        32,
+        75,
+        117,
+        171,
+        230,
+        288,
+        347,
+        395,
+        449,
+        502,
+        534
+      ]
+    },
+    {
+      "recording_id": "be03ac58b3fb73324567",
+      "segment_id": "f90938effe289863",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/b0f9f5b4400441ecbf1db78b5e2654d7.mcap",
+      "cohort": "v4",
+      "parent_episode_index": 16,
+      "frames": 490,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 248.4,
+          "to_timestamp": 264.73333333333335
+        },
+        "right": {
+          "video": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 248.4,
+          "to_timestamp": 264.73333333333335
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、108 帧浅绿素杯横放在粉色圆桌中心，156、210 帧先向桌边移动，264、318 帧右腕视角显示从侧躺转至开口朝上。362、411、489 帧双爪退开后杯持续站立。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        29,
+        68,
+        108,
+        156,
+        210,
+        264,
+        318,
+        362,
+        411,
+        460,
+        489
+      ]
+    },
+    {
+      "recording_id": "275255afad9175b1ea05",
+      "segment_id": "fcaf463934068528",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/c14b25135fed464b91673146d32c1468.mcap",
+      "cohort": "v3_explicit",
+      "parent_episode_index": 6,
+      "frames": 448,
+      "actual_parent_videos": {
+        "left": {
+          "video": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 71.43333333333334,
+          "to_timestamp": 86.36666666666667
+        },
+        "right": {
+          "video": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_timestamp": 71.43333333333334,
+          "to_timestamp": 86.36666666666667
+        }
+      },
+      "verdict": "complete",
+      "observation": "0、100、120 帧蓝橙色印字容器横在条纹座面，紧邻绿色容器；143、192 帧右侧移出目标，235、291 帧左侧接近，331 帧可看清蓝橙容器敞口。375、410、447 帧夹爪撤离，蓝橙容器直立而相邻的绿色容器仍在侧躺。",
+      "sampled_episode_frame_indices_both_wrists": [
+        0,
+        27,
+        63,
+        98,
+        143,
+        192,
+        241,
+        291,
+        331,
+        375,
+        420,
+        447
+      ],
+      "additional_episode_frame_indices_both_wrists": [
+        0,
+        100,
+        110,
+        120,
+        130,
+        140,
+        235,
+        331,
+        365,
+        410,
+        440
+      ]
+    }
+  ]
+}

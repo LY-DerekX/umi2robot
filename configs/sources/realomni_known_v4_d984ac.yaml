@@ -1,0 +1,50 @@
+# 仅用于单行清单中的已审计 V4 录制；不能推广至未知设备/其他录制。
+# 执行前须 audit-manifest --sha256。证据范围并非运行时 SHA 白名单。
+name: realomni
+adapter_version: realomni-stream-v2
+root: "RealOmni UMI data"
+manifest: configs/manifests/realomni_known_v4_d984ac.csv
+scene_dirs: [bedroom, kitchen, living_room, study]
+device_version: unknown  # 由该录制左右手明确的 das_gripper_v4 元数据识别
+session:
+  gap_s: 1800
+hands: {left: robot0, right: robot1}
+use_hands: [left, right]
+topics:
+  image: /{robot}/sensor/camera0/compressed
+  pose: /{robot}/vio/eef_pose
+  gripper: /{robot}/sensor/magnetic_encoder
+  imu: /{robot}/sensor/imu
+timestamp:
+  field: header.timestamp
+  unit: ns
+  semantics: header
+  clock: realomni_recorded_header
+  verified: true  # 已核实发布方软件的记录时间坐标；不是曝光/硬件同步精度认证
+  basis: evidence/sources/realomni_known_v4_d984ac_contract.json
+reference_clock: realomni_recorded_header
+clocks:
+  realomni_recorded_header:
+    description: 本录制中官方生产及消费软件使用的共同 Header 时间坐标
+    method: source_specification
+    verified: true
+    basis: evidence/sources/realomni_known_v4_d984ac_contract.json
+camera:
+  codec: h264
+  model: unknown
+  K: null
+  unresolved: true
+  basis: evidence/sources/realomni_public_contract.json
+gripper:
+  unit: m
+  scale: 1.0
+  offset: 0.0
+  basis: evidence/sources/realomni_gripper_unit.json
+pose:
+  unit: m
+  reference: camera0_optical_center
+  world_frame: world  # 本录制声明的 frame_id；不代表跨录制统一世界系或双手标定精度
+  basis: evidence/sources/realomni_known_v4_d984ac_contract.json
+tcp_model: {}  # TCP 定义及开口到关节映射尚未确认；严格门控继续阻止导出
+read_imu: false
+imu_unit: unknown

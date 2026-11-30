@@ -1,0 +1,21 @@
+# 全部 V4 录制的离线参考模型训练配置（GPU）；与 baseline.yaml 只差 device 和 num_threads。
+# Reproducible offline baseline, not a claimed state-of-the-art robot policy.
+policy: trajectory_mlp_cnn
+steps: 2000
+batch_size: 32
+lr: 0.001
+weight_decay: 0.0001
+hidden_dim: 128
+history_frames: 2
+horizons_frames: [1, 15, 30]
+image_size: [64, 64]
+sample_stride: 3
+eval_stride: 3
+checkpoint_interval: 250
+checkpoint_rule: last
+validation_samples: 128
+eval_batch_size: 64
+num_threads: 4
+device: cuda
+seed: 0
+stats_max_samples: null

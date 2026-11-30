@@ -1,0 +1,1483 @@
+{
+  "task": "flip_cup_upright",
+  "slice": "0:28",
+  "selection": "Across the three parents, select included release rows whose recording_id occurs once; sort by segment_id and take indices [0,28).",
+  "verdict_counts": {
+    "complete": 28
+  },
+  "method": "Directly decode both published wrist MP4s at the LeRobot episode timestamps. Inspect the first and last frames and about 10% episode-duration increments (11 paired observations). Six indicated episodes also inspected at larger scale at additional frame indices. The raw-recording notes aid target identification. The verdict comes from the in-episode images.",
+  "criterion_zh": "complete 需能追踪同一杯从初始横卧到被双爪参与操作，并在两爪松开撤离后的多个时间点保持杯口朝上、独立站立。明确只见片段记partial，关键起止或结果不可辨记uncertain。记录时间相对原MCAP最早消息；sampled_frame_indices内的索引相对本段。",
+  "video_paths_relative_to": "runs/flip_cup_upright_bimanual_20261126",
+  "segments": [
+    {
+      "segment_id": "01ecfe3c151cd86d",
+      "recording_id": "8252a733dac56a25bf0f",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/6bc662c76dc94c988bbeea8147494351.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 35,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 444,
+      "sampled_frame_indices": [
+        0,
+        44,
+        89,
+        133,
+        177,
+        222,
+        266,
+        310,
+        354,
+        399,
+        443
+      ],
+      "sample_times_from_raw_start_s": [
+        0.067,
+        1.534,
+        3.034,
+        4.5,
+        5.967,
+        7.467,
+        8.934,
+        10.4,
+        11.867,
+        13.367,
+        14.834
+      ],
+      "recording_review_note": "蓝色杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 477.0,
+          "to_s": 491.8
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 477.0,
+          "to_s": 491.8
+        }
+      },
+      "review_index": 0,
+      "verdict": "complete",
+      "observation": "蓝杯起初横卧在格布上，左爪搬动后右爪转杯；11.9至14.8秒持续口朝上，双爪均已后退。"
+    },
+    {
+      "segment_id": "058c33e909efb97e",
+      "recording_id": "e22712186d5c140c9e5f",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/601f9c4bac734d62887077b1d794ed11.mcap",
+      "cohort": "v3_explicit",
+      "parent_episode": 13,
+      "parent_merged_version": "9f759e2a9ecf6ba11baf",
+      "frames": 449,
+      "sampled_frame_indices": [
+        0,
+        45,
+        90,
+        134,
+        179,
+        224,
+        269,
+        314,
+        358,
+        403,
+        448
+      ],
+      "sample_times_from_raw_start_s": [
+        0.071,
+        1.571,
+        3.071,
+        4.538,
+        6.038,
+        7.538,
+        9.038,
+        10.538,
+        12.005,
+        13.505,
+        15.005
+      ],
+      "recording_review_note": "双腕画面中，左右夹爪先后接触同一红色或纹样的目标杯，涉及前置移动、交接或共同翻转。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 159.70000000000002,
+          "to_s": 174.66666666666669
+        },
+        "right": {
+          "path": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 159.70000000000002,
+          "to_s": 174.66666666666669
+        }
+      },
+      "review_index": 1,
+      "verdict": "complete",
+      "observation": "花布上的红色金属杯从横卧被左爪移出，右腕近景可见银色内壁转到朝上。约12至15秒两爪撤至远处，红杯保持直立。",
+      "additional_reviewed_frame_indices": [
+        0,
+        134,
+        305,
+        377,
+        448
+      ]
+    },
+    {
+      "segment_id": "0f3c1e5d846ea77a",
+      "recording_id": "9c41a5b125f4526767c9",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/47bb9330688748179c07c618ad21cf9a.mcap",
+      "cohort": "v4",
+      "parent_episode": 12,
+      "parent_merged_version": "a72e20cb7dac3680ec9d",
+      "frames": 470,
+      "sampled_frame_indices": [
+        0,
+        47,
+        94,
+        141,
+        188,
+        234,
+        281,
+        328,
+        375,
+        422,
+        469
+      ],
+      "sample_times_from_raw_start_s": [
+        0.073,
+        1.64,
+        3.207,
+        4.773,
+        6.34,
+        7.873,
+        9.44,
+        11.007,
+        12.573,
+        14.14,
+        15.707
+      ],
+      "recording_review_note": "粉色杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 169.3,
+          "to_s": 184.96666666666667
+        },
+        "right": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 169.3,
+          "to_s": 184.96666666666667
+        }
+      },
+      "review_index": 2,
+      "verdict": "complete",
+      "observation": "粉杯原本位于圆桌中央杯堆，左爪移开它，右腕近景记录翻正过程。9.4秒后粉杯与两爪分开，至15.7秒仍站立。"
+    },
+    {
+      "segment_id": "1017a5bc127148c0",
+      "recording_id": "168d998831002a8b0658",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/e333acf6b55741469cd1b9bbe63bedb0.mcap",
+      "cohort": "v3_explicit",
+      "parent_episode": 1,
+      "parent_merged_version": "9f759e2a9ecf6ba11baf",
+      "frames": 423,
+      "sampled_frame_indices": [
+        0,
+        42,
+        84,
+        127,
+        169,
+        211,
+        253,
+        295,
+        338,
+        380,
+        422
+      ],
+      "sample_times_from_raw_start_s": [
+        0.062,
+        1.462,
+        2.862,
+        4.295,
+        5.695,
+        7.095,
+        8.495,
+        9.895,
+        11.328,
+        12.728,
+        14.128
+      ],
+      "recording_review_note": "双腕画面中，左右夹爪先后接触同一红色或纹样的目标杯，涉及前置移动、交接或共同翻转。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 13.966666666666667,
+          "to_s": 28.066666666666666
+        },
+        "right": {
+          "path": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 13.966666666666667,
+          "to_s": 28.066666666666666
+        }
+      },
+      "review_index": 3,
+      "verdict": "complete",
+      "observation": "起始红色长杯横在深色杯旁，左爪先抓，随后右腕看到银色杯口转向上。11.3至14.1秒两爪远离，红杯仍立在铺报纸图案的台面前方。",
+      "additional_reviewed_frame_indices": [
+        0,
+        126,
+        287,
+        355,
+        422
+      ]
+    },
+    {
+      "segment_id": "161f15268036c869",
+      "recording_id": "5b7ccf009b78e155fa8a",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/57ae4fab99bb4d88ac09bfa31a843935.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 24,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 468,
+      "sampled_frame_indices": [
+        0,
+        47,
+        93,
+        140,
+        187,
+        234,
+        280,
+        327,
+        374,
+        420,
+        467
+      ],
+      "sample_times_from_raw_start_s": [
+        0.06,
+        1.627,
+        3.16,
+        4.727,
+        6.294,
+        7.86,
+        9.394,
+        10.96,
+        12.527,
+        14.06,
+        15.627
+      ],
+      "recording_review_note": "白粉杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 309.9,
+          "to_s": 325.5
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 309.9,
+          "to_s": 325.5
+        }
+      },
+      "review_index": 4,
+      "verdict": "complete",
+      "observation": "白身粉底带把杯先从一组侧倒的杯中被左爪移动，约11秒可见右爪转杯；12.5至15.6秒杯口朝上、把手在侧，双爪已退开。"
+    },
+    {
+      "segment_id": "16382a48304ab23a",
+      "recording_id": "2398d2777da930b9324f",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/9d6589a7c36e4f2f882388a2047b62c5.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 9,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 443,
+      "sampled_frame_indices": [
+        0,
+        44,
+        88,
+        133,
+        177,
+        221,
+        265,
+        309,
+        354,
+        398,
+        442
+      ],
+      "sample_times_from_raw_start_s": [
+        0.076,
+        1.543,
+        3.01,
+        4.51,
+        5.976,
+        7.443,
+        8.91,
+        10.376,
+        11.876,
+        13.343,
+        14.81
+      ],
+      "recording_review_note": "绿色长杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 116.56666666666666,
+          "to_s": 131.33333333333334
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 116.56666666666666,
+          "to_s": 131.33333333333334
+        }
+      },
+      "review_index": 5,
+      "verdict": "complete",
+      "observation": "绿长杯开始横卧在深色容器近旁，右爪先搬动，随后左腕看到绿色杯口朝上。11.9至14.8秒两爪撤回，杯保持立在格布前部。"
+    },
+    {
+      "segment_id": "1a2e2ba5749a87d9",
+      "recording_id": "5ef857bc3c042c7df8d7",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/7be391edd32c4c3989aec76dcf8cea22.mcap",
+      "cohort": "v4",
+      "parent_episode": 6,
+      "parent_merged_version": "a72e20cb7dac3680ec9d",
+      "frames": 442,
+      "sampled_frame_indices": [
+        0,
+        44,
+        88,
+        132,
+        176,
+        220,
+        265,
+        309,
+        353,
+        397,
+        441
+      ],
+      "sample_times_from_raw_start_s": [
+        0.074,
+        1.54,
+        3.007,
+        4.474,
+        5.94,
+        7.407,
+        8.907,
+        10.374,
+        11.84,
+        13.307,
+        14.774
+      ],
+      "recording_review_note": "粉绿杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 76.96666666666667,
+          "to_s": 91.7
+        },
+        "right": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 76.96666666666667,
+          "to_s": 91.7
+        }
+      },
+      "review_index": 6,
+      "verdict": "complete",
+      "observation": "圆桌上粉绿色目标杯起初横卧。左爪先将它移到近处，右爪翻转使绿色内壁朝上；10.4至14.8秒在两腕远景持续直立。"
+    },
+    {
+      "segment_id": "1f5b1d0ebb733ac8",
+      "recording_id": "d8bfde84986009a8e7cf",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/014e7b61f032439fa88e4ac631dea548.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 57,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 447,
+      "sampled_frame_indices": [
+        0,
+        45,
+        89,
+        134,
+        178,
+        223,
+        268,
+        312,
+        357,
+        401,
+        446
+      ],
+      "sample_times_from_raw_start_s": [
+        0.076,
+        1.576,
+        3.043,
+        4.543,
+        6.01,
+        7.51,
+        9.01,
+        10.476,
+        11.976,
+        13.443,
+        14.943
+      ],
+      "recording_review_note": "墨绿长杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_s": 116.6,
+          "to_s": 131.5
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_s": 131.26666666666665,
+          "to_s": 146.16666666666666
+        }
+      },
+      "review_index": 7,
+      "verdict": "complete",
+      "observation": "墨绿色杯从红杯旁横卧的位置被抓持；随后右腕近景可见杯口旋向上。双腕回到远景，约12至14.9秒杯保持站立。",
+      "additional_reviewed_frame_indices": [
+        0,
+        134,
+        303,
+        375,
+        446
+      ]
+    },
+    {
+      "segment_id": "203b20918b65420f",
+      "recording_id": "e82ffb51d0e7e2b28f54",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/79280e1cc2a74367b5b407ebbe65fd0b.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 58,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 428,
+      "sampled_frame_indices": [
+        0,
+        43,
+        85,
+        128,
+        171,
+        214,
+        256,
+        299,
+        342,
+        384,
+        427
+      ],
+      "sample_times_from_raw_start_s": [
+        0.081,
+        1.515,
+        2.915,
+        4.348,
+        5.781,
+        7.215,
+        8.615,
+        10.048,
+        11.481,
+        12.881,
+        14.315
+      ],
+      "recording_review_note": "蓝色杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_s": 131.5,
+          "to_s": 145.76666666666668
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_s": 146.16666666666666,
+          "to_s": 160.43333333333334
+        }
+      },
+      "review_index": 8,
+      "verdict": "complete",
+      "observation": "蓝色印花杯起初侧倒在格布上，左爪取出，右爪转放。约10秒右腕可见白色内壁，11.5至14.3秒两腕均撤开、杯保持直立。"
+    },
+    {
+      "segment_id": "283f245378ca5e91",
+      "recording_id": "4c90e80cd1667c3d859a",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/c47411d1940244d1bf807f7fb02efc1d.mcap",
+      "cohort": "v3_explicit",
+      "parent_episode": 8,
+      "parent_merged_version": "9f759e2a9ecf6ba11baf",
+      "frames": 415,
+      "sampled_frame_indices": [
+        0,
+        41,
+        83,
+        124,
+        166,
+        207,
+        248,
+        290,
+        331,
+        373,
+        414
+      ],
+      "sample_times_from_raw_start_s": [
+        0.079,
+        1.445,
+        2.845,
+        4.212,
+        5.612,
+        6.979,
+        8.345,
+        9.745,
+        11.112,
+        12.512,
+        13.879
+      ],
+      "recording_review_note": "双腕画面中，左右夹爪先后接触同一绿色或纹样的目标杯，涉及前置移动、交接或共同翻转。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 100.33333333333334,
+          "to_s": 114.16666666666667
+        },
+        "right": {
+          "path": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 100.33333333333334,
+          "to_s": 114.16666666666667
+        }
+      },
+      "review_index": 9,
+      "verdict": "complete",
+      "observation": "嫩绿色长杯原本横卧在白色容器旁，右爪抓持，随后左腕近景见杯口朝上；从11.1至13.9秒两爪撤开、杯直立在花布前方。"
+    },
+    {
+      "segment_id": "291d2cf061c1076e",
+      "recording_id": "fa231177ea7d04456c30",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/54ed8335b3824988aec3736f0175c40e.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 63,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 446,
+      "sampled_frame_indices": [
+        0,
+        44,
+        89,
+        134,
+        178,
+        222,
+        267,
+        312,
+        356,
+        400,
+        445
+      ],
+      "sample_times_from_raw_start_s": [
+        0.068,
+        1.535,
+        3.035,
+        4.535,
+        6.001,
+        7.468,
+        8.968,
+        10.468,
+        11.935,
+        13.401,
+        14.901
+      ],
+      "recording_review_note": "黑色长杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_s": 190.2,
+          "to_s": 205.06666666666666
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_s": 204.86666666666665,
+          "to_s": 219.73333333333332
+        }
+      },
+      "review_index": 10,
+      "verdict": "complete",
+      "observation": "黑色金属长杯由右爪从横卧状态取出，左侧随后转成银色口朝上；11.9至14.9秒双爪已松开并撤离，黑杯仍立在蓝色布面。",
+      "additional_reviewed_frame_indices": [
+        0,
+        133,
+        303,
+        374,
+        445
+      ]
+    },
+    {
+      "segment_id": "2a961aec7dfd5eae",
+      "recording_id": "a66fb765d23527af8524",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/b371e4f6fbcc4213b0e9ad47a27cd773.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 46,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 380,
+      "sampled_frame_indices": [
+        0,
+        38,
+        76,
+        114,
+        152,
+        190,
+        227,
+        265,
+        303,
+        341,
+        379
+      ],
+      "sample_times_from_raw_start_s": [
+        2.243,
+        3.51,
+        4.777,
+        6.043,
+        7.31,
+        8.577,
+        9.81,
+        11.077,
+        12.343,
+        13.61,
+        14.877
+      ],
+      "recording_review_note": "绿色长杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 623.4333333333333,
+          "to_s": 636.0999999999999
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 623.4333333333333,
+          "to_s": 636.0999999999999
+        }
+      },
+      "review_index": 11,
+      "verdict": "complete",
+      "observation": "本段到原录像约2.2秒才开始，首张两腕画面仍可见未接触的侧倒绿长杯。右侧先取，左侧翻正；12.3至14.9秒双爪远离，绿杯保持直立。",
+      "additional_reviewed_frame_indices": [
+        0,
+        114,
+        258,
+        319,
+        379
+      ]
+    },
+    {
+      "segment_id": "2b7dd9e1fab34a94",
+      "recording_id": "c5a5fd978bbe82a3f78c",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/4335b18df85a44d986d08e2d3ce618ea.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 52,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 417,
+      "sampled_frame_indices": [
+        0,
+        42,
+        83,
+        125,
+        166,
+        208,
+        250,
+        291,
+        333,
+        374,
+        416
+      ],
+      "sample_times_from_raw_start_s": [
+        0.069,
+        1.469,
+        2.835,
+        4.235,
+        5.602,
+        7.002,
+        8.402,
+        9.769,
+        11.169,
+        12.535,
+        13.935
+      ],
+      "recording_review_note": "绿色长杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_s": 45.33333333333333,
+          "to_s": 59.23333333333333
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_s": 60.0,
+          "to_s": 73.9
+        }
+      },
+      "review_index": 12,
+      "verdict": "complete",
+      "observation": "格布上的绿长杯原本横卧，右爪先接近，左爪随后接手转向。9.8秒可见朝上的绿色杯口，11.2至13.9秒两腕远离、杯直立。"
+    },
+    {
+      "segment_id": "2fc060f76e14ef48",
+      "recording_id": "839b58cf61dc1e65017d",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0004/7b4964183fbd45c8b580b91c36e3f8ea.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 36,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 388,
+      "sampled_frame_indices": [
+        0,
+        39,
+        77,
+        116,
+        155,
+        194,
+        232,
+        271,
+        310,
+        348,
+        387
+      ],
+      "sample_times_from_raw_start_s": [
+        0.059,
+        1.359,
+        2.625,
+        3.925,
+        5.225,
+        6.525,
+        7.792,
+        9.092,
+        10.392,
+        11.659,
+        12.959
+      ],
+      "recording_review_note": "双腕画面中，左右夹爪先后接触同一红色或纹样的目标杯，涉及前置移动、交接或共同翻转。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 491.8,
+          "to_s": 504.73333333333335
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 491.8,
+          "to_s": 504.73333333333335
+        }
+      },
+      "review_index": 13,
+      "verdict": "complete",
+      "observation": "红身金色杯口的杯原本横倒在粉色格布上，左腕捕捉到取杯、右腕可见杯口翻向上。10.4至13秒两爪退开，杯保持直立。"
+    },
+    {
+      "segment_id": "305a525433d0b547",
+      "recording_id": "1fe8b497a6cfd4de3b1d",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/9ae7348446104c36b0ec66fef8fd97b4.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 6,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 480,
+      "sampled_frame_indices": [
+        0,
+        48,
+        96,
+        144,
+        192,
+        240,
+        287,
+        335,
+        383,
+        431,
+        479
+      ],
+      "sample_times_from_raw_start_s": [
+        0.067,
+        1.667,
+        3.267,
+        4.867,
+        6.467,
+        8.067,
+        9.634,
+        11.234,
+        12.834,
+        14.434,
+        16.034
+      ],
+      "recording_review_note": "白色印花杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 88.53333333333333,
+          "to_s": 104.53333333333333
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 88.53333333333333,
+          "to_s": 104.53333333333333
+        }
+      },
+      "review_index": 14,
+      "verdict": "complete",
+      "observation": "右爪从多个侧倒杯中取出白身粉底的带把杯，左腕随后看到旋转中的杯及朝上的杯口。14.4至16秒两爪离开，杯站在软面上。"
+    },
+    {
+      "segment_id": "317e871c4b7ff80b",
+      "recording_id": "0726dbda31599fbbb7b0",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/d8cfad5c535b496499c99fa80ebf63d4.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 1,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 449,
+      "sampled_frame_indices": [
+        0,
+        45,
+        90,
+        134,
+        179,
+        224,
+        269,
+        314,
+        358,
+        403,
+        448
+      ],
+      "sample_times_from_raw_start_s": [
+        0.073,
+        1.573,
+        3.073,
+        4.54,
+        6.04,
+        7.54,
+        9.04,
+        10.54,
+        12.006,
+        13.506,
+        15.006
+      ],
+      "recording_review_note": "绿色长杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 15.0,
+          "to_s": 29.96666666666667
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 15.0,
+          "to_s": 29.96666666666667
+        }
+      },
+      "review_index": 15,
+      "verdict": "complete",
+      "observation": "嫩绿色金属长杯横卧在格纹台面，左爪先移动，右爪接手后朝上并下放；13.5和15秒均见双爪撤离且杯直立。"
+    },
+    {
+      "segment_id": "33a99b792727ebb6",
+      "recording_id": "c5557545607d0cd00187",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/67d57c32e70643eb99187055eec04656.mcap",
+      "cohort": "v4",
+      "parent_episode": 17,
+      "parent_merged_version": "a72e20cb7dac3680ec9d",
+      "frames": 508,
+      "sampled_frame_indices": [
+        0,
+        51,
+        101,
+        152,
+        203,
+        254,
+        304,
+        355,
+        406,
+        456,
+        507
+      ],
+      "sample_times_from_raw_start_s": [
+        0.071,
+        1.771,
+        3.438,
+        5.138,
+        6.838,
+        8.538,
+        10.204,
+        11.904,
+        13.604,
+        15.271,
+        16.971
+      ],
+      "recording_review_note": "浅绿杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 264.73333333333335,
+          "to_s": 281.6666666666667
+        },
+        "right": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 264.73333333333335,
+          "to_s": 281.6666666666667
+        }
+      },
+      "review_index": 16,
+      "verdict": "complete",
+      "observation": "浅绿色杯起初横于粉绿色杯旁，左爪挪动后右爪扶起；约11.9秒已可见开口朝上，13.6至17秒两爪远离、杯保持站立。"
+    },
+    {
+      "segment_id": "33f7284ad687e7f9",
+      "recording_id": "88f8eb8f88e3c7079e27",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/95b7b444afa44280b7f4e26575d2cbfc.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 39,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 457,
+      "sampled_frame_indices": [
+        0,
+        46,
+        91,
+        137,
+        182,
+        228,
+        274,
+        319,
+        365,
+        410,
+        456
+      ],
+      "sample_times_from_raw_start_s": [
+        0.067,
+        1.6,
+        3.1,
+        4.634,
+        6.134,
+        7.667,
+        9.2,
+        10.7,
+        12.234,
+        13.734,
+        15.267
+      ],
+      "recording_review_note": "红色杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 520.0,
+          "to_s": 535.2333333333333
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 520.0,
+          "to_s": 535.2333333333333
+        }
+      },
+      "review_index": 17,
+      "verdict": "complete",
+      "observation": "红身浅色杯口的杯起初横在格布中央，左爪搬出后右爪转放。12.2至15.3秒双爪松开并后撤，红杯仍直立。"
+    },
+    {
+      "segment_id": "3478d3b2ca5cb944",
+      "recording_id": "a8d2c72010252b85ae40",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0004/6f802b41491f49f4b83c1ddd0f2b6899.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 48,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 440,
+      "sampled_frame_indices": [
+        0,
+        44,
+        88,
+        132,
+        176,
+        220,
+        263,
+        307,
+        351,
+        395,
+        439
+      ],
+      "sample_times_from_raw_start_s": [
+        0.078,
+        1.545,
+        3.012,
+        4.478,
+        5.945,
+        7.412,
+        8.845,
+        10.312,
+        11.778,
+        13.245,
+        14.712
+      ],
+      "recording_review_note": "双腕画面中，左右夹爪先后接触同一红色或纹样的目标杯，涉及前置移动、交接或共同翻转。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 650.0666666666666,
+          "to_s": 664.7333333333332
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_s": 0.0,
+          "to_s": 14.666666666666666
+        }
+      },
+      "review_index": 18,
+      "verdict": "complete",
+      "observation": "带金色标签的红杯横卧在其他杯前，左爪先抓持。右侧约11.8秒可见杯内，13.2和14.7秒两腕均与杯分离，杯保持直立。"
+    },
+    {
+      "segment_id": "3533f200cd0796bd",
+      "recording_id": "b7ba89430bfe8ab8ed58",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/a8374a311c9146ddb9de2022f6d3fb5b.mcap",
+      "cohort": "v4",
+      "parent_episode": 15,
+      "parent_merged_version": "a72e20cb7dac3680ec9d",
+      "frames": 451,
+      "sampled_frame_indices": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315,
+        360,
+        405,
+        450
+      ],
+      "sample_times_from_raw_start_s": [
+        0.064,
+        1.564,
+        3.064,
+        4.564,
+        6.064,
+        7.564,
+        9.064,
+        10.564,
+        12.064,
+        13.564,
+        15.064
+      ],
+      "recording_review_note": "粉绿杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 233.36666666666667,
+          "to_s": 248.4
+        },
+        "right": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 233.36666666666667,
+          "to_s": 248.4
+        }
+      },
+      "review_index": 19,
+      "verdict": "complete",
+      "observation": "粉绿杯原本横放，左爪移杯后右腕视角可见绿色开口转到上方；10.6至15.1秒两腕远离，杯在圆桌中前部保持站立。"
+    },
+    {
+      "segment_id": "3a904b3676d27c33",
+      "recording_id": "12f8144082a16c4eda0a",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/83ac6014515f44e29357ac2dd9d3ccbc.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 4,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 399,
+      "sampled_frame_indices": [
+        0,
+        40,
+        80,
+        119,
+        159,
+        199,
+        239,
+        279,
+        318,
+        358,
+        398
+      ],
+      "sample_times_from_raw_start_s": [
+        0.083,
+        1.416,
+        2.75,
+        4.05,
+        5.383,
+        6.716,
+        8.05,
+        9.383,
+        10.683,
+        12.016,
+        13.35
+      ],
+      "recording_review_note": "墨绿长杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 60.46666666666667,
+          "to_s": 73.76666666666667
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 60.46666666666667,
+          "to_s": 73.76666666666667
+        }
+      },
+      "review_index": 20,
+      "verdict": "complete",
+      "observation": "蓝色花布上的墨绿杯原本侧倒，左爪先搬动，右爪接手转杯。10.7至13.3秒杯口朝上且与两爪分离，末帧保持直立。",
+      "additional_reviewed_frame_indices": [
+        0,
+        119,
+        271,
+        335,
+        398
+      ]
+    },
+    {
+      "segment_id": "3bacef57afb31222",
+      "recording_id": "6e1d4cfae7ba8d2accc5",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/5a03681acc7145439ad864226197d9f9.mcap",
+      "cohort": "v4",
+      "parent_episode": 8,
+      "parent_merged_version": "a72e20cb7dac3680ec9d",
+      "frames": 463,
+      "sampled_frame_indices": [
+        0,
+        46,
+        92,
+        139,
+        185,
+        231,
+        277,
+        323,
+        370,
+        416,
+        462
+      ],
+      "sample_times_from_raw_start_s": [
+        0.068,
+        1.602,
+        3.135,
+        4.702,
+        6.235,
+        7.768,
+        9.302,
+        10.835,
+        12.402,
+        13.935,
+        15.468
+      ],
+      "recording_review_note": "粉绿杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 107.16666666666667,
+          "to_s": 122.60000000000001
+        },
+        "right": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 107.16666666666667,
+          "to_s": 122.60000000000001
+        }
+      },
+      "review_index": 21,
+      "verdict": "complete",
+      "observation": "圆桌上带标签的粉绿杯先横倒，左爪抓持后右侧可见绿色杯口转到上方。约9.3秒两腕已经拉远，直到15.5秒杯保持直立。"
+    },
+    {
+      "segment_id": "42dcb667db3d6b3d",
+      "recording_id": "55416daa578c62fc66c9",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/5bc91157287d4f19aca8d12246648c02.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 23,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 444,
+      "sampled_frame_indices": [
+        0,
+        44,
+        89,
+        133,
+        177,
+        222,
+        266,
+        310,
+        354,
+        399,
+        443
+      ],
+      "sample_times_from_raw_start_s": [
+        0.072,
+        1.539,
+        3.039,
+        4.505,
+        5.972,
+        7.472,
+        8.939,
+        10.405,
+        11.872,
+        13.372,
+        14.839
+      ],
+      "recording_review_note": "墨绿长杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 295.09999999999997,
+          "to_s": 309.9
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 295.09999999999997,
+          "to_s": 309.9
+        }
+      },
+      "review_index": 22,
+      "verdict": "complete",
+      "observation": "格布上的墨绿色杯原本侧倒，左腕可见夹起移位，右腕能看见杯口转向上。后撤后从11.9至14.8秒杯一直竖立。"
+    },
+    {
+      "segment_id": "44ca9e8cc7f95791",
+      "recording_id": "414a2acc07010e11625b",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/35525127232c46208f79b47054bdc87c.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 18,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 467,
+      "sampled_frame_indices": [
+        0,
+        47,
+        93,
+        140,
+        186,
+        233,
+        280,
+        326,
+        373,
+        419,
+        466
+      ],
+      "sample_times_from_raw_start_s": [
+        0.077,
+        1.643,
+        3.177,
+        4.743,
+        6.277,
+        7.843,
+        9.41,
+        10.943,
+        12.51,
+        14.043,
+        15.61
+      ],
+      "recording_review_note": "格纹杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 235.70000000000002,
+          "to_s": 251.26666666666668
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 235.70000000000002,
+          "to_s": 251.26666666666668
+        }
+      },
+      "review_index": 23,
+      "verdict": "complete",
+      "observation": "左爪从横卧的杯组取出浅色格纹纸杯，随后右爪转放；约10.9秒可见杯口内壁，12.5至15.6秒双腕后退，杯直立在台面前方。"
+    },
+    {
+      "segment_id": "46acd838953370a7",
+      "recording_id": "23a19fc939b1f696ff9d",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/d39cee78defc4ac4947659833ac51116.mcap",
+      "cohort": "v4",
+      "parent_episode": 1,
+      "parent_merged_version": "a72e20cb7dac3680ec9d",
+      "frames": 455,
+      "sampled_frame_indices": [
+        0,
+        45,
+        91,
+        136,
+        182,
+        227,
+        272,
+        318,
+        363,
+        409,
+        454
+      ],
+      "sample_times_from_raw_start_s": [
+        0.089,
+        1.589,
+        3.122,
+        4.622,
+        6.156,
+        7.656,
+        9.156,
+        10.689,
+        12.189,
+        13.722,
+        15.222
+      ],
+      "recording_review_note": "浅绿杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 15.733333333333333,
+          "to_s": 30.9
+        },
+        "right": {
+          "path": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 15.733333333333333,
+          "to_s": 30.9
+        }
+      },
+      "review_index": 24,
+      "verdict": "complete",
+      "observation": "浅绿色杯从圆桌上的侧倒姿态被左爪抓起，右腕9.2秒处可见朝上的内壁。10.7至15.2秒两爪拉开，杯保持站立。"
+    },
+    {
+      "segment_id": "4acbc76c635eea5f",
+      "recording_id": "78793f99b6084cc18f07",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0002/64e3213ee667468399888855ca0109fe.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 33,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 452,
+      "sampled_frame_indices": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        226,
+        271,
+        316,
+        361,
+        406,
+        451
+      ],
+      "sample_times_from_raw_start_s": [
+        0.07,
+        1.57,
+        3.07,
+        4.57,
+        6.07,
+        7.604,
+        9.104,
+        10.604,
+        12.104,
+        13.604,
+        15.104
+      ],
+      "recording_review_note": "红色长杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "from_s": 446.4,
+          "to_s": 461.46666666666664
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "from_s": 446.4,
+          "to_s": 461.46666666666664
+        }
+      },
+      "review_index": 25,
+      "verdict": "complete",
+      "observation": "红色金属长杯横卧在黑白格布上，左爪先抓，右爪转正至银色杯口朝上。12.1至15.1秒两腕均与杯分离，红杯仍直立。"
+    },
+    {
+      "segment_id": "589ce3b6157a2f80",
+      "recording_id": "d2bed9dcb8065ccaf316",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0003/3d435be368014db3a814c10cf58f8587.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 55,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 474,
+      "sampled_frame_indices": [
+        0,
+        47,
+        95,
+        142,
+        189,
+        236,
+        284,
+        331,
+        378,
+        426,
+        473
+      ],
+      "sample_times_from_raw_start_s": [
+        0.209,
+        1.775,
+        3.375,
+        4.942,
+        6.509,
+        8.075,
+        9.675,
+        11.242,
+        12.809,
+        14.409,
+        15.975
+      ],
+      "recording_review_note": "双腕画面中，左右夹爪先后接触同一绿白色或纹样的目标杯，涉及前置移动、交接或共同翻转。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_s": 86.89999999999999,
+          "to_s": 102.69999999999999
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_s": 101.56666666666666,
+          "to_s": 117.36666666666666
+        }
+      },
+      "review_index": 26,
+      "verdict": "complete",
+      "observation": "绿白印花纸杯最初横卧，左爪将它向两腕近处移动，右爪随后翻正；12.8至16秒杯口朝上，双爪已撤开。"
+    },
+    {
+      "segment_id": "59ede4a26ac95cc5",
+      "recording_id": "b3a3ae88e8d2712b1383",
+      "source_file": "/home/dadm022/Documents/umi2robot/RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0004/1a70d02cde504a4ab655ef20d7622de0.mcap",
+      "cohort": "v3_recovered",
+      "parent_episode": 49,
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "frames": 444,
+      "sampled_frame_indices": [
+        0,
+        44,
+        89,
+        133,
+        177,
+        222,
+        266,
+        310,
+        354,
+        399,
+        443
+      ],
+      "sample_times_from_raw_start_s": [
+        0.084,
+        1.551,
+        3.051,
+        4.518,
+        5.984,
+        7.484,
+        8.951,
+        10.418,
+        11.884,
+        13.384,
+        14.851
+      ],
+      "recording_review_note": "双腕画面中，左右夹爪先后接触同一红色或纹样的目标杯，涉及前置移动、交接或共同翻转。",
+      "parent_videos": {
+        "left": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "from_s": 0.0,
+          "to_s": 14.8
+        },
+        "right": {
+          "path": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "from_s": 14.666666666666666,
+          "to_s": 29.46666666666667
+        }
+      },
+      "review_index": 27,
+      "verdict": "complete",
+      "observation": "红色金边杯起初横卧在蓝白格布的杯组中，左爪先移，右爪后转。约11.9秒右腕能看到杯内，13.4至14.9秒已松开并保持直立。"
+    }
+  ]
+}

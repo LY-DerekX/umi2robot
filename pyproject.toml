@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "umi2robot"
+version = "0.3.1"
+description = "UMI-style handheld-gripper and SO-101 data to official LeRobot v3: quality gates, offline learning and staged robot acceptance"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy>=2,<3", "scipy>=1.14,<2", "pyarrow>=21", "pyyaml>=6", "av>=15.1,<16",
+  "mcap>=1.2", "mcap-protobuf-support>=0.5", "protobuf>=4.25",
+  "opencv-python-headless>=4.9", "pillow>=10", "huggingface_hub>=0.30",
+]
+
+[project.optional-dependencies]
+lerobot = ["lerobot[dataset,training] @ git+https://github.com/huggingface/lerobot@b9cb121cb7d4e3e26ec5c906d08dda68d151ba52"]
+training = ["torch>=2.10,<3"]
+egoqc = ["mediapipe>=0.10.14", "pycolmap>=4.0"]      # 还需要 ffmpeg，只在 qc/egoqc_bridge 用到
+dev = ["pytest>=8", "build>=1"]
+
+[project.scripts]
+umi2robot = "umi2robot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

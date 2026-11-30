@@ -1,0 +1,29 @@
+fps: 30
+clock:
+  reference: null                      # 对齐用的参考时钟，阶段 1 确认后填写。规则不明的数据流不对齐
+image:
+  max_offset_ms: 16.7                  # 半帧，超过记为无效
+  size: [400, 324]                     # 输出宽 × 高；stage 1 原图为 1600×1300，此处包含轻微纵向缩放
+interpolation:                         # 只在紧挨着的两个有效样本之间插值，跨度超限即无效
+  position: linear
+  rotation: slerp
+  gripper: linear
+  pose_max_span_ms: 50                 # 位姿约 30 Hz（推断）
+  width_max_span_ms: 30                # stage 1 编码器约 50 Hz；跨度上限仍是工程策略
+segmentation:
+  gap_ms: 50                           # 任一必需数据流相邻样本间隔超过即切段；图像逐点偏差另由 image.max_offset_ms 约束
+  reset_jump_m: 0.05                   # 单帧位置跳变（推断）
+  min_segment_s: 2.0
+view:                                  # 训练视图在写库前确定生成 state/action
+  version: round1-abs-v1
+  state: [tcp_xyz, rot6d_first_two_columns, gripper_width]
+  action: future_state                 # 公开数据：offset_frames 帧之后的实测值
+  offset_frames: 1
+  latency_ms: 0
+  tail: drop                           # 段尾没有目标的帧直接去掉
+lerobot:
+  robot_type: das_gripper
+  image_key: observation.images.wrist
+  use_videos: true
+  workers: 8                           # 阶段 2 按单进程峰值内存再定
+  recompute_quantile_stats: true

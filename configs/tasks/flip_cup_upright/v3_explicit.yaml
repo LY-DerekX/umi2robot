@@ -1,0 +1,18 @@
+# flip_cup_upright 任务交付，V3 显式分支：元数据两手明确标 V3、并通过逐录制几何与时间复核的录制。步骤见同目录 README.md。
+id: flip_cup_upright_v3_explicit
+source: configs/tasks/flip_cup_upright/v3_explicit_source.yaml
+convert: configs/tasks/flip_cup_upright/v3_explicit_convert.yaml
+qc: configs/qc/realomni_v3_recovered.yaml
+robot_qc:
+  config: configs/robot_qc/bi_so101_pilot.yaml
+data:
+  root: RealOmni UMI data
+  manifest: configs/tasks/flip_cup_upright/v3_explicit.csv
+hash_raw_content: true
+workers: 3
+run_root: ../../../runs
+acceptance:
+  config: configs/tasks/flip_cup_upright/v3_explicit_acceptance.yaml
+reviews:
+  opening_constant: configs/reviews/realomni_v3_recovered_constant_openings.json
+  recording_exclusions: configs/reviews/realomni_v3_recovered_recording_exclusions.json

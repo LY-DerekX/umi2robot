@@ -1,0 +1,1712 @@
+{
+  "purpose": "Held-out V3 CAD pad reprojection using the fit from labelled V3 wrist video",
+  "geometry_report": "evidence/sources/realomni_v3_recovered_geometry.json",
+  "geometry_report_sha256": "e54e67291df68b635d2761d01568b14c2663ee85323b865b9c240986b7bebbda",
+  "identity_manifest_sha256": "d80538f0e0a818781ee8a861534333bfe779101c224885128f4ab20249b30e26",
+  "selection": "For each of the 14 groups not covered by the seven largest groups in the primary geometry report, select the median file by byte length (path tie-break) and the explicit V3 witness assigned by the identity manifest.",
+  "image_resolution": [
+    400,
+    325
+  ],
+  "fitted_center_m": [
+    0.014530398807132177,
+    0.0003423059941740974,
+    -0.0038416493343492054
+  ],
+  "groups": [
+    {
+      "left_camera_sha256": "749cb3e06e88c458ceb79add098e9bd2013367271517ca08e832b8610d7f8b11",
+      "right_camera_sha256": "03c55204ab2cca5447c52a5d7f80a5becd539634adcf61f2d0f72e686db9bd06",
+      "cohort_count": 20,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_small_clothes/0023/8d05bb8e4c2848e0b4f72f2867a71c76.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1258,
+            "sampled_frames": 74,
+            "visible_stable_pairs": 21,
+            "gyro_to_cad_axes_difference_deg": 0.5450399505461208,
+            "pad_observations": 42,
+            "width_range_m": [
+              0.08100341924306041,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 3.940948158072112,
+            "p90_error_at_400px": 12.1120000243657
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1259,
+            "sampled_frames": 75,
+            "visible_stable_pairs": 19,
+            "gyro_to_cad_axes_difference_deg": 0.21086924130503412,
+            "pad_observations": 38,
+            "width_range_m": [
+              0.05097757888118376,
+              0.07760547916409359
+            ],
+            "median_error_at_400px": 5.535563816300471,
+            "p90_error_at_400px": 10.499470772863136
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 80,
+          "width_range_m": [
+            0.05097757888118376,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 5.280195017137036,
+          "p90_error_at_400px": 12.148694052261071
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 122,
+              "median_outline_mean_distance_px": 1.39794921875,
+              "control_minus12_px": 3.384765625,
+              "control_plus12_px": 2.6259765625
+            },
+            {
+              "visible_pad_outlines": 90,
+              "median_outline_mean_distance_px": 2.9755859375,
+              "control_minus12_px": 2.7724609375,
+              "control_plus12_px": 3.2978515625
+            }
+          ],
+          "both_wrists_confirm": false
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/251d5c6e30eb4b0aa155c7a26c3206c5.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1314,
+            "sampled_frames": 78,
+            "visible_stable_pairs": 16,
+            "gyro_to_cad_axes_difference_deg": 0.060578432405485334,
+            "pad_observations": 32,
+            "width_range_m": [
+              0.06581419706344604,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 2.8804183867551574,
+            "p90_error_at_400px": 10.585967335198225
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1316,
+            "sampled_frames": 78,
+            "visible_stable_pairs": 26,
+            "gyro_to_cad_axes_difference_deg": 0.07213444087489818,
+            "pad_observations": 52,
+            "width_range_m": [
+              0.010978328995406628,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 3.140922937736632,
+            "p90_error_at_400px": 7.21262642392957
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 84,
+          "width_range_m": [
+            0.010978328995406628,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 2.9351013015620113,
+          "p90_error_at_400px": 10.08518495254671
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 56,
+              "median_outline_mean_distance_px": 1.1259765625,
+              "control_minus12_px": 3.0986328125,
+              "control_plus12_px": 2.107421875
+            },
+            {
+              "visible_pad_outlines": 66,
+              "median_outline_mean_distance_px": 2.04931640625,
+              "control_minus12_px": 2.802734375,
+              "control_plus12_px": 2.423828125
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "c349c03779c0e84dbc4f8ff6ff1c4fb67e8a68edf2868b1b8eb3b73836a54084",
+      "right_camera_sha256": "149efdbe6c2abb4f1792a5bc6e3802a105c4aa7a71e537a7f9e0568285c01fc2",
+      "cohort_count": 18,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0010/0537195d96cc417e88167c405a542cd8.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1446,
+            "sampled_frames": 86,
+            "visible_stable_pairs": 31,
+            "gyro_to_cad_axes_difference_deg": 0.2625697481853484,
+            "pad_observations": 62,
+            "width_range_m": [
+              0.025151973590254784,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 2.693836909426082,
+            "p90_error_at_400px": 7.985881073915809
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1446,
+            "sampled_frames": 86,
+            "visible_stable_pairs": 6,
+            "gyro_to_cad_axes_difference_deg": 0.5900733724243944,
+            "pad_observations": 12,
+            "width_range_m": [
+              0.047874752432107925,
+              0.07874851673841476
+            ],
+            "median_error_at_400px": 2.571617521304373,
+            "p90_error_at_400px": 5.289276366520596
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 74,
+          "width_range_m": [
+            0.025151973590254784,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 2.693836909426082,
+          "p90_error_at_400px": 7.528173935556652
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 100,
+              "median_outline_mean_distance_px": 1.55517578125,
+              "control_minus12_px": 2.173828125,
+              "control_plus12_px": 2.615234375
+            },
+            {
+              "visible_pad_outlines": 86,
+              "median_outline_mean_distance_px": 1.2900390625,
+              "control_minus12_px": 1.46630859375,
+              "control_plus12_px": 2.2529296875
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/trash_cleanup/collect_trash/0018/8ce2bdb1ea9940d983eed54dbb714c23.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1630,
+            "sampled_frames": 96,
+            "visible_stable_pairs": 28,
+            "gyro_to_cad_axes_difference_deg": 0.5011100115597595,
+            "pad_observations": 56,
+            "width_range_m": [
+              0.011846733279526234,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 4.71794052612878,
+            "p90_error_at_400px": 18.10179461015256
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1629,
+            "sampled_frames": 96,
+            "visible_stable_pairs": 9,
+            "gyro_to_cad_axes_difference_deg": 0.44842421411798955,
+            "pad_observations": 18,
+            "width_range_m": [
+              0.019852153956890106,
+              0.09630769376916054
+            ],
+            "median_error_at_400px": 2.5235687361764123,
+            "p90_error_at_400px": 20.954534498273873
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 74,
+          "width_range_m": [
+            0.011846733279526234,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 4.703214535982931,
+          "p90_error_at_400px": 18.756732746632814
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 110,
+              "median_outline_mean_distance_px": 1.122314453125,
+              "control_minus12_px": 1.4580078125,
+              "control_plus12_px": 1.724609375
+            },
+            {
+              "visible_pad_outlines": 98,
+              "median_outline_mean_distance_px": 1.23193359375,
+              "control_minus12_px": 1.890625,
+              "control_plus12_px": 2.12890625
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "e2521499a2b0ad7ca8c4c33512505c8a80b9cc80d6e4ae6b0a4de11e22e01b82",
+      "right_camera_sha256": "b4173a624a8f52b0ccc8bda4e8152790a7acc1d6f44955e2eee0185cbf3f4b01",
+      "cohort_count": 12,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_large_clothes/0038/6de0e54847f44937a3dfb94a74756e8e.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1389,
+            "sampled_frames": 82,
+            "visible_stable_pairs": 24,
+            "gyro_to_cad_axes_difference_deg": 0.1382194416359008,
+            "pad_observations": 48,
+            "width_range_m": [
+              0.04190469327879971,
+              0.1019638180732727
+            ],
+            "median_error_at_400px": 2.2806156388800525,
+            "p90_error_at_400px": 7.3565291051741575
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1390,
+            "sampled_frames": 82,
+            "visible_stable_pairs": 15,
+            "gyro_to_cad_axes_difference_deg": 0.24289615702238185,
+            "pad_observations": 30,
+            "width_range_m": [
+              0.020748835655480538,
+              0.089409482720131
+            ],
+            "median_error_at_400px": 3.198982471346668,
+            "p90_error_at_400px": 8.109030193671988
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 78,
+          "width_range_m": [
+            0.020748835655480538,
+            0.1019638180732727
+          ],
+          "median_error_at_400px": 2.6932375113637215,
+          "p90_error_at_400px": 8.092959183338781
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 136,
+              "median_outline_mean_distance_px": 1.44140625,
+              "control_minus12_px": 2.6552734375,
+              "control_plus12_px": 2.396484375
+            },
+            {
+              "visible_pad_outlines": 86,
+              "median_outline_mean_distance_px": 1.47021484375,
+              "control_minus12_px": 2.0009765625,
+              "control_plus12_px": 2.51953125
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/3671ae39073e431dad42aeb33babb3ca.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1322,
+            "sampled_frames": 78,
+            "visible_stable_pairs": 6,
+            "gyro_to_cad_axes_difference_deg": 0.49024529555130547,
+            "pad_observations": 12,
+            "width_range_m": [
+              0.09415356706623379,
+              0.09417259729778597
+            ],
+            "median_error_at_400px": 1.6289035623693806,
+            "p90_error_at_400px": 1.7556597739760424
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1324,
+            "sampled_frames": 78,
+            "visible_stable_pairs": 14,
+            "gyro_to_cad_axes_difference_deg": 0.4342689312358848,
+            "pad_observations": 28,
+            "width_range_m": [
+              0.10300199687480927,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 28.19738158742352,
+            "p90_error_at_400px": 38.05642048796844
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 40,
+          "width_range_m": [
+            0.09415356706623379,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 23.993506382273985,
+          "p90_error_at_400px": 36.252233826924964
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 50,
+              "median_outline_mean_distance_px": 1.158203125,
+              "control_minus12_px": 1.59814453125,
+              "control_plus12_px": 2.0263671875
+            },
+            {
+              "visible_pad_outlines": 156,
+              "median_outline_mean_distance_px": 1.82958984375,
+              "control_minus12_px": 2.2109375,
+              "control_plus12_px": 1.55078125
+            }
+          ],
+          "both_wrists_confirm": false
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "53ca92a35b3ba08221978808928f6f3aa43b36411376829539d997493a97fdf0",
+      "right_camera_sha256": "c7ce8a9838146e1c7ecad70e93d7b2b9e965effcd7de89fb1a71a04a962c8bf5",
+      "cohort_count": 11,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_pant/0008/a2637e6f854e4c6bafd721490db10dc2.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1412,
+            "sampled_frames": 84,
+            "visible_stable_pairs": 24,
+            "gyro_to_cad_axes_difference_deg": 0.22442203043037856,
+            "pad_observations": 48,
+            "width_range_m": [
+              0.06252712258488999,
+              0.10291012582795138
+            ],
+            "median_error_at_400px": 1.7662917175426402,
+            "p90_error_at_400px": 14.402703918953152
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1412,
+            "sampled_frames": 84,
+            "visible_stable_pairs": 4,
+            "gyro_to_cad_axes_difference_deg": 0.2609462920421616,
+            "pad_observations": 8,
+            "width_range_m": [
+              0.00918505433946848,
+              0.10252894461154938
+            ],
+            "median_error_at_400px": 7.233001067909976,
+            "p90_error_at_400px": 24.023759209170535
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 56,
+          "width_range_m": [
+            0.00918505433946848,
+            0.10291012582795138
+          ],
+          "median_error_at_400px": 1.8615560143749075,
+          "p90_error_at_400px": 15.529270982451667
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 126,
+              "median_outline_mean_distance_px": 1.40380859375,
+              "control_minus12_px": 5.08203125,
+              "control_plus12_px": 2.3896484375
+            },
+            {
+              "visible_pad_outlines": 82,
+              "median_outline_mean_distance_px": 1.158203125,
+              "control_minus12_px": 3.7568359375,
+              "control_plus12_px": 3.671875
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/c51f65039fc3499c9367e907721125c7.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1500,
+            "sampled_frames": 89,
+            "visible_stable_pairs": 23,
+            "gyro_to_cad_axes_difference_deg": 0.3153427852386817,
+            "pad_observations": 46,
+            "width_range_m": [
+              0.05198953604256489,
+              0.10288002341985703
+            ],
+            "median_error_at_400px": 3.615392680983886,
+            "p90_error_at_400px": 11.923524882027984
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1500,
+            "sampled_frames": 89,
+            "visible_stable_pairs": 15,
+            "gyro_to_cad_axes_difference_deg": 0.682555973914368,
+            "pad_observations": 30,
+            "width_range_m": [
+              0.058304990759061356,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 5.401668989846301,
+            "p90_error_at_400px": 8.14617877208228
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 76,
+          "width_range_m": [
+            0.05198953604256489,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 4.798821982439196,
+          "p90_error_at_400px": 10.00161502544896
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 100,
+              "median_outline_mean_distance_px": 1.49560546875,
+              "control_minus12_px": 1.9521484375,
+              "control_plus12_px": 2.5986328125
+            },
+            {
+              "visible_pad_outlines": 46,
+              "median_outline_mean_distance_px": 1.2470703125,
+              "control_minus12_px": 2.3447265625,
+              "control_plus12_px": 2.5107421875
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "d5d7df0c90d7f4c4923264cebfd514cda5829dc2f796fe1f308ceddff5790207",
+      "right_camera_sha256": "487748203ab14a06d2df85b0df321caed80cb6fa1b487a1f429bd79eabf6a9a5",
+      "cohort_count": 7,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/6bc662c76dc94c988bbeea8147494351.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 449,
+            "sampled_frames": 27,
+            "visible_stable_pairs": 9,
+            "gyro_to_cad_axes_difference_deg": 0.19261852531052273,
+            "pad_observations": 18,
+            "width_range_m": [
+              0.10198984209120603,
+              0.10208947956562042
+            ],
+            "median_error_at_400px": 1.7907148154192034,
+            "p90_error_at_400px": 3.845928576949515
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 450,
+            "sampled_frames": 27,
+            "visible_stable_pairs": 18,
+            "gyro_to_cad_axes_difference_deg": 0.48462857944866644,
+            "pad_observations": 36,
+            "width_range_m": [
+              0.05825211739110111,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 8.207727871125531,
+            "p90_error_at_400px": 9.585567640396183
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 54,
+          "width_range_m": [
+            0.05825211739110111,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 7.377900542103797,
+          "p90_error_at_400px": 8.941476133093335
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 52,
+              "median_outline_mean_distance_px": 0.845703125,
+              "control_minus12_px": 3.080078125,
+              "control_plus12_px": 3.1728515625
+            },
+            {
+              "visible_pad_outlines": 52,
+              "median_outline_mean_distance_px": 2.2724609375,
+              "control_minus12_px": 3.2314453125,
+              "control_plus12_px": 2.12109375
+            }
+          ],
+          "both_wrists_confirm": false
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/306123cdddd2423e9ad56f68f5f5735d.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1354,
+            "sampled_frames": 80,
+            "visible_stable_pairs": 32,
+            "gyro_to_cad_axes_difference_deg": 0.24290835103636396,
+            "pad_observations": 64,
+            "width_range_m": [
+              0.03762084589891516,
+              0.10214632004499435
+            ],
+            "median_error_at_400px": 3.520189231810545,
+            "p90_error_at_400px": 7.314477884840688
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1356,
+            "sampled_frames": 80,
+            "visible_stable_pairs": 30,
+            "gyro_to_cad_axes_difference_deg": 0.26865093761041503,
+            "pad_observations": 60,
+            "width_range_m": [
+              0.0265397559851408,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 8.471579133939919,
+            "p90_error_at_400px": 13.34024919493497
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 124,
+          "width_range_m": [
+            0.0265397559851408,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 5.901411529015446,
+          "p90_error_at_400px": 9.851681357653453
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 122,
+              "median_outline_mean_distance_px": 1.43310546875,
+              "control_minus12_px": 2.515625,
+              "control_plus12_px": 2.802734375
+            },
+            {
+              "visible_pad_outlines": 82,
+              "median_outline_mean_distance_px": 2.3232421875,
+              "control_minus12_px": 2.6904296875,
+              "control_plus12_px": 1.9638671875
+            }
+          ],
+          "both_wrists_confirm": false
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "c484ee8eb12b675fad39c0df185b74744779df70d2901ae38f056950239d4a7a",
+      "right_camera_sha256": "e1391eb5077b67dbdccdd3ecfb53c6f375990458c96c184ac5807bbc5d0e60ab",
+      "cohort_count": 6,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/68b3c66cb1bd4145bfbfcaae2f34244b.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1318,
+            "sampled_frames": 78,
+            "visible_stable_pairs": 16,
+            "gyro_to_cad_axes_difference_deg": 0.2258522202061146,
+            "pad_observations": 32,
+            "width_range_m": [
+              0.029164981096982956,
+              0.1029239371418953
+            ],
+            "median_error_at_400px": 2.2753048029665184,
+            "p90_error_at_400px": 3.247756715245238
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1318,
+            "sampled_frames": 78,
+            "visible_stable_pairs": 39,
+            "gyro_to_cad_axes_difference_deg": 0.36348705054110547,
+            "pad_observations": 78,
+            "width_range_m": [
+              0.060135990381240845,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 2.3955152860359448,
+            "p90_error_at_400px": 8.313067658138776
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 110,
+          "width_range_m": [
+            0.029164981096982956,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 2.2753048029665184,
+          "p90_error_at_400px": 7.608261316666747
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 62,
+              "median_outline_mean_distance_px": 1.4306640625,
+              "control_minus12_px": 2.2177734375,
+              "control_plus12_px": 2.4599609375
+            },
+            {
+              "visible_pad_outlines": 92,
+              "median_outline_mean_distance_px": 1.11279296875,
+              "control_minus12_px": 3.30859375,
+              "control_plus12_px": 2.6767578125
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/7e893abd5a19478e9da76bcc05e2a3f0.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1202,
+            "sampled_frames": 71,
+            "visible_stable_pairs": 14,
+            "gyro_to_cad_axes_difference_deg": 0.37564071298467194,
+            "pad_observations": 28,
+            "width_range_m": [
+              0.0770026221871376,
+              0.10243629099764129
+            ],
+            "median_error_at_400px": 1.8359429246910284,
+            "p90_error_at_400px": 2.4528686295490827
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1204,
+            "sampled_frames": 71,
+            "visible_stable_pairs": 7,
+            "gyro_to_cad_axes_difference_deg": 0.4000138622901263,
+            "pad_observations": 14,
+            "width_range_m": [
+              0.020775968941581402,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 2.747352267980828,
+            "p90_error_at_400px": 9.673783900136383
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 42,
+          "width_range_m": [
+            0.020775968941581402,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 2.0545533578312716,
+          "p90_error_at_400px": 3.8381841106531716
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 80,
+              "median_outline_mean_distance_px": 1.19140625,
+              "control_minus12_px": 1.8037109375,
+              "control_plus12_px": 1.98681640625
+            },
+            {
+              "visible_pad_outlines": 74,
+              "median_outline_mean_distance_px": 1.1748046875,
+              "control_minus12_px": 1.94482421875,
+              "control_plus12_px": 2.05078125
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "6234612054b45270d95bddee21a015370f96657155719ef639048bde0fe4b469",
+      "right_camera_sha256": "dce5859c1bce1eb512f164e1cb6811686c20527a4896d826477688c479aee8a3",
+      "cohort_count": 4,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0039/058b646018fa43dd97d4f75e251ef11e.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1300,
+            "sampled_frames": 77,
+            "visible_stable_pairs": 12,
+            "gyro_to_cad_axes_difference_deg": 0.7024669960050864,
+            "pad_observations": 24,
+            "width_range_m": [
+              0.0616111196577549,
+              0.061811961233615875
+            ],
+            "median_error_at_400px": 9.485915560736466,
+            "p90_error_at_400px": 16.637913455590976
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1300,
+            "sampled_frames": 77,
+            "visible_stable_pairs": 22,
+            "gyro_to_cad_axes_difference_deg": 0.36008661216993065,
+            "pad_observations": 44,
+            "width_range_m": [
+              0.03153429817269559,
+              0.07708793878555298
+            ],
+            "median_error_at_400px": 3.2469686072071884,
+            "p90_error_at_400px": 17.612871996808476
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 68,
+          "width_range_m": [
+            0.03153429817269559,
+            0.07708793878555298
+          ],
+          "median_error_at_400px": 5.821100192501159,
+          "p90_error_at_400px": 17.408182336706442
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 84,
+              "median_outline_mean_distance_px": 1.04833984375,
+              "control_minus12_px": 3.30078125,
+              "control_plus12_px": 3.15625
+            },
+            {
+              "visible_pad_outlines": 88,
+              "median_outline_mean_distance_px": 1.32080078125,
+              "control_minus12_px": 2.1435546875,
+              "control_plus12_px": 2.7900390625
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0023/ec378a87b80d4308b374c5832d0f29e4.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1279,
+            "sampled_frames": 76,
+            "visible_stable_pairs": 12,
+            "gyro_to_cad_axes_difference_deg": 0.2541790427276416,
+            "pad_observations": 24,
+            "width_range_m": [
+              0.007583302535337571,
+              0.10253524780273438
+            ],
+            "median_error_at_400px": 16.892293772749277,
+            "p90_error_at_400px": 20.76902522839345
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1280,
+            "sampled_frames": 76,
+            "visible_stable_pairs": 35,
+            "gyro_to_cad_axes_difference_deg": 0.3048658751988242,
+            "pad_observations": 70,
+            "width_range_m": [
+              0.01587478796462628,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 5.126534156783805,
+            "p90_error_at_400px": 15.89240651340643
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 94,
+          "width_range_m": [
+            0.007583302535337571,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 7.647841882788155,
+          "p90_error_at_400px": 18.828130641508068
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 68,
+              "median_outline_mean_distance_px": 1.205078125,
+              "control_minus12_px": 3.1376953125,
+              "control_plus12_px": 2.90234375
+            },
+            {
+              "visible_pad_outlines": 78,
+              "median_outline_mean_distance_px": 1.4609375,
+              "control_minus12_px": 2.318359375,
+              "control_plus12_px": 2.888671875
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "989f368359b4f786d299d0ab46e04cbf088589ab250824fde1c680b44a09129c",
+      "right_camera_sha256": "149efdbe6c2abb4f1792a5bc6e3802a105c4aa7a71e537a7f9e0568285c01fc2",
+      "cohort_count": 4,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_small_clothes/0031/a04fa314409a4ad4a722308868d132f2.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1202,
+            "sampled_frames": 71,
+            "visible_stable_pairs": 9,
+            "gyro_to_cad_axes_difference_deg": 0.5668461897646233,
+            "pad_observations": 18,
+            "width_range_m": [
+              0.007224896002157463,
+              0.0806682491391282
+            ],
+            "median_error_at_400px": 2.3958490983963934,
+            "p90_error_at_400px": 4.785998719194534
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1203,
+            "sampled_frames": 71,
+            "visible_stable_pairs": 14,
+            "gyro_to_cad_axes_difference_deg": 0.20207706898899153,
+            "pad_observations": 28,
+            "width_range_m": [
+              0.042523160576820374,
+              0.07986366003751755
+            ],
+            "median_error_at_400px": 2.954899263796891,
+            "p90_error_at_400px": 7.607277962427978
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 46,
+          "width_range_m": [
+            0.007224896002157463,
+            0.0806682491391282
+          ],
+          "median_error_at_400px": 2.7721006549587903,
+          "p90_error_at_400px": 7.231091654848479
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 108,
+              "median_outline_mean_distance_px": 2.2373046875,
+              "control_minus12_px": 4.744140625,
+              "control_plus12_px": 2.6318359375
+            },
+            {
+              "visible_pad_outlines": 74,
+              "median_outline_mean_distance_px": 1.95751953125,
+              "control_minus12_px": 2.849609375,
+              "control_plus12_px": 3.876953125
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/trash_cleanup/collect_trash/0016/05d807b7d47e4991a5e9b4f681a8af6b.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1611,
+            "sampled_frames": 95,
+            "visible_stable_pairs": 25,
+            "gyro_to_cad_axes_difference_deg": 0.3590142224270234,
+            "pad_observations": 50,
+            "width_range_m": [
+              0.01372121088206768,
+              0.10237218331259931
+            ],
+            "median_error_at_400px": 2.919864215743292,
+            "p90_error_at_400px": 29.33606985497885
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1612,
+            "sampled_frames": 95,
+            "visible_stable_pairs": 34,
+            "gyro_to_cad_axes_difference_deg": 0.5076286666305653,
+            "pad_observations": 68,
+            "width_range_m": [
+              0.003833513241261244,
+              0.10282981460272095
+            ],
+            "median_error_at_400px": 2.021778340034039,
+            "p90_error_at_400px": 9.044304387692655
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 118,
+          "width_range_m": [
+            0.003833513241261244,
+            0.10282981460272095
+          ],
+          "median_error_at_400px": 2.7571036634164723,
+          "p90_error_at_400px": 17.018730377034153
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 106,
+              "median_outline_mean_distance_px": 1.0556640625,
+              "control_minus12_px": 1.3662109375,
+              "control_plus12_px": 1.8544921875
+            },
+            {
+              "visible_pad_outlines": 110,
+              "median_outline_mean_distance_px": 1.32763671875,
+              "control_minus12_px": 1.939453125,
+              "control_plus12_px": 1.9169921875
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "9b5122f8cec5f88fc95b3462691c805afcd90e79a56eb2dbc8ae519532674f38",
+      "right_camera_sha256": "92f026e6f45e17e17d1fec408efb80d2901892281535ee8f9d0611f7acaaab0d",
+      "cohort_count": 3,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/fd4310985716458d9e5ae8ba5fc433b9.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1234,
+            "sampled_frames": 73,
+            "visible_stable_pairs": 8,
+            "gyro_to_cad_axes_difference_deg": 0.445428804264761,
+            "pad_observations": 16,
+            "width_range_m": [
+              0.10300199687480927,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 1.8770641530978234,
+            "p90_error_at_400px": 2.1732161807250105
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1235,
+            "sampled_frames": 73,
+            "visible_stable_pairs": 3,
+            "gyro_to_cad_axes_difference_deg": 0.2233623123105979,
+            "pad_observations": 6,
+            "width_range_m": [
+              0.07871004939079285,
+              0.08005513449545593
+            ],
+            "median_error_at_400px": 2.7079695037816123,
+            "p90_error_at_400px": 2.914112598974065
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 22,
+          "width_range_m": [
+            0.07871004939079285,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 1.9534414339268211,
+          "p90_error_at_400px": 2.8803832671998726
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 66,
+              "median_outline_mean_distance_px": 1.30810546875,
+              "control_minus12_px": 1.677734375,
+              "control_plus12_px": 1.81298828125
+            },
+            {
+              "visible_pad_outlines": 64,
+              "median_outline_mean_distance_px": 1.14453125,
+              "control_minus12_px": 1.7021484375,
+              "control_plus12_px": 2.1396484375
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/3f50f9e0850a4fab840ab101d4b2b17a.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 481,
+            "sampled_frames": 29,
+            "visible_stable_pairs": 18,
+            "gyro_to_cad_axes_difference_deg": 0.3408653457259113,
+            "pad_observations": 36,
+            "width_range_m": [
+              0.08080158170282488,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 1.9316061601782288,
+            "p90_error_at_400px": 16.552597799685792
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 483,
+            "sampled_frames": 29,
+            "visible_stable_pairs": 10,
+            "gyro_to_cad_axes_difference_deg": 0.3154817790349692,
+            "pad_observations": 20,
+            "width_range_m": [
+              0.08379796408288054,
+              0.08525210618972778
+            ],
+            "median_error_at_400px": 2.622025022491828,
+            "p90_error_at_400px": 6.199458433711179
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 56,
+          "width_range_m": [
+            0.08080158170282488,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 1.9960578060690262,
+          "p90_error_at_400px": 7.489896637163055
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 54,
+              "median_outline_mean_distance_px": 1.5048828125,
+              "control_minus12_px": 2.1171875,
+              "control_plus12_px": 1.73828125
+            },
+            {
+              "visible_pad_outlines": 58,
+              "median_outline_mean_distance_px": 1.1923828125,
+              "control_minus12_px": 1.5185546875,
+              "control_plus12_px": 1.37890625
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "667956237bc2cdd14c3d335c9f170019a13313454e8e69ba92704b399c2a1f5e",
+      "right_camera_sha256": "6d3ea256958507d6ab56117c39e68d91c1c6d66c1ac6a4f311334e2decd3167e",
+      "cohort_count": 2,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/add02d27b8794de3a83519325191c756.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1247,
+            "sampled_frames": 74,
+            "visible_stable_pairs": 4,
+            "gyro_to_cad_axes_difference_deg": 0.19323394974712965,
+            "pad_observations": 8,
+            "width_range_m": [
+              0.0777521203602317,
+              0.10252106934785843
+            ],
+            "median_error_at_400px": 2.790341027315696,
+            "p90_error_at_400px": 4.499660643572764
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1247,
+            "sampled_frames": 74,
+            "visible_stable_pairs": 29,
+            "gyro_to_cad_axes_difference_deg": 0.2920833091798246,
+            "pad_observations": 58,
+            "width_range_m": [
+              0.004291220834052835,
+              0.09484784330565137
+            ],
+            "median_error_at_400px": 3.6583331699291195,
+            "p90_error_at_400px": 17.840385665394518
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 66,
+          "width_range_m": [
+            0.004291220834052835,
+            0.10252106934785843
+          ],
+          "median_error_at_400px": 3.6522725846736908,
+          "p90_error_at_400px": 16.802390734087922
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 78,
+              "median_outline_mean_distance_px": 1.310546875,
+              "control_minus12_px": 1.70654296875,
+              "control_plus12_px": 1.5341796875
+            },
+            {
+              "visible_pad_outlines": 64,
+              "median_outline_mean_distance_px": 2.0302734375,
+              "control_minus12_px": 2.142578125,
+              "control_plus12_px": 2.0732421875
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/6ac6444729484724b4e28f9dfe7e1d4d.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1178,
+            "sampled_frames": 70,
+            "visible_stable_pairs": 0,
+            "gyro_to_cad_axes_difference_deg": 0.21888200052873738,
+            "pad_observations": 0
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1178,
+            "sampled_frames": 70,
+            "visible_stable_pairs": 6,
+            "gyro_to_cad_axes_difference_deg": 0.18031511029572944,
+            "pad_observations": 12,
+            "width_range_m": [
+              0.011461998058022897,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 16.8852963001222,
+            "p90_error_at_400px": 33.09488208308465
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 12,
+          "width_range_m": [
+            0.011461998058022897,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 16.8852963001222,
+          "p90_error_at_400px": 33.09488208308465
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 60,
+              "median_outline_mean_distance_px": 1.18994140625,
+              "control_minus12_px": 1.2470703125,
+              "control_plus12_px": 1.26513671875
+            },
+            {
+              "visible_pad_outlines": 60,
+              "median_outline_mean_distance_px": 1.34130859375,
+              "control_minus12_px": 1.365234375,
+              "control_plus12_px": 1.5009765625
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "9b5122f8cec5f88fc95b3462691c805afcd90e79a56eb2dbc8ae519532674f38",
+      "right_camera_sha256": "49227827e1ffe19f16049e51089f521c2c39a93b6bbb2ef0b2da12983ee83799",
+      "cohort_count": 2,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/411ede04159e45b5a2620412fd3bafd7.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1180,
+            "sampled_frames": 70,
+            "visible_stable_pairs": 8,
+            "gyro_to_cad_axes_difference_deg": 0.5986951859881039,
+            "pad_observations": 16,
+            "width_range_m": [
+              0.10300199687480927,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 2.0935908111629935,
+            "p90_error_at_400px": 2.4360857687485784
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1181,
+            "sampled_frames": 70,
+            "visible_stable_pairs": 20,
+            "gyro_to_cad_axes_difference_deg": 0.31480686411664527,
+            "pad_observations": 40,
+            "width_range_m": [
+              0.059129033237695694,
+              0.10269863903522491
+            ],
+            "median_error_at_400px": 1.1855336364225746,
+            "p90_error_at_400px": 4.776784698772207
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 56,
+          "width_range_m": [
+            0.059129033237695694,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 1.1969870286389281,
+          "p90_error_at_400px": 3.632547715837842
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 66,
+              "median_outline_mean_distance_px": 1.45263671875,
+              "control_minus12_px": 1.7490234375,
+              "control_plus12_px": 1.93798828125
+            },
+            {
+              "visible_pad_outlines": 86,
+              "median_outline_mean_distance_px": 1.2001953125,
+              "control_minus12_px": 1.8935546875,
+              "control_plus12_px": 2.1201171875
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0023/9067cbed3f6145eb8a3c2f2e7788dede.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1198,
+            "sampled_frames": 71,
+            "visible_stable_pairs": 8,
+            "gyro_to_cad_axes_difference_deg": 0.31248348927690267,
+            "pad_observations": 16,
+            "width_range_m": [
+              0.10300199687480927,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 1.7782083208337833,
+            "p90_error_at_400px": 2.483526872377978
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1199,
+            "sampled_frames": 71,
+            "visible_stable_pairs": 24,
+            "gyro_to_cad_axes_difference_deg": 0.2601911079644687,
+            "pad_observations": 48,
+            "width_range_m": [
+              0.08514849841594696,
+              0.10266686813459595
+            ],
+            "median_error_at_400px": 1.0691717559202165,
+            "p90_error_at_400px": 1.474707489995003
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 64,
+          "width_range_m": [
+            0.08514849841594696,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 1.254106758889436,
+          "p90_error_at_400px": 1.8976166413654545
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 58,
+              "median_outline_mean_distance_px": 1.259765625,
+              "control_minus12_px": 1.9267578125,
+              "control_plus12_px": 1.8408203125
+            },
+            {
+              "visible_pad_outlines": 80,
+              "median_outline_mean_distance_px": 1.197265625,
+              "control_minus12_px": 2.1484375,
+              "control_plus12_px": 2.1318359375
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "0ce71e99965d86a0a95e2380c6d53025fb4064f2f48b4eed0e1939676db4caac",
+      "right_camera_sha256": "25d843b5ccfa103d4687b25ef3f2925880f0eb098d3c5cfc62d4c0ed1dd14a50",
+      "cohort_count": 1,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/f1aa768326ea4017ae25756e672c25c9.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1301,
+            "sampled_frames": 77,
+            "visible_stable_pairs": 4,
+            "gyro_to_cad_axes_difference_deg": 0.30207707986130233,
+            "pad_observations": 8,
+            "width_range_m": [
+              0.05557556823732847,
+              0.07611072063446045
+            ],
+            "median_error_at_400px": 2.0710859001767776,
+            "p90_error_at_400px": 42.335614774054285
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1303,
+            "sampled_frames": 77,
+            "visible_stable_pairs": 0,
+            "gyro_to_cad_axes_difference_deg": 0.08361721699186703,
+            "pad_observations": 0
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 8,
+          "width_range_m": [
+            0.05557556823732847,
+            0.07611072063446045
+          ],
+          "median_error_at_400px": 2.0710859001767776,
+          "p90_error_at_400px": 42.335614774054285
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 88,
+              "median_outline_mean_distance_px": 1.2470703125,
+              "control_minus12_px": 1.84912109375,
+              "control_plus12_px": 1.7021484375
+            },
+            {
+              "visible_pad_outlines": 42,
+              "median_outline_mean_distance_px": 1.19677734375,
+              "control_minus12_px": 1.98388671875,
+              "control_plus12_px": 2.3564453125
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0023/4318899d130047d6acff8f65af0b4d5e.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1329,
+            "sampled_frames": 79,
+            "visible_stable_pairs": 0,
+            "gyro_to_cad_axes_difference_deg": 0.16597530938557872,
+            "pad_observations": 0
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1331,
+            "sampled_frames": 79,
+            "visible_stable_pairs": 0,
+            "gyro_to_cad_axes_difference_deg": 0.3742636637698514,
+            "pad_observations": 0
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 0
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 50,
+              "median_outline_mean_distance_px": 1.185546875,
+              "control_minus12_px": 2.2744140625,
+              "control_plus12_px": 2.0537109375
+            },
+            {
+              "visible_pad_outlines": 30,
+              "median_outline_mean_distance_px": 1.2734375,
+              "control_minus12_px": 1.94873046875,
+              "control_plus12_px": 2.55859375
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "c717ca8dd494bfc93742304d391750dc39d6803b34030d4cb3597d84e5cd976a",
+      "right_camera_sha256": "8fe8d8179a025296d2ab730ced69e4c6bc39765c6e7b1777d4456e3ad3f63a0b",
+      "cohort_count": 1,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_large_clothes/0007/09daf7a405b947398e347056bc69b200.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1257,
+            "sampled_frames": 74,
+            "visible_stable_pairs": 27,
+            "gyro_to_cad_axes_difference_deg": 0.1510296503267292,
+            "pad_observations": 54,
+            "width_range_m": [
+              0.016021140599825588,
+              0.10254913568496704
+            ],
+            "median_error_at_400px": 2.2380028058197743,
+            "p90_error_at_400px": 5.238326470717509
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1258,
+            "sampled_frames": 74,
+            "visible_stable_pairs": 25,
+            "gyro_to_cad_axes_difference_deg": 0.11718314836042025,
+            "pad_observations": 50,
+            "width_range_m": [
+              0.012221252881182386,
+              0.10232405230682746
+            ],
+            "median_error_at_400px": 1.2275397720492056,
+            "p90_error_at_400px": 5.3430113967046005
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 104,
+          "width_range_m": [
+            0.012221252881182386,
+            0.10254913568496704
+          ],
+          "median_error_at_400px": 2.024822276505561,
+          "p90_error_at_400px": 5.336120613387497
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 90,
+              "median_outline_mean_distance_px": 1.44140625,
+              "control_minus12_px": 2.80078125,
+              "control_plus12_px": 2.4287109375
+            },
+            {
+              "visible_pad_outlines": 94,
+              "median_outline_mean_distance_px": 1.25439453125,
+              "control_minus12_px": 2.2705078125,
+              "control_plus12_px": 2.546875
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/bedroom/trash_cleanup/collect_trash/0029/05499aea248c4c6ab150399cababdc74.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1578,
+            "sampled_frames": 93,
+            "visible_stable_pairs": 51,
+            "gyro_to_cad_axes_difference_deg": 0.15259231431426337,
+            "pad_observations": 102,
+            "width_range_m": [
+              0.052492801142820275,
+              0.10227503681333487
+            ],
+            "median_error_at_400px": 4.614025797698121,
+            "p90_error_at_400px": 13.84176835778289
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1577,
+            "sampled_frames": 93,
+            "visible_stable_pairs": 37,
+            "gyro_to_cad_axes_difference_deg": 0.1922834371333697,
+            "pad_observations": 74,
+            "width_range_m": [
+              0.028021555485467958,
+              0.07323263206725363
+            ],
+            "median_error_at_400px": 2.353108030074032,
+            "p90_error_at_400px": 31.147045192014335
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 176,
+          "width_range_m": [
+            0.028021555485467958,
+            0.10227503681333487
+          ],
+          "median_error_at_400px": 3.4080718806590236,
+          "p90_error_at_400px": 20.580321630933597
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 174,
+              "median_outline_mean_distance_px": 1.0791015625,
+              "control_minus12_px": 1.4052734375,
+              "control_plus12_px": 1.23046875
+            },
+            {
+              "visible_pad_outlines": 166,
+              "median_outline_mean_distance_px": 1.119140625,
+              "control_minus12_px": 1.42724609375,
+              "control_plus12_px": 1.1875
+            }
+          ],
+          "both_wrists_confirm": true
+        }
+      }
+    },
+    {
+      "left_camera_sha256": "de0206b7c35a0918f7452ea65bb3464d4d1d6469792167d97ad96135021c6d72",
+      "right_camera_sha256": "8251ded8a1aeea1b2ac6afa6110842bda2552245eec3a130118161eb38a00e34",
+      "cohort_count": 1,
+      "unversioned": {
+        "path": "[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/4d104e6b0b9644f68a2599f2ed7147e2.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 996,
+            "sampled_frames": 59,
+            "visible_stable_pairs": 18,
+            "gyro_to_cad_axes_difference_deg": 0.43405777518264255,
+            "pad_observations": 36,
+            "width_range_m": [
+              0.10300199687480927,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 36.44337839059135,
+            "p90_error_at_400px": 46.44409470911497
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 997,
+            "sampled_frames": 59,
+            "visible_stable_pairs": 24,
+            "gyro_to_cad_axes_difference_deg": 0.5934012886250851,
+            "pad_observations": 48,
+            "width_range_m": [
+              0.012140913012919688,
+              0.10253674928206193
+            ],
+            "median_error_at_400px": 1.9350999139892757,
+            "p90_error_at_400px": 5.923894779014177
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 84,
+          "width_range_m": [
+            0.012140913012919688,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 5.8651037109285,
+          "p90_error_at_400px": 44.52801910115558
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 74,
+              "median_outline_mean_distance_px": 2.1259765625,
+              "control_minus12_px": 2.1533203125,
+              "control_plus12_px": 1.9892578125
+            },
+            {
+              "visible_pad_outlines": 66,
+              "median_outline_mean_distance_px": 1.09033203125,
+              "control_minus12_px": 2.5712890625,
+              "control_plus12_px": 2.1044921875
+            }
+          ],
+          "both_wrists_confirm": false
+        }
+      },
+      "explicit_V3": {
+        "path": "[STAGE 3]/domestic_services/kitchen/trash_cleanup/collect_trash/0022/76df11a684fa47ed9303eb5b6fa58ebb.mcap",
+        "wrists": [
+          {
+            "hand": 0,
+            "decoded_frames": 1615,
+            "sampled_frames": 95,
+            "visible_stable_pairs": 66,
+            "gyro_to_cad_axes_difference_deg": 0.3743551374420381,
+            "pad_observations": 132,
+            "width_range_m": [
+              0.10300199687480927,
+              0.10300199687480927
+            ],
+            "median_error_at_400px": 27.05123202605158,
+            "p90_error_at_400px": 34.76241587995244
+          },
+          {
+            "hand": 1,
+            "decoded_frames": 1617,
+            "sampled_frames": 96,
+            "visible_stable_pairs": 37,
+            "gyro_to_cad_axes_difference_deg": 0.25013155789602043,
+            "pad_observations": 74,
+            "width_range_m": [
+              0.03949762561469149,
+              0.1029335122348157
+            ],
+            "median_error_at_400px": 2.072878150140826,
+            "p90_error_at_400px": 5.152815702102603
+          }
+        ],
+        "both_wrists": {
+          "pad_observations": 206,
+          "width_range_m": [
+            0.03949762561469149,
+            0.10300199687480927
+          ],
+          "median_error_at_400px": 19.85850334624606,
+          "p90_error_at_400px": 34.43229708943243
+        },
+        "outlines": {
+          "wrists": [
+            {
+              "visible_pad_outlines": 152,
+              "median_outline_mean_distance_px": 2.1162109375,
+              "control_minus12_px": 2.54296875,
+              "control_plus12_px": 2.1142578125
+            },
+            {
+              "visible_pad_outlines": 128,
+              "median_outline_mean_distance_px": 1.2666015625,
+              "control_minus12_px": 2.533203125,
+              "control_plus12_px": 2.3857421875
+            }
+          ],
+          "both_wrists_confirm": false
+        }
+      }
+    }
+  ],
+  "limitations": "Only sampled, fairly stationary grasps with two detected blue pads contribute. Pixel residuals measure consistency with the CAD projection and do not measure physical TCP error.",
+  "outline_controls": "Independent of blue-pad detection, evaluate each projected outline and two horizontal shifts (-12/+12 px); edges_confirm is defined by the geometry estimator."
+}

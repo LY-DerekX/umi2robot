@@ -1,0 +1,59 @@
+# 近似离线处理：corrected_time = recorded_time + offset_ns；保留原始轴，仅在准备阶段应用一次。
+fps: 30
+clock:
+  reference: null
+image:
+  max_offset_ms: 16.7
+  size:
+  - 400
+  - 324
+interpolation:
+  position: linear
+  rotation: slerp
+  gripper: linear
+  pose_max_span_ms: 50
+  width_max_span_ms: 30
+segmentation:
+  gap_ms: 50
+  reset_jump_m: 0.05
+  min_segment_s: 2.0
+view:
+  version: v4-approx-origin-time-abs-v2
+  state:
+  - tcp_xyz
+  - rot6d_first_two_columns
+  - gripper_width
+  action: future_state
+  offset_frames: 1
+  latency_ms: 0
+  tail: drop
+lerobot:
+  robot_type: das_gripper
+  image_key: observation.images.wrist
+  use_videos: true
+  workers: 8
+  recompute_quantile_stats: true
+allow_approximate_tcp: true
+empirical_alignment:
+  version: realomni-v4-d984ac-relative-alignment-1
+  status: estimated_relative_alignment
+  recording_id: 3b25dc72634f9ee1be72
+  device_version: V4
+  source_sha256: da89529b13f18a6a5af75ebed509d132089bc0c17f6d18528b9912ac8be4c311
+  reference_clock: realomni_recorded_header
+  offsets_ns:
+    image.left: -37237106
+    image.right: -36480373
+    width.left: 12762894
+    width.right: 8519627
+  method: corrected_time = mapped_recorded_header + offset_ns. Keep pose times unchanged.
+    Image-to-pose shifts come from saved scene-track fits; encoder offsets equal image-to-pose
+    minus image-to-encoder shifts (-50/-45 ms).
+  limitations:
+  - Relative alignment estimates for one recording, not independently measured exposure
+    timestamps or hardware clock offsets.
+  - 'Do not also subtract these shifts from query times: apply each correction exactly
+    once to the corresponding stream axis.'
+  - Integer nanoseconds express the chosen parameter, not nanosecond estimation accuracy;
+    image-to-encoder search resolution was 5 ms.
+  basis: evidence/sources/realomni_v4_empirical_corrections.json

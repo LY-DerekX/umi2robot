@@ -1,0 +1,11 @@
+# 开口名义范围与容差的依据。版本是 QC 配置里开口定义（范围、容差、依据）的指纹，改了其中任何一项，本条自动不再算数。
+item: "opening_range:realomni"
+claim: "RealOmni 夹爪开口的名义范围是 0–0.103 m；绝对容差 3.0e-4 m 不超过开口测量不确定度；编码器的固定上限读数 0.10300199687 m 比 0.103 m 高约 2 µm，在测量不确定度以内，不是异常"
+scope: "realomni"
+basis: "1) 数据集 README（HF genrobot2025/10Kh-RealOmin-OpenData，本地 RealOmni UMI data/README.md）magnetic_encoder 字段注释“Distance between gripper fingers, 0-0.103m, 0 means closed”；2) 厂商规格页 https://docs.genrobot.ai/products/das-gripper 的“Rotational Accuracy of the Openning and Closing rotating shaft | ±0.2°”，2026-11-04 对照原始 HTML 核对；3) 数据集自带 URDF DAS_Gripper_V3 的平行四边形连杆几何（转动关节 0–0.925 rad，带 mimic）"
+samples: "RealOmni stage 1 的 14 份录制（右手 robot1 的 /robot1/sensor/magnetic_encoder）；URDF 关节全行程 0–0.925 rad"
+method: "由 URDF 正运动学求两指间距 W(q) 与 dW/dq，把 ±0.2° 换算成开口不确定度 |dW/dq| × 0.2°；统计 14 份录制开口读数的最小值、最大值和越过 0.103 m 的样本"
+result: "全开端 dW/dq = 85.36 mm/rad，约 ±0.30 mm；全闭端 125.32 mm/rad，约 ±0.44 mm；两指平行，开合中手指转角 0.0°；0–0.925 rad 行程 104.9 mm，比 README 的 103 mm 大约 2%。14 份录制里越过 0.103 m 的 4,032 个样本全部恰为 0.10300199687 m，即 float32(0.103002)；最小读数恰为 0.0，没有负值。2 µm 的超出量约为全开端不确定度的 1/150"
+uncertainty: "假设编码器所测转轴与手指关节 1:1 转动，未核实；若为 N:1 传动，不确定度约按 1/N 缩小，N 小于约 150 时上限读数仍在不确定度以内，但 3.0e-4 m 会偏大。realomni.yaml 的设备版本是 unknown，几何只来自 V3 的 URDF。规格页写的最大开合 100 mm 与 README 的 0.103 m 不一致，未解决。没有取得编码器分辨率规格。厂商 das-datakit（df2d8a2）不裁剪开口值，看不出厂商怎样处理越过 0.103 m 的读数"
+conclusion: "证据不足"
+version: "opening:936ace2e41536cb6a93b"

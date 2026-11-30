@@ -1,0 +1,79 @@
+# 四层验收配置（v0.3）。见 docs/ARCHITECTURE.md 第 9 节
+# 验收版本 = version 加本文件内容摘要，写进每份报告和切分清单。
+# frozen 为 false 时任何一层的结论最多是“证据不足”，结果只作预试验。
+# 冻结：把 frozen 改为 true，再运行 `umi2robot freeze <本文件>`，版本和摘要登记进 frozen.lock。
+# 冻结后任何改动都要换一个 version（如 acc-0.2）并写明原因。pilot 之后冻结第 4 层参数，也用新版本。
+version: acc-0.1
+frozen: false
+
+scope:                                 # 数据范围
+  sources: [realomni]
+  purpose: realomni_round1             # 与 configs/qc/thresholds.yaml 的 purpose 一致
+  hands: [left, right]                 # 双手：数据集与真机都是两只手
+  data: exp001_realomni_500g
+
+processing:                            # 处理规则：只引用，版本按各文件的摘要记录
+  source: configs/sources/realomni.yaml
+  convert: configs/convert/default.yaml
+  qc: configs/qc/thresholds.yaml
+  note: 16.7 ms、50 ms、30 ms、2 s 是工程起点，不是传感器标准，见 sensitivity
+
+interfaces:                            # 模型与机器人接口，阶段 0 定好，第 3、4 层共用
+  lerobot_commit: b9cb121
+  training_config: null                # 阶段 0 填写：训练配置文件路径
+  dataset_view: round1-abs-v1          # 库里存的 state/action
+  action_processor: rel-tcp-v1         # 训练与评估时把未来位姿换成相对当前 TCP 的位姿，与世界系无关
+  state_input: null                    # 阶段 0 冻结：模型的状态输入用哪些量
+  history_frames: 2                    # 模型和基线用同样长度的历史输入
+  robot: configs/robots/bi_so101.yaml  # 两台 SO-101；底座摆放按会话实测，见 docs/ROBOT.md
+
+split:                                 # 第 3 层切分
+  unit: session
+  fractions: {train: 0.8, val: 0.1, test: 0.1}
+  seed: 20261029
+  min_sessions_per_task: 3             # 会话数达到这个数的任务整会话分配，每个任务至少一个测试会话
+  time_block: {enabled: true, gap_s: 60, min_segments: 6}   # 会话不够的任务按录制时间切块并留间隔，需要统一时钟
+  scene_holdout: {enabled: true, min_scenes: 2, pick: least_duration, overrides: {}}   # 跨场景测试
+  near_duplicate: {enabled: true, method: dhash64, max_hamming: 6, frames_per_segment: 3, action: drop_from_eval}
+
+layer3:                                # 离线学习
+  horizons_s: [0.0333, 0.5, 1.0]
+  metrics: [pos_err_m, rot_err_rad, width_err_m]
+  baselines: [hold, constant_velocity, state_only]
+  primary: {metric: pos_err_m, horizon_s: 1.0, subset: all, compare_to: all_baselines}
+  subsets:
+    moving: {speed_min_mps: 0.05}
+    static: {speed_max_mps: 0.01}
+    gripper_event: {width_rate_min_mps: 0.05, window_s: 0.5}
+  seeds: [0, 1, 2]
+  minimum_sessions: 3
+  bootstrap: {levels: [session, seed], n: 10000, alpha: 0.05}
+  decision: {rule: ci_lower_ge_delta, delta_L: null}   # 阶段 0 冻结 δ_L，单位同主指标
+  data_fraction_curve: [0.1, 0.3, 1.0]   # 按会话嵌套取子集
+
+layer4:                                # 真机价值
+  seeds: [0, 1, 2]
+  groups: {A: real_only, B: umi_then_same_real_finetune, C: real_only_compute_matched}
+  compute_relative_tolerance: 0.01  # B/C 同口径 sample_updates 容差
+  primary: success_rate
+  pairing: initial_condition           # 三组用同一批初始条件
+  order: randomized
+  blind_operator: preferred
+  tuning_budget: equal
+  checkpoint_rule: last                # 事先定好，不能按真机成功率挑
+  abort_counts_as: failure
+  pilot: {trials_per_group: null, reuse_in_formal: false, acceptance_versions: []}
+  sample_size: {alpha: 0.05, power: 0.8, n_conditions: null}   # 由 pilot 估计后填写
+  decision:
+    rule: ci_lower_ge_delta
+    delta_R: null                      # B 对 A、B 对 C 都要达到的最小成功率提升
+    m: null                            # 非劣界：增益不成立时判断 B 是否至少不比 A 差
+    S_min: null                        # A 组 pilot 成功率要落在 [S_min, 1 - S_min]，否则先调任务难度
+
+sensitivity:                           # 阈值敏感性，阶段 2 在约 10 GB 上用独立运行目录跑
+  params: [image_max_offset_ms, pose_max_span_ms, width_max_span_ms, min_segment_s]
+  factors: [0.5, 2.0]
+  data: stage2
+
+claims:
+  scope: 单臂 SO-101，右手数据，测过的任务和场景

@@ -1,0 +1,45 @@
+{
+  "checked_date": "2026-11-05",
+  "scope": "Partial public format declarations for RealOmni Gripper. This is not approval of synchronization, pose scale, TCP geometry or calibration accuracy.",
+  "timestamp": {
+    "field": "header.timestamp",
+    "unit": "ns",
+    "semantics": "header",
+    "evidence_type": "inference from the official SDK's shared Header usage and numeric conversion",
+    "reasoning": "The depth export helper reads header.timestamp and compares Header differences with millisecond thresholds multiplied by 1e6. The same DataKit aligns camera0, eef_pose and magnetic_encoder directly on their Header timestamps, without per-stream unit conversion. Together these support nanoseconds as the parsing unit; they do not measure acquisition synchronization.",
+    "sdk_commit": "f85ced63c85a9bb4aa096570ba011285674b679d",
+    "sources": [
+      "https://github.com/genrobot-ai/das-datakit/blob/f85ced63c85a9bb4aa096570ba011285674b679d/scripts/export_depth_pointcloud_ply.py",
+      "https://github.com/genrobot-ai/das-datakit/blob/f85ced63c85a9bb4aa096570ba011285674b679d/mcap_to_h5.py",
+      "https://github.com/genrobot-ai/das-datakit/blob/f85ced63c85a9bb4aa096570ba011285674b679d/utils/interpolate.py",
+      "https://github.com/genrobot-ai/das-datakit/blob/f85ced63c85a9bb4aa096570ba011285674b679d/proto/header.proto"
+    ],
+    "unverified": ["clock domain and epoch", "reset behavior", "exposure event", "cross-stream acquisition offset and drift"]
+  },
+  "pose": {
+    "reference_point": "camera0_optical_center",
+    "evidence_type": "documented definition linked by the dataset publisher",
+    "reasoning": "The official reply to dataset discussion 10 directs users to the dataset Coordinate System section, which references the Matrix Studio manual defining the local origin as camera0's optical center.",
+    "sources": [
+      "https://huggingface.co/datasets/genrobot2025/10Kh-RealOmin-OpenData/discussions/10",
+      "https://huggingface.co/datasets/genrobot2025/10Kh-RealOmin-OpenData/blob/main/README.md",
+      "https://github.com/genrobot-ai/product-docs/blob/main/docs/md-productions-das-Matrix%20Studio%20Manual-en.md",
+      "https://docs.genrobot.ai/products/matrix-studio#_5-data-instruction"
+    ],
+    "unverified": ["position length unit", "batch-specific local axes and URDF relationship", "shared world frame across both hands", "world reset and anchoring", "reference-to-TCP transform"],
+    "limitation": "A common origin does not make DAS local axes equal to the conventional optical axes. No rotation or TCP translation is inferred."
+  },
+  "camera_info": {
+    "evidence_type": "documented field format",
+    "K": "Row-major 3x3 intrinsics of the raw distorted image",
+    "D": "Distortion parameters; the model and image-mode applicability must be established separately",
+    "R": "Stereo rectification rotation",
+    "P": "Rectified image projection matrix",
+    "T_b_c": {"direction": "camera_to_base", "layout": ["tx", "ty", "tz", "qx", "qy", "qz", "qw"]},
+    "sources": [
+      "https://huggingface.co/datasets/genrobot2025/10Kh-RealOmin-OpenData/blob/main/README.md",
+      "https://github.com/genrobot-ai/das-datakit/blob/f85ced63c85a9bb4aa096570ba011285674b679d/proto/CameraCalibration.proto"
+    ],
+    "unverified": ["640x480 calibration to 1600x1300 video mapping", "missing per-device calibration", "equidistant model coefficient convention for this batch", "calibration accuracy"]
+  }
+}

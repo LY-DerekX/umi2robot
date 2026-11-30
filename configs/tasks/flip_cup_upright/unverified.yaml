@@ -1,0 +1,11 @@
+# flip_cup_upright 任务交付，型号未核实分支：只抽取并跑 L0，结论全部为 hold，不进训练库。步骤见同目录 README.md。
+id: flip_cup_upright_unknown_bimanual
+source: configs/sources/realomni.yaml
+convert: configs/convert/default.yaml
+qc: configs/qc/realomni_raw_rgb.yaml
+data:
+  root: RealOmni UMI data
+  manifest: configs/tasks/flip_cup_upright/unverified.csv
+hash_raw_content: true
+workers: 4
+run_root: ../../../runs

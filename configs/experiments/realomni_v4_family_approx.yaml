@@ -1,0 +1,16 @@
+# 全部明确标识为 V4 的 RealOmni 录制，近似 TCP 与按型号的时间修正，用于离线训练；不代表物理标定。
+# 先 --stages 1（19 份试跑），确认后 --stages 1 2。运行目录在 ext4 上。
+id: realomni_v4_family_approximate
+source: configs/sources/realomni_v4_family_approx.yaml
+convert: configs/convert/realomni_v4_family_approx.yaml
+qc: configs/qc/realomni_v4_approx.yaml
+robot_qc:
+  config: configs/robot_qc/bi_so101_pilot.yaml
+data:
+  root: RealOmni UMI data
+  manifest: configs/manifests/realomni_v4_family.csv
+hash_raw_content: true
+workers: 16
+run_root: ../../runs
+acceptance:
+  config: configs/acceptance/acc-v4-family-approx-0.1.yaml

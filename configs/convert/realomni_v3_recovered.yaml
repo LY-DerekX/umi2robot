@@ -1,0 +1,55 @@
+fps: 30
+clock:
+  reference: null
+image:
+  max_offset_ms: 16.7
+  size:
+  - 400
+  - 324
+interpolation:
+  position: linear
+  rotation: slerp
+  gripper: linear
+  pose_max_span_ms: 50
+  width_max_span_ms: 30
+segmentation:
+  gap_ms: 50
+  reset_jump_m: 0.05
+  min_segment_s: 2.0
+view:
+  version: v3-recovered-origin-time-abs-v1
+  state:
+  - tcp_xyz
+  - rot6d_first_two_columns
+  - gripper_width
+  action: future_state
+  offset_frames: 1
+  latency_ms: 0
+  tail: drop
+lerobot:
+  robot_type: das_gripper
+  image_key: observation.images.wrist
+  use_videos: true
+  workers: 8
+  recompute_quantile_stats: true
+  streaming_encoding: true
+  encoder_threads: 2
+allow_approximate_tcp: true
+skip_image_quantiles: true
+empirical_alignment:
+  version: realomni-v3-recovered-relative-time-1
+  status: estimated_relative_alignment
+  scope: device
+  device_version: V3
+  reference_clock: realomni_recorded_header
+  offsets_ns:
+    image.left: -33000000
+    image.right: -33000000
+    width.left: 12000000
+    width.right: 12000000
+  method: Add the measured V3 recording-family offset once to the corresponding Header stream. The source manifest
+    restricts this application to recovered paired recordings.
+  limitations:
+  - 运动和遮挡影响单只手的估计精度。时间修正只在选定录制中抽样核验。
+  - 物理曝光时间、硬件时钟误差和逐录制残差未标定。
+  basis: evidence/sources/realomni_v3_recovered_timing.json

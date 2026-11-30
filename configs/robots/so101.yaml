@@ -1,0 +1,59 @@
+# SO-101 运动学与夹爪（v0.3）。标 null 的项要在真机上标定后填写，见 docs/ROBOT.md
+robot: so101
+# 官方 SO-ARM100@a758567 的 so101_new_calib.urdf 副本（Apache-2.0，见 third_party/README.md；md5 308645ed）。只用运动学，网格文件未随附
+urdf: ../../third_party/SO-ARM100/Simulation/SO101/so101_new_calib.urdf
+urdf_sha256: 3a65d2d35e68a8d2f0c2cc176d19b884506543c93ba72980145b80abe276022c
+# 下面三项已对照 so101_new_calib.urdf（md5 308645ed）核对：链上是这 5 个关节，夹爪关节 gripper 不在这条链上。
+# 在这份 URDF 上 IK 往返 50 组随机关节角全部收敛（位置误差小于 0.1 mm）。和 LeRobot 运动学的互核在阶段 0 做
+base_link: base_link
+tip_link: gripper_frame_link             # LeRobot 运动学默认的末端坐标系。按官方网格核对：它在固定夹指的内侧面（指垫落位面）上，离指尖约 6 mm，不在两指中间
+arm_joints: [shoulder_pan, shoulder_lift, elbow_flex, wrist_flex, wrist_roll]   # 链上活动关节的顺序
+# TCP = 两个指垫面之间的中点：tip_link 原点沿固定指垫面的法线外移“一片指垫的厚度 + 半个开口”，随开口变化。
+# SO-101 一个夹指固定、一个转动，两指中点不是固定点，填一个固定的 tcp_offset_m 只能在一个开口下对上。
+tcp: pad_midpoint
+# TCP 的坐标轴与数据侧（RealOmni V4 候选 TCP）含义一致：x 沿夹指指向指尖，y 从右指垫指向左指垫，z 朝腕部相机一侧。
+# 对 SO-101：x = tip_link 的 +z，y = tip_link 的 +x（从活动夹指指向固定夹指，固定夹指相当于左指垫），z = tip_link 的 +y。
+# z 的正方向按官方腕部相机支架装上后的位置定：夹爪本体上能看到活动夹指 4 颗舵盘螺丝的那一面。相机装在另一面时改成 [0.5, -0.5, 0.5, 0.5]。
+# 2026-11-19 对照实物照片核对过：这条臂的相机就装在这一面，带 4 颗舵盘螺丝的是活动夹指。
+# 由 scripts/so101_tcp_axes.py 导出，见 evidence/sources/so101_tcp_axes.json
+tcp_rotation_xyzw: [-0.5, -0.5, -0.5, 0.5]
+joint_units: degrees                   # 与 LeRobot 采集时的归一化方式一致
+# 关节零位：LeRobot 角度制以每个关节校准范围的中点为 0°，so101_new_calib.urdf 的零位也是各关节活动范围的中点。
+# 肩转、肩抬、肘、腕屈按这个官方约定，不加修正。这只是约定上的一致：校准时哪个关节没有转到两端，它的 0° 就会偏。
+# 已知这条臂的肩抬、肘、腕屈里至少有一个是偏的：底座直接固定在桌面上，按现在的模型，录制数据里指尖在 26–30 cm 处却会低于桌面约 45 mm。
+# 只修肩抬要约 −8°，只修肘要约 −12°，数据分不出各偏多少，所以这里没有填猜的数；要用 scripts/so101_hardware_check.py touch 在真机上量。
+# 腕转不适用这个约定：LeRobot 标定不扫腕转的范围，它的 0° 就是标定“中间姿态”时夹爪的朝向。这条臂录的数据
+# （DerekLX/lerobot_tableclean）里腕转读数一直在 0° 附近（中位数 −0.9°），头部和腕部相机的画面都显示这时腕部相机在夹爪正上方；
+# 而 URDF 的 0° 是相机在夹爪侧面，相机朝上对应 URDF 的 −87.2°。所以腕转加 −87.2° 的修正（URDF 关节角 = 读数 + 修正量）。
+# 这个值按画面只能定到 ±10° 左右，要在真机上把夹爪摆平后读腕转读数来定准。依据见 evidence/reviews/so101_tableclean_wrist_roll.json
+joint_zero_offsets:
+  wrist_roll: -87.2
+# 夹爪：LeRobot 把夹爪读数归一化成 0–100（标定时手动合到底和开到最大的两端），与电机刻度线性，也就与夹指转角线性。
+# 转角到开口按夹指几何换算（model: jaw）；开口沿固定指垫面的法线量，定义和公式见 docs/ROBOT.md。
+gripper:
+  model: jaw
+  joint: gripper
+  geometry:                              # 官方 CAD（URDF 和夹指网格），由 scripts/so101_gripper_geometry.py 导出，见 evidence/sources/so101_gripper_geometry.json
+    fixed_face_to_pivot_m: 0.0281        # 夹指转轴到固定夹指内侧面
+    pivot_to_moving_face_m: 0.0123       # 夹指转轴到活动夹指内侧面
+    pivot_to_station_m: 0.074727         # 夹指转轴到 tip_link 原点，沿固定面方向
+    moving_tip_m: 0.08109                # 活动夹指内侧面上，转轴垂足到指尖
+    fixed_tip_beyond_station_m: 0.005866 # 固定夹指的指尖超出 tip_link 原点的长度；只在标定时换算“指尖到指尖”的测量值
+    fixed_tip_centre_tip_m: [0.00216, 0.0, 0.0063]   # 固定夹指指尖端面的中心（tip_link 坐标系）；真机核对时用这个点去碰标记点
+    closing_axis_tip: [-1.0, 0.0, 0.0]   # tip_link 坐标系里，从固定指垫面指向活动夹指的方向
+  raw_closed: 0.0                        # LeRobot 夹爪读数的两端
+  raw_open: 100.0
+  # 下面三项每条臂不同，由 scripts/calibrate_so101_gripper.py 算出（两条臂见 bi_so101.yaml）。
+  # 这里是 determ_follower_arm 这条臂：LeRobot 校准文件 calibration/determ_follower_arm.json 里夹爪行程 1474 个刻度（129.55°），
+  # 校准在贴防滑垫之前做，按不贴垫使用；读数 0 取两指碰到的角度（CAD 上是 −11.41°）。没有多余的测量核对过，
+  # 假设校准时夹爪合到了两指碰到。重新校准或贴垫后要重算：
+  #   python scripts/calibrate_so101_gripper.py --lerobot-calibration configs/robots/calibration/determ_follower_arm.json --pad-mm 0 --touch 0
+  angle_closed_deg: -11.411              # 读数为 raw_closed 时的夹指转角
+  angle_open_deg: 118.14                 # 读数为 raw_open 时的夹指转角
+  pad_thickness_m: 0.0                   # 每片防滑垫的厚度；没贴填 0
+ik:                                    # 5 自由度到不了任意 6 自由度位姿，按加权误差求最接近的解并记录残差
+  rot_weight: 0.3
+  max_iters: 200
+  tol_pos: 0.002
+  tol_rot: 0.05
+  damping: 0.01

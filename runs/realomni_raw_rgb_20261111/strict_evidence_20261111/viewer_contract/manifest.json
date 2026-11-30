@@ -1,0 +1,37 @@
+{
+  "source": {
+    "url": "https://monitor.genrobot.click/assets/MonitorPane-197b042f.js",
+    "local_path": "/tmp/ego_monitor_MonitorPane.js",
+    "bytes": 2779894,
+    "sha256": "37053c5ad8a932bbdead9125956f4ae091894aa78de031f7ff70c886cf2e0023"
+  },
+  "sections": [
+    {
+      "id": "base_link_metres_plot",
+      "source_character_offset_start": 1822119,
+      "source_character_offset_end": 1824731,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/base_link_metres_plot.txt",
+      "excerpt_sha256": "18e07ada8ed97d8276bdb53d3765493fa4e17105daa23d2f47dea4eff29f5813"
+    },
+    {
+      "id": "robot_loading_no_rescale",
+      "source_character_offset_start": 2315282,
+      "source_character_offset_end": 2316560,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/robot_loading_no_rescale.txt",
+      "excerpt_sha256": "6e67dab0e52d6d37bdcf3abd922bead7b9c733f8a92af4c0e3a0af462d6b5829"
+    },
+    {
+      "id": "raw_base_link_pose_applied",
+      "source_character_offset_start": 2445449,
+      "source_character_offset_end": 2447166,
+      "excerpt_path": "/tmp/ego_v4_viewer_contract/raw_base_link_pose_applied.txt",
+      "excerpt_sha256": "be1f141eb063a522e7e3c4605e167c4cf2b5dd4f0c01bc287d645ad1b7d8c22a"
+    }
+  ],
+  "producer_cross_reference": {
+    "local_path": "/tmp/realomni-matrix-source-0210/55/build/src/merge_odom_to_mcap.py",
+    "sha256": "d75751f19030b52d6cf55b98c49db97c7558de3b7cda31cbb3dde96d7dfe7c8b",
+    "note": "Docker image provenance is tracked by resolve_pose_time agent; this file contains explicit m/s trajectory validation and unscaled RobotInfo/PoseInFrame generation."
+  },
+  "scope": "Explicit known-V4 pilot only. Viewer plot explicitly labels baseLink X/Y in metres. Unknown device recordings not covered; no accuracy or physical synchrony claim. Full raw base_link/eef_pose equality is separately audited."
+}

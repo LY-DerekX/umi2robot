@@ -1,0 +1,32 @@
+# 两台 SO-101（LeRobot bi_so_follower）。两条臂共用 so101.yaml 的运动学与执行限值，夹爪标定不同时在 arms 下覆盖。
+# 底座摆放不固定：每次开机用同一组标记点做两底座标定（robot/bimanual.py），标定文件跟着这次运行记录，不写在这里，
+# 也不进模型输入。策略输出的是相对各臂当前 TCP 的目标，两底座的相对位置只用于两臂间距检查。
+robot: bi_so101
+arm_config: so101.yaml
+hands: [left, right]                   # 与数据集 state/action 的手顺序一致
+# 两条臂硬件相同（使用者确认）。到目前为止只用过一条臂（determ_follower_arm），另一条臂还没有做过 LeRobot 标定，
+# 夹爪标定和关节零位修正先沿用 so101.yaml 里这条臂的值；它标定之后必须换成它自己的。
+# 哪条臂有了自己的 LeRobot 校准文件或实测值，用 scripts/calibrate_so101_gripper.py 算出后在它下面覆盖，例如：
+#   left: {gripper: {angle_closed_deg: ..., angle_open_deg: ..., pad_thickness_m: ...}}
+arms:
+  left: {}
+  right: {}
+base_calibration:                      # 每次开机：两臂 TCP 依次触碰同一组标记点，Kabsch 求两底座变换并记残差
+  method: shared_touch_points
+  min_points: 4                        # 至少 3 个且不共线；取 4 个以上才看得出残差
+  max_rms_m: null                      # 阶段 0 定：标定残差上限，超过就重标
+clearance_m: null                      # 阶段 0 定：两臂连杆折线之间的最小距离，必须包含连杆半径和余量；不是碰撞认证
+# 腕部相机装在夹爪本体上 TCP +z 的那一面（不装在活动夹指上），画面里固定夹指在左、活动夹指在右，和 DAS camera0 的视角一致。
+# 官方支架（SO101_Wrist_Cam_Hex-Nut_Mount）按 CAD 算，相机安装板中心在 TCP 后方约 101 mm、上方约 72 mm，向前下方 25° 看；
+# DAS 的相机在 TCP 后方 80 mm、上方 64 mm，向前下方 15° 看。数值见 evidence/sources/so101_tcp_axes.json，不是标定结果。
+# 两条臂都用官方支架，下面登记的是 CAD 名义值（开口为 0 时），相机坐标系按 x 向画面右、y 向画面下、z 向前。
+# 平移取的是支架上相机安装板的中心，镜头的光心还要再往前几毫米到一两厘米；目前没有代码用到这个值。
+# 用过的那条臂录的数据里，画面是正的，固定夹指在左，与这里的朝向一致（evidence/reviews/so101_tableclean_wrist_roll.json）。
+camera:
+  T_tcp_camera:
+    left: &official_wrist_camera [[0.0, -0.4226, 0.9063, -0.10097], [-1, 0.0, 0.0, -0.01038], [0.0, -0.9063, -0.4226, 0.07166], [0.0, 0.0, 0.0, 1]]
+    right: *official_wrist_camera
+lerobot:                               # 真机连接参数，按本机硬件填写
+  robot_type: bi_so_follower
+  left_arm_port: null
+  right_arm_port: null

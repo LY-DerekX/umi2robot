@@ -1,0 +1,60 @@
+name: realomni
+adapter_version: realomni-stream-v2
+root: RealOmni UMI data
+manifest: configs/manifests/realomni_v3_recovered.csv
+scene_dirs:
+- bedroom
+- kitchen
+- living_room
+- study
+device_version: unknown
+session:
+  gap_s: 1800
+hands:
+  left: robot0
+  right: robot1
+use_hands:
+- left
+- right
+topics:
+  image: /{robot}/sensor/camera0/compressed
+  pose: /{robot}/vio/eef_pose
+  gripper: /{robot}/sensor/magnetic_encoder
+  imu: /{robot}/sensor/imu
+timestamp:
+  field: header.timestamp
+  duplicate_policy: invalidate_group
+  unit: ns
+  semantics: header
+  clock: realomni_recorded_header
+  verified: true
+  basis: evidence/sources/realomni_v3_recovered_timing.json
+reference_clock: realomni_recorded_header
+clocks:
+  realomni_recorded_header:
+    description: 两手图像、位姿与开口使用的 MCAP Header 纳秒坐标
+    method: source_specification
+    verified: true
+    basis: evidence/sources/realomni_v3_recovered_timing.json
+camera:
+  codec: h264
+  decoder: h264_cuvid
+  model: unknown
+  K: null
+  unresolved: true
+  basis: evidence/sources/realomni_public_contract.json
+gripper:
+  unit: m
+  scale: 1.0
+  offset: 0.0
+  basis: evidence/sources/realomni_gripper_unit.json
+pose:
+  unit: m
+  reference: camera0_optical_center
+  world_frame: world
+  basis: evidence/sources/realomni_v3_recovered_timing.json
+read_imu: false
+imu_unit: unknown
+tcp_model_file: configs/tcp/realomni_v3_recovered_candidate.json
+device_identity:
+  method: v3_ordered_camera_pair

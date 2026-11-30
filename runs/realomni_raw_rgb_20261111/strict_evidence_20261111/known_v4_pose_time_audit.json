@@ -1,0 +1,364 @@
+{
+  "path": "RealOmni ego data/[STAGE 3]/domestic_services/living_room/jewelry_organization/organize_jewelry/0001/d984ac0759394828bb8ab835a5d1a4d5.mcap",
+  "scope": "full message pass on selected required topics and relative pose; protobuf header and frame fields only, no image bytes output",
+  "topics": {
+    "/robot0/sensor/camera0/compressed": {
+      "count": 1064,
+      "frame_ids": {
+        "das_center_optical_frame": 1064
+      },
+      "header_versions": {
+        "": 1064
+      },
+      "module_names": {
+        "CAMERA": 1064
+      },
+      "header_log_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1064
+          ]
+        ]
+      },
+      "header_publish_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1064
+          ]
+        ]
+      },
+      "first_metadata": {
+        "frame_id": "das_center_optical_frame",
+        "header": {
+          "module_name": "CAMERA",
+          "sequence_num": 402901,
+          "timestamp": 1772782647267424000
+        }
+      },
+      "min_t_ns": 1772782647267424000,
+      "max_t_ns": 1772782682702115000
+    },
+    "/robot0/vio/eef_pose": {
+      "count": 1063,
+      "frame_ids": {
+        "world": 1063
+      },
+      "header_versions": {
+        "unknown": 1063
+      },
+      "module_names": {
+        "VIO": 1063
+      },
+      "header_log_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1063
+          ]
+        ]
+      },
+      "header_publish_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1063
+          ]
+        ]
+      },
+      "first_metadata": {
+        "frame_id": "world",
+        "header": {
+          "module_name": "VIO",
+          "timestamp": 1772782647270704896,
+          "topic_name": "/robot0/vio/eef_pose",
+          "expect_hz": 29.998898372657653,
+          "version": "unknown"
+        }
+      },
+      "min_t_ns": 1772782647270704896,
+      "max_t_ns": 1772782682672004864
+    },
+    "/robot0/vio/relative_eef_pose": {
+      "count": 1063,
+      "frame_ids": {
+        "body": 1063
+      },
+      "header_versions": {
+        "unknown": 1063
+      },
+      "module_names": {
+        "VIO": 1063
+      },
+      "header_log_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1063
+          ]
+        ]
+      },
+      "header_publish_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1063
+          ]
+        ]
+      },
+      "first_metadata": {
+        "frame_id": "body",
+        "header": {
+          "module_name": "VIO",
+          "timestamp": 1772782647270704896,
+          "topic_name": "/robot0/vio/relative_eef_pose",
+          "expect_hz": 29.998898372657653,
+          "version": "unknown"
+        }
+      },
+      "min_t_ns": 1772782647270704896,
+      "max_t_ns": 1772782682672004864
+    },
+    "/robot1/sensor/camera0/compressed": {
+      "count": 1064,
+      "frame_ids": {
+        "das_center_optical_frame": 1064
+      },
+      "header_versions": {
+        "": 1064
+      },
+      "module_names": {
+        "CAMERA": 1064
+      },
+      "header_log_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1064
+          ]
+        ]
+      },
+      "header_publish_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1064
+          ]
+        ]
+      },
+      "first_metadata": {
+        "frame_id": "das_center_optical_frame",
+        "header": {
+          "module_name": "CAMERA",
+          "sequence_num": 403122,
+          "timestamp": 1772782647280625000
+        }
+      },
+      "min_t_ns": 1772782647280625000,
+      "max_t_ns": 1772782682715455000
+    },
+    "/robot1/vio/eef_pose": {
+      "count": 1063,
+      "frame_ids": {
+        "world": 1063
+      },
+      "header_versions": {
+        "unknown": 1063
+      },
+      "module_names": {
+        "VIO": 1063
+      },
+      "header_log_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1063
+          ]
+        ]
+      },
+      "header_publish_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1063
+          ]
+        ]
+      },
+      "first_metadata": {
+        "frame_id": "world",
+        "header": {
+          "module_name": "VIO",
+          "timestamp": 1772782647283931136,
+          "topic_name": "/robot0/vio/eef_pose",
+          "expect_hz": 29.99873740907231,
+          "version": "unknown"
+        }
+      },
+      "min_t_ns": 1772782647283931136,
+      "max_t_ns": 1772782682685421056
+    },
+    "/robot1/vio/relative_eef_pose": {
+      "count": 1063,
+      "frame_ids": {
+        "body": 1063
+      },
+      "header_versions": {
+        "unknown": 1063
+      },
+      "module_names": {
+        "VIO": 1063
+      },
+      "header_log_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1063
+          ]
+        ]
+      },
+      "header_publish_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1063
+          ]
+        ]
+      },
+      "first_metadata": {
+        "frame_id": "body",
+        "header": {
+          "module_name": "VIO",
+          "timestamp": 1772782647283931136,
+          "topic_name": "/robot0/vio/relative_eef_pose",
+          "expect_hz": 29.99873740907231,
+          "version": "unknown"
+        }
+      },
+      "min_t_ns": 1772782647283931136,
+      "max_t_ns": 1772782682685421056
+    },
+    "/robot0/sensor/magnetic_encoder": {
+      "count": 1775,
+      "frame_ids": {
+        "": 1775
+      },
+      "header_versions": {
+        "": 1775
+      },
+      "module_names": {
+        "": 1775
+      },
+      "header_log_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1775
+          ]
+        ]
+      },
+      "header_publish_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1775
+          ]
+        ]
+      },
+      "first_metadata": {
+        "frame_id": "",
+        "header": {
+          "sequence_num": 7,
+          "timestamp": 1772782647285281000
+        }
+      },
+      "min_t_ns": 1772782647285281000,
+      "max_t_ns": 1772782682765304000
+    },
+    "/robot1/sensor/magnetic_encoder": {
+      "count": 1774,
+      "frame_ids": {
+        "": 1774
+      },
+      "header_versions": {
+        "": 1774
+      },
+      "module_names": {
+        "": 1774
+      },
+      "header_log_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1774
+          ]
+        ]
+      },
+      "header_publish_delta_ns": {
+        "min": 0,
+        "max": 0,
+        "distinct": 1,
+        "most_common": [
+          [
+            0,
+            1774
+          ]
+        ]
+      },
+      "first_metadata": {
+        "frame_id": "",
+        "header": {
+          "sequence_num": 8,
+          "timestamp": 1772782647298085000
+        }
+      },
+      "min_t_ns": 1772782647298085000,
+      "max_t_ns": 1772782682758091000
+    }
+  }
+}

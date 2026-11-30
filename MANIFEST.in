@@ -1,0 +1,9 @@
+recursive-include configs *.yaml *.json *.lock *.csv *.jsonl *.md
+recursive-include docs *.md *.png *.json *.txt *.html
+recursive-include tests *.py
+recursive-include evidence *.yaml *.yml *.json *.jsonl *.png
+recursive-include scripts *.py *.sh
+recursive-include third_party *.md *.urdf LICENSE
+include requirements.txt
+include README.md
+include setup.py

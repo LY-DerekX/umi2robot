@@ -1,0 +1,15 @@
+# 用户接受的数据内近似 TCP 处理；独立用途及运行目录，不混用严格标定结论。
+id: realomni_v4_d984ac_approximate
+source: configs/sources/realomni_known_v4_d984ac_approx.yaml
+convert: configs/convert/realomni_v4_approx.yaml
+qc: configs/qc/realomni_v4_approx.yaml
+robot_qc:
+  config: configs/robot_qc/bi_so101_pilot.yaml
+data:
+  root: RealOmni UMI data
+  manifest: configs/manifests/realomni_known_v4_d984ac.csv
+hash_raw_content: true
+workers: 1
+run_root: ../../runs
+acceptance:
+  config: configs/acceptance/acc-v4-approx-0.1.yaml

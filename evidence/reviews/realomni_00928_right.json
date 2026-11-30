@@ -1,0 +1,38 @@
+{
+  "recording_id": "6bf2e0a7eca642c222e2",
+  "relative_path": "Organize_Clutter/desktop_object_sorting/00002/00928.mcap",
+  "source_sha256": "88d183f8261e9f67d295f1901077c90b6fb67d7ad4217ef05deef74b7045c72c",
+  "hand": "right",
+  "image_topic": "/robot1/sensor/camera0/compressed",
+  "encoder_topic": "/robot1/sensor/magnetic_encoder",
+  "review_date": "2026-11-05",
+  "reviewer": "Codex visual inspection",
+  "label": "sensor_fault",
+  "observation": "The visible gripper pads have different separations while gripping different objects in frames 300 and 600; all 1960 recorded opening samples are identical.",
+  "encoder": {
+    "samples": 1960,
+    "min_m": 0.10300199687480927,
+    "max_m": 0.10300199687480927
+  },
+  "limitations": [
+    "sensor_fault denotes unusable opening data; the hardware/recording/mapping root cause has not been diagnosed.",
+    "Frame time offsets are recorded header-time differences, not a verified exposure clock.",
+    "This annotation applies only to the source file digest above."
+  ],
+  "frames": [
+    {
+      "decoded_display_frame_index": 300,
+      "relative_header_time_s": 10.000609,
+      "image": "evidence/reviews/realomni_00928_right_0300.png",
+      "sha256": "1406a7332998d64d8c69c53f2f63b883edbabbdaa9d3ddb74596fd4866dafbd8",
+      "altered": false
+    },
+    {
+      "decoded_display_frame_index": 600,
+      "relative_header_time_s": 20.001242,
+      "image": "evidence/reviews/realomni_00928_right_0600.png",
+      "sha256": "f8309750e3b6ce8a8f2259f35445053e18f74a806e8f08a1c609c96c9a6d3d97",
+      "altered": false
+    }
+  ]
+}

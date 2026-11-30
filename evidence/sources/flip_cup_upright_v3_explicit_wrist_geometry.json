@@ -1,0 +1,1129 @@
+[
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/000d56366de24495968514f6c9c41006.mcap",
+    "sha256": "ee357e9426f4a7de7baea4abdd6403d4aab4ad588accd568f0e3f9b0852130b7",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 52,
+      "width_range_m": [
+        0.07052653696211197,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 2.840905378247392,
+      "p90_error_at_400px": 17.31309361357366
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 54,
+      "median_outline_mean_distance_px": 1.177734375,
+      "control_minus12_px": 1.9599609375,
+      "control_plus12_px": 2.5087890625
+    },
+    "independent_aperture": {
+      "count": 27,
+      "width_range_m": [
+        0.07052653696211197,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 2.4502693524663073,
+      "p90_abs_error_px": 17.191600417358572,
+      "errors_over_16px": 4
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/000d56366de24495968514f6c9c41006.mcap",
+    "hand": 1,
+    "evidence": "error",
+    "error": "cannot unpack non-iterable NoneType object"
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/0f2d854d4a4142369854af82a719ae29.mcap",
+    "sha256": "d6b7b3e625dc9b211378ae33279681da5de95981675367759cc13a4a03b49c3e",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 42,
+      "width_range_m": [
+        0.10234705891792949,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 3.070018895221332,
+      "p90_error_at_400px": 6.390601984597767
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 54,
+      "median_outline_mean_distance_px": 1.7763671875,
+      "control_minus12_px": 2.662109375,
+      "control_plus12_px": 2.53125
+    },
+    "independent_aperture": {
+      "count": 22,
+      "width_range_m": [
+        0.10234705891792949,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 3.0214502425326515,
+      "p90_abs_error_px": 7.015421864782384,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/0f2d854d4a4142369854af82a719ae29.mcap",
+    "hand": 1,
+    "evidence": "error",
+    "error": "cannot unpack non-iterable NoneType object"
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/12f0b74fefef4468a891c008d00e814a.mcap",
+    "sha256": "564f54af5f995399e1067ecc93bc732f76920e1046e692ec22153d0f0e21b73f",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 32,
+      "width_range_m": [
+        0.06337898224592209,
+        0.10299961321111147
+      ],
+      "median_error_at_400px": 2.311413778972731,
+      "p90_error_at_400px": 3.9096973623248035
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 44,
+      "median_outline_mean_distance_px": 1.21826171875,
+      "control_minus12_px": 2.0029296875,
+      "control_plus12_px": 2.0361328125
+    },
+    "independent_aperture": {
+      "count": 18,
+      "width_range_m": [
+        0.06337898224592209,
+        0.10299961321111147
+      ],
+      "median_abs_error_px": 0.4193001797810041,
+      "p90_abs_error_px": 1.1698157756087229,
+      "errors_over_16px": 1
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/12f0b74fefef4468a891c008d00e814a.mcap",
+    "sha256": "564f54af5f995399e1067ecc93bc732f76920e1046e692ec22153d0f0e21b73f",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 32,
+      "width_range_m": [
+        0.06152476742863655,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 2.6423118172444475,
+      "p90_error_at_400px": 10.203013160749919
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 46,
+      "median_outline_mean_distance_px": 0.8056640625,
+      "control_minus12_px": 2.296875,
+      "control_plus12_px": 2.130859375
+    },
+    "independent_aperture": {
+      "count": 19,
+      "width_range_m": [
+        0.06152476742863655,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 1.7693452560098422,
+      "p90_abs_error_px": 13.510312902272801,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/159e29aaaba245d59362bdc9b1b432e5.mcap",
+    "sha256": "189454e6ce37376548386fa8017c32c56104869c0772472fd97b124b7dce16dd",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 32,
+      "width_range_m": [
+        0.06348735839128494,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 2.2971811316536987,
+      "p90_error_at_400px": 8.543521018086201
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 44,
+      "median_outline_mean_distance_px": 1.19970703125,
+      "control_minus12_px": 1.97412109375,
+      "control_plus12_px": 2.1171875
+    },
+    "independent_aperture": {
+      "count": 17,
+      "width_range_m": [
+        0.10275387763977051,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 0.48631953127539873,
+      "p90_abs_error_px": 1.3825433861779406,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/159e29aaaba245d59362bdc9b1b432e5.mcap",
+    "sha256": "189454e6ce37376548386fa8017c32c56104869c0772472fd97b124b7dce16dd",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 24,
+      "width_range_m": [
+        0.10300199687480927,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 1.988905174676408,
+      "p90_error_at_400px": 2.2859071537438727
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 44,
+      "median_outline_mean_distance_px": 0.748779296875,
+      "control_minus12_px": 2.658203125,
+      "control_plus12_px": 2.2060546875
+    },
+    "independent_aperture": {
+      "count": 18,
+      "width_range_m": [
+        0.06144119054079056,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 2.136678434511964,
+      "p90_abs_error_px": 14.391095786860197,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/31f4fd1a09ac492dad6ea24f647eaa12.mcap",
+    "sha256": "90fd29efbda12418e709877e9b7efa95c42bd3f1fe3ebec1324e1267bb93761e",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 42,
+      "width_range_m": [
+        0.10243858397006989,
+        0.10298263281583786
+      ],
+      "median_error_at_400px": 3.083771809086331,
+      "p90_error_at_400px": 6.238253985014875
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 58,
+      "median_outline_mean_distance_px": 2.37890625,
+      "control_minus12_px": 2.6259765625,
+      "control_plus12_px": 2.43359375
+    },
+    "independent_aperture": {
+      "count": 22,
+      "width_range_m": [
+        0.1023559638796796,
+        0.10298263281583786
+      ],
+      "median_abs_error_px": 2.6437908678312994,
+      "p90_abs_error_px": 5.4875166382727745,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/31f4fd1a09ac492dad6ea24f647eaa12.mcap",
+    "hand": 1,
+    "evidence": "error",
+    "error": "cannot unpack non-iterable NoneType object"
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/3f50f9e0850a4fab840ab101d4b2b17a.mcap",
+    "sha256": "ffa04f1d8d956eed699cd0a23be895188f5f144444f609d1b252acc317ff5298",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 36,
+      "width_range_m": [
+        0.08080158170282488,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 1.9316061601782288,
+      "p90_error_at_400px": 16.552597799685792
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 54,
+      "median_outline_mean_distance_px": 1.5048828125,
+      "control_minus12_px": 2.1171875,
+      "control_plus12_px": 1.73828125
+    },
+    "independent_aperture": {
+      "count": 25,
+      "width_range_m": [
+        0.08073910768684632,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 0.6959185554930798,
+      "p90_abs_error_px": 1.0447589322334523,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/3f50f9e0850a4fab840ab101d4b2b17a.mcap",
+    "sha256": "ffa04f1d8d956eed699cd0a23be895188f5f144444f609d1b252acc317ff5298",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 20,
+      "width_range_m": [
+        0.08379796408288054,
+        0.08525210618972778
+      ],
+      "median_error_at_400px": 2.622025022491828,
+      "p90_error_at_400px": 6.199458433711179
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 58,
+      "median_outline_mean_distance_px": 1.1923828125,
+      "control_minus12_px": 1.5185546875,
+      "control_plus12_px": 1.37890625
+    },
+    "independent_aperture": {
+      "count": 21,
+      "width_range_m": [
+        0.08150115609169006,
+        0.08525210618972778
+      ],
+      "median_abs_error_px": 2.6824942904581235,
+      "p90_abs_error_px": 6.285018725999009,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/4b2aff5deef749d88f22ccd2bebba958.mcap",
+    "sha256": "4e9f66ab85e97432c0c15d7b696930f9bf22151eae3fc3a6c0b59cf4a1673981",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 44,
+      "width_range_m": [
+        0.05523791164159775,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 3.1584754219829856,
+      "p90_error_at_400px": 5.712716305504437
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 52,
+      "median_outline_mean_distance_px": 1.3857421875,
+      "control_minus12_px": 2.7109375,
+      "control_plus12_px": 2.46484375
+    },
+    "independent_aperture": {
+      "count": 26,
+      "width_range_m": [
+        0.05523791164159775,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 2.8239807190743704,
+      "p90_abs_error_px": 6.3345629480702,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/4b2aff5deef749d88f22ccd2bebba958.mcap",
+    "hand": 1,
+    "evidence": "error",
+    "error": "cannot unpack non-iterable NoneType object"
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/601f9c4bac734d62887077b1d794ed11.mcap",
+    "sha256": "69db552ee887736264eeadaacd5f841182ab63f4b9b4469e9faf4f6166a22f9d",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 16,
+      "width_range_m": [
+        0.06095941364765167,
+        0.10283679515123367
+      ],
+      "median_error_at_400px": 11.274180800788606,
+      "p90_error_at_400px": 12.419418928999198
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 50,
+      "median_outline_mean_distance_px": 1.21923828125,
+      "control_minus12_px": 1.77001953125,
+      "control_plus12_px": 2.138671875
+    },
+    "independent_aperture": {
+      "count": 25,
+      "width_range_m": [
+        0.06095941364765167,
+        0.10284599661827087
+      ],
+      "median_abs_error_px": 5.480266394816397,
+      "p90_abs_error_px": 14.512963159685569,
+      "errors_over_16px": 1
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/601f9c4bac734d62887077b1d794ed11.mcap",
+    "sha256": "69db552ee887736264eeadaacd5f841182ab63f4b9b4469e9faf4f6166a22f9d",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 22,
+      "width_range_m": [
+        0.05927304872436731,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 2.5953466760823005,
+      "p90_error_at_400px": 6.621108342901777
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 48,
+      "median_outline_mean_distance_px": 0.7763671875,
+      "control_minus12_px": 2.564453125,
+      "control_plus12_px": 2.34765625
+    },
+    "independent_aperture": {
+      "count": 16,
+      "width_range_m": [
+        0.05927304872436731,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 1.5575467508370195,
+      "p90_abs_error_px": 9.055423024411184,
+      "errors_over_16px": 1
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/65fa914967434738a43b616ecd3d46ef.mcap",
+    "sha256": "63ccda8483a2db4cb4e421bb990ca1d2138e24dc3bf410903fef2b9be3f6503b",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 34,
+      "width_range_m": [
+        0.0635610053869875,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 2.0155833469330475,
+      "p90_error_at_400px": 5.7220759022866226
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 54,
+      "median_outline_mean_distance_px": 1.19677734375,
+      "control_minus12_px": 1.95751953125,
+      "control_plus12_px": 2.009765625
+    },
+    "independent_aperture": {
+      "count": 23,
+      "width_range_m": [
+        0.0635610053869875,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 0.7070479857523253,
+      "p90_abs_error_px": 1.2238027870718668,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/65fa914967434738a43b616ecd3d46ef.mcap",
+    "sha256": "63ccda8483a2db4cb4e421bb990ca1d2138e24dc3bf410903fef2b9be3f6503b",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 28,
+      "width_range_m": [
+        0.06133369728922844,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 2.072339990423993,
+      "p90_error_at_400px": 15.265523430163407
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 48,
+      "median_outline_mean_distance_px": 0.73486328125,
+      "control_minus12_px": 2.5439453125,
+      "control_plus12_px": 2.1865234375
+    },
+    "independent_aperture": {
+      "count": 19,
+      "width_range_m": [
+        0.06135760247707367,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 2.003985782106497,
+      "p90_abs_error_px": 18.085937284574317,
+      "errors_over_16px": 3
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/90ff696baf0a4d4f85d2e0bec6b3ba91.mcap",
+    "sha256": "190ee29baecfab938171087b8d73618c4c4540267c0081cebc157c670707566f",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 30,
+      "width_range_m": [
+        0.06902378797531128,
+        0.10282757878303528
+      ],
+      "median_error_at_400px": 1.191874313135418,
+      "p90_error_at_400px": 4.8219061983381595
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 46,
+      "median_outline_mean_distance_px": 1.216796875,
+      "control_minus12_px": 1.91015625,
+      "control_plus12_px": 2.0341796875
+    },
+    "independent_aperture": {
+      "count": 19,
+      "width_range_m": [
+        0.06902460721526359,
+        0.10282757878303528
+      ],
+      "median_abs_error_px": 0.2579292101753481,
+      "p90_abs_error_px": 5.920500321698677,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/90ff696baf0a4d4f85d2e0bec6b3ba91.mcap",
+    "sha256": "190ee29baecfab938171087b8d73618c4c4540267c0081cebc157c670707566f",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 40,
+      "width_range_m": [
+        0.06954916762653032,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 2.1062010148214174,
+      "p90_error_at_400px": 3.4393117040252896
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 48,
+      "median_outline_mean_distance_px": 0.762451171875,
+      "control_minus12_px": 2.6201171875,
+      "control_plus12_px": 2.2919921875
+    },
+    "independent_aperture": {
+      "count": 19,
+      "width_range_m": [
+        0.10300199687480927,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 1.9419010115366575,
+      "p90_abs_error_px": 2.379126165254166,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/91a67243aceb4182aad19d784e4925c8.mcap",
+    "sha256": "d6a1782c09c1d174f5b5f816842038d7838638cdc729417273f4df980ee0d55b",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 22,
+      "width_range_m": [
+        0.06874026358127594,
+        0.10269895065719947
+      ],
+      "median_error_at_400px": 1.9899104910649776,
+      "p90_error_at_400px": 8.536735863681008
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 48,
+      "median_outline_mean_distance_px": 1.37744140625,
+      "control_minus12_px": 1.892578125,
+      "control_plus12_px": 1.86328125
+    },
+    "independent_aperture": {
+      "count": 23,
+      "width_range_m": [
+        0.06874026358127594,
+        0.10279603676560065
+      ],
+      "median_abs_error_px": 0.9409001066700853,
+      "p90_abs_error_px": 5.829798373533595,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/91a67243aceb4182aad19d784e4925c8.mcap",
+    "sha256": "d6a1782c09c1d174f5b5f816842038d7838638cdc729417273f4df980ee0d55b",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 22,
+      "width_range_m": [
+        0.05713660144080588,
+        0.08745018416694225
+      ],
+      "median_error_at_400px": 2.031127888682401,
+      "p90_error_at_400px": 3.005804182843816
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 52,
+      "median_outline_mean_distance_px": 1.01220703125,
+      "control_minus12_px": 1.07470703125,
+      "control_plus12_px": 1.1162109375
+    },
+    "independent_aperture": {
+      "count": 23,
+      "width_range_m": [
+        0.056856204044659985,
+        0.08745018416694225
+      ],
+      "median_abs_error_px": 2.922522339591495,
+      "p90_abs_error_px": 6.275184102377341,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/92bc23e715c44f768a22aae1d258c646.mcap",
+    "sha256": "be6c3cf50a2b68d221a105651d4848f2b659f7b56007068a61b4ad6ca0d5ebb9",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 48,
+      "width_range_m": [
+        0.07569876313209534,
+        0.1029930736711019
+      ],
+      "median_error_at_400px": 3.014259719437539,
+      "p90_error_at_400px": 14.142637538014704
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 54,
+      "median_outline_mean_distance_px": 1.33154296875,
+      "control_minus12_px": 2.19140625,
+      "control_plus12_px": 2.5263671875
+    },
+    "independent_aperture": {
+      "count": 26,
+      "width_range_m": [
+        0.07569876313209534,
+        0.1029930736711019
+      ],
+      "median_abs_error_px": 2.7267014591940892,
+      "p90_abs_error_px": 10.773384600359222,
+      "errors_over_16px": 1
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/92bc23e715c44f768a22aae1d258c646.mcap",
+    "hand": 1,
+    "evidence": "error",
+    "error": "cannot unpack non-iterable NoneType object"
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/9ecd228d58354bcabd76055ff721114e.mcap",
+    "sha256": "6b037ad2d1c3419eb7fbb71d05de412d9af4f5caa0817490e43fdd25fde6aff8",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 40,
+      "width_range_m": [
+        0.0782601609826088,
+        0.1029792114615651
+      ],
+      "median_error_at_400px": 1.9471600809679208,
+      "p90_error_at_400px": 2.8457575114309024
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 48,
+      "median_outline_mean_distance_px": 1.3623046875,
+      "control_minus12_px": 2.0966796875,
+      "control_plus12_px": 1.87451171875
+    },
+    "independent_aperture": {
+      "count": 23,
+      "width_range_m": [
+        0.06581277400255203,
+        0.1029792114615651
+      ],
+      "median_abs_error_px": 0.7590253279949764,
+      "p90_abs_error_px": 5.054909579706136,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/9ecd228d58354bcabd76055ff721114e.mcap",
+    "sha256": "6b037ad2d1c3419eb7fbb71d05de412d9af4f5caa0817490e43fdd25fde6aff8",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 30,
+      "width_range_m": [
+        0.06641549617052078,
+        0.10280502982893769
+      ],
+      "median_error_at_400px": 1.325432708038997,
+      "p90_error_at_400px": 5.263494221098008
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 48,
+      "median_outline_mean_distance_px": 1.36767578125,
+      "control_minus12_px": 1.94873046875,
+      "control_plus12_px": 1.53857421875
+    },
+    "independent_aperture": {
+      "count": 21,
+      "width_range_m": [
+        0.06723861396312714,
+        0.10280502982893769
+      ],
+      "median_abs_error_px": 1.8179071056988505,
+      "p90_abs_error_px": 3.139160409096405,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/c14b25135fed464b91673146d32c1468.mcap",
+    "sha256": "d78a11e850b0c15f3b315f762092eae6b4843ea5c24adf533fa8bfee3ae2f7b6",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 20,
+      "width_range_m": [
+        0.0830739289522171,
+        0.10299263149499893
+      ],
+      "median_error_at_400px": 1.7060784055799458,
+      "p90_error_at_400px": 2.549038566936224
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 48,
+      "median_outline_mean_distance_px": 1.3330078125,
+      "control_minus12_px": 1.98828125,
+      "control_plus12_px": 1.8603515625
+    },
+    "independent_aperture": {
+      "count": 17,
+      "width_range_m": [
+        0.0830739289522171,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 0.6376154096477933,
+      "p90_abs_error_px": 3.8318878864235564,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/c14b25135fed464b91673146d32c1468.mcap",
+    "sha256": "d78a11e850b0c15f3b315f762092eae6b4843ea5c24adf533fa8bfee3ae2f7b6",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 10,
+      "width_range_m": [
+        0.08056928962469101,
+        0.09532191604375839
+      ],
+      "median_error_at_400px": 2.424524931240402,
+      "p90_error_at_400px": 36.34438773029938
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 52,
+      "median_outline_mean_distance_px": 1.09033203125,
+      "control_minus12_px": 1.5810546875,
+      "control_plus12_px": 1.609375
+    },
+    "independent_aperture": {
+      "count": 9,
+      "width_range_m": [
+        0.08053688957494314,
+        0.09539701938106196
+      ],
+      "median_abs_error_px": 2.2648700131181556,
+      "p90_abs_error_px": 4.8511879775533835,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/c47411d1940244d1bf807f7fb02efc1d.mcap",
+    "sha256": "872e1d50db72aff930d8009c3512aa065ae5e86c17a8dd558d47441e6cf31a02",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 22,
+      "width_range_m": [
+        0.06272780895233154,
+        0.10287360846996307
+      ],
+      "median_error_at_400px": 2.8455198108607833,
+      "p90_error_at_400px": 16.51880724451669
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 42,
+      "median_outline_mean_distance_px": 1.23046875,
+      "control_minus12_px": 1.93115234375,
+      "control_plus12_px": 2.28125
+    },
+    "independent_aperture": {
+      "count": 20,
+      "width_range_m": [
+        0.06305246223888003,
+        0.10287360846996307
+      ],
+      "median_abs_error_px": 3.7665567414155987,
+      "p90_abs_error_px": 4.5510844279655895,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/c47411d1940244d1bf807f7fb02efc1d.mcap",
+    "sha256": "872e1d50db72aff930d8009c3512aa065ae5e86c17a8dd558d47441e6cf31a02",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 8,
+      "width_range_m": [
+        0.06270411610603333,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 6.732801401440896,
+      "p90_error_at_400px": 13.39901250479473
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 44,
+      "median_outline_mean_distance_px": 0.85546875,
+      "control_minus12_px": 2.474609375,
+      "control_plus12_px": 2.2841796875
+    },
+    "independent_aperture": {
+      "count": 19,
+      "width_range_m": [
+        0.06270411610603333,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 6.538949548543627,
+      "p90_abs_error_px": 16.252941908228962,
+      "errors_over_16px": 3
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/ce65e63865cc46b4aeb1ff059a1427e5.mcap",
+    "sha256": "807d71fc729dffc8ab6e6b4673924002159c9528904288764217b6f31355413b",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 36,
+      "width_range_m": [
+        0.10230737459921475,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 3.016154907256583,
+      "p90_error_at_400px": 6.709073221694554
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 54,
+      "median_outline_mean_distance_px": 1.3232421875,
+      "control_minus12_px": 2.7431640625,
+      "control_plus12_px": 2.638671875
+    },
+    "independent_aperture": {
+      "count": 22,
+      "width_range_m": [
+        0.10230737459921475,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 2.725687624346591,
+      "p90_abs_error_px": 9.7842555342936,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/ce65e63865cc46b4aeb1ff059a1427e5.mcap",
+    "hand": 1,
+    "evidence": "error",
+    "error": "cannot unpack non-iterable NoneType object"
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/d6a9b95dbfdc424e8abd9b3bc4d9a67e.mcap",
+    "sha256": "6459149b88b3d8249b93a1e01c87c9a6523066111d147e9f895ba82d930fd4fa",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 38,
+      "width_range_m": [
+        0.09993337839841843,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 2.856195998682468,
+      "p90_error_at_400px": 6.715465326833727
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 52,
+      "median_outline_mean_distance_px": 1.7939453125,
+      "control_minus12_px": 2.7236328125,
+      "control_plus12_px": 2.5771484375
+    },
+    "independent_aperture": {
+      "count": 21,
+      "width_range_m": [
+        0.09993337839841843,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 2.439262060622468,
+      "p90_abs_error_px": 5.938466481431476,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/d6a9b95dbfdc424e8abd9b3bc4d9a67e.mcap",
+    "hand": 1,
+    "evidence": "error",
+    "error": "cannot unpack non-iterable NoneType object"
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/e333acf6b55741469cd1b9bbe63bedb0.mcap",
+    "sha256": "15b3eadc523d0a6b443965e22f67fab82fe4c94994a47a8825f57bb0585980cf",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 32,
+      "width_range_m": [
+        0.06126302108168602,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 2.6438200929026356,
+      "p90_error_at_400px": 11.94002946924114
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 48,
+      "median_outline_mean_distance_px": 1.19580078125,
+      "control_minus12_px": 1.69775390625,
+      "control_plus12_px": 2.03515625
+    },
+    "independent_aperture": {
+      "count": 22,
+      "width_range_m": [
+        0.06126302108168602,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 1.3367559240971048,
+      "p90_abs_error_px": 12.334903122709774,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/e333acf6b55741469cd1b9bbe63bedb0.mcap",
+    "sha256": "15b3eadc523d0a6b443965e22f67fab82fe4c94994a47a8825f57bb0585980cf",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 38,
+      "width_range_m": [
+        0.10233708261923372,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 1.972582839561793,
+      "p90_error_at_400px": 2.62754791493773
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 46,
+      "median_outline_mean_distance_px": 0.72216796875,
+      "control_minus12_px": 2.52734375,
+      "control_plus12_px": 2.2724609375
+    },
+    "independent_aperture": {
+      "count": 21,
+      "width_range_m": [
+        0.059457377846951015,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 1.7433053021851492,
+      "p90_abs_error_px": 2.604814517049988,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/e751b4483b7a4644957182aeba87feb7.mcap",
+    "sha256": "dafd1447c9ebb88abea000a51dc0ca6d26be80eb2f16d8bed5f03fd315e67a7b",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 36,
+      "width_range_m": [
+        0.061517804861068726,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 2.2171376314117968,
+      "p90_error_at_400px": 12.39860788669121
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 50,
+      "median_outline_mean_distance_px": 1.24169921875,
+      "control_minus12_px": 1.794921875,
+      "control_plus12_px": 2.0361328125
+    },
+    "independent_aperture": {
+      "count": 24,
+      "width_range_m": [
+        0.061517804861068726,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 1.070866758758541,
+      "p90_abs_error_px": 13.182628733483881,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/e751b4483b7a4644957182aeba87feb7.mcap",
+    "sha256": "dafd1447c9ebb88abea000a51dc0ca6d26be80eb2f16d8bed5f03fd315e67a7b",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 38,
+      "width_range_m": [
+        0.10300199687480927,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 1.8814396149382508,
+      "p90_error_at_400px": 2.3125328550328623
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 46,
+      "median_outline_mean_distance_px": 0.7109375,
+      "control_minus12_px": 2.56640625,
+      "control_plus12_px": 2.29296875
+    },
+    "independent_aperture": {
+      "count": 21,
+      "width_range_m": [
+        0.06279920786619186,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 2.3688553547438005,
+      "p90_abs_error_px": 2.793896709192211,
+      "errors_over_16px": 1
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/f2f5d46aea2b45d2b69af5f46826efe6.mcap",
+    "sha256": "506b6df947bb2c475ea38d58844befee279df599720ab8a5b4ea01e65bcf48e9",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 32,
+      "width_range_m": [
+        0.0826473278784021,
+        0.10293801873922348
+      ],
+      "median_error_at_400px": 1.635213514064188,
+      "p90_error_at_400px": 3.6352984695143817
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 44,
+      "median_outline_mean_distance_px": 1.22607421875,
+      "control_minus12_px": 2.2001953125,
+      "control_plus12_px": 2.1337890625
+    },
+    "independent_aperture": {
+      "count": 21,
+      "width_range_m": [
+        0.0643530759683061,
+        0.10293801873922348
+      ],
+      "median_abs_error_px": 0.5797277523031426,
+      "p90_abs_error_px": 3.1916538349667576,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/f2f5d46aea2b45d2b69af5f46826efe6.mcap",
+    "sha256": "506b6df947bb2c475ea38d58844befee279df599720ab8a5b4ea01e65bcf48e9",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 32,
+      "width_range_m": [
+        0.07195501774549484,
+        0.10300199687480927
+      ],
+      "median_error_at_400px": 2.026713996664948,
+      "p90_error_at_400px": 2.780385199245
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 48,
+      "median_outline_mean_distance_px": 0.777587890625,
+      "control_minus12_px": 2.6162109375,
+      "control_plus12_px": 2.275390625
+    },
+    "independent_aperture": {
+      "count": 21,
+      "width_range_m": [
+        0.07195501774549484,
+        0.10300199687480927
+      ],
+      "median_abs_error_px": 1.8903847112943595,
+      "p90_abs_error_px": 3.3293332615414215,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/f5262c7b48fb4360ab968bc085a04213.mcap",
+    "sha256": "74fbd27508836dca565e890296d5220af62dc83278127b2091fd759219f7c306",
+    "hand": 0,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 34,
+      "width_range_m": [
+        0.06861665522155316,
+        0.10297523098751195
+      ],
+      "median_error_at_400px": 1.852318683888028,
+      "p90_error_at_400px": 2.8409805946551554
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 54,
+      "median_outline_mean_distance_px": 1.43017578125,
+      "control_minus12_px": 2.279296875,
+      "control_plus12_px": 2.0126953125
+    },
+    "independent_aperture": {
+      "count": 22,
+      "width_range_m": [
+        0.0672496035695076,
+        0.10297523098751195
+      ],
+      "median_abs_error_px": 1.0015481492672507,
+      "p90_abs_error_px": 6.646639368893609,
+      "errors_over_16px": 0
+    }
+  },
+  {
+    "path": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/f5262c7b48fb4360ab968bc085a04213.mcap",
+    "sha256": "74fbd27508836dca565e890296d5220af62dc83278127b2091fd759219f7c306",
+    "hand": 1,
+    "evidence": "supported",
+    "silhouette_centroids": {
+      "pad_observations": 38,
+      "width_range_m": [
+        0.06563718397684191,
+        0.10285616727772817
+      ],
+      "median_error_at_400px": 1.9881670537209841,
+      "p90_error_at_400px": 4.3058356995847955
+    },
+    "gray_outline": {
+      "visible_pad_outlines": 52,
+      "median_outline_mean_distance_px": 1.375,
+      "control_minus12_px": 1.916015625,
+      "control_plus12_px": 1.50830078125
+    },
+    "independent_aperture": {
+      "count": 24,
+      "width_range_m": [
+        0.06563718397684191,
+        0.10285616727772817
+      ],
+      "median_abs_error_px": 0.5684873758816735,
+      "p90_abs_error_px": 1.5004869648084507,
+      "errors_over_16px": 0
+    }
+  }
+]

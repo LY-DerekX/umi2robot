@@ -1,0 +1,14 @@
+policy: trajectory_mlp_cnn
+steps: 2000
+batch_size: 16
+lr: 0.001
+hidden_dim: 64
+history_frames: 2
+horizons_frames: [1, 15, 30]
+image_size: [64, 64]
+sample_stride: 3
+checkpoint_interval: 250
+checkpoint_rule: last
+num_threads: 1
+device: cpu
+seed: 0

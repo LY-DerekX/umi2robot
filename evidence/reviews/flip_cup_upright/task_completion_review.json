@@ -1,0 +1,1321 @@
+{
+  "task": "flip_cup_upright",
+  "audit_type": "supplemental_task_completion_visual_review",
+  "affects_release_ticket": false,
+  "evidence_scope_zh": "核对三个已发布父库的训练票与逐录像分段，直接检查全部被分成多个已发布片段的录像，未逐段复核其余单片段录像。",
+  "cohorts": {
+    "v4": {
+      "parent_merged_version": "a72e20cb7dac3680ec9d",
+      "source_recordings": 19,
+      "published_episodes": 20,
+      "two_episode_recordings": 1,
+      "one_episode_recordings": 18,
+      "parent_release_manifest_sha256": "d47e20c2ffb9baa081b2e83718f77fcc3745054ba30bbcdebbe5160982bbcd07",
+      "training_ticket_sha256": "52ccd82d9feb5eaa5794386e6cd4a370eb8d2a94da2cfacdd4cc34f8927a1eee"
+    },
+    "v3_recovered": {
+      "parent_merged_version": "6266994ef73212d2bbc5",
+      "source_recordings": 60,
+      "published_episodes": 65,
+      "two_episode_recordings": 5,
+      "one_episode_recordings": 55,
+      "parent_release_manifest_sha256": "2e4b6c9d9c0ce8c4e3ed0dda1240657c0b892b0a5f33e4e1f9b3faa62f6381ec",
+      "training_ticket_sha256": "99c4e926b408e336508ba71b1e709eebd26e30fc7c28a7d72aa981e3e9af65ad"
+    },
+    "v3_explicit": {
+      "parent_merged_version": "9f759e2a9ecf6ba11baf",
+      "source_recordings": 12,
+      "published_episodes": 14,
+      "two_episode_recordings": 2,
+      "one_episode_recordings": 10,
+      "parent_release_manifest_sha256": "17ce936af91e87c3c7511277a65d4f53e0e81170fbe033c24f9f8719824b6e79",
+      "training_ticket_sha256": "87f6caec56dd82c83cea9f33c7dc165e6c784af262332edb4b477d58b82ab468"
+    }
+  },
+  "split_reason_recording_counts": {
+    "width_interval_over_30ms": 6,
+    "pose_reset (pose.left)": 1,
+    "sampling_gap (pose.right)": 1
+  },
+  "summary": {
+    "released_recordings": 91,
+    "released_episodes": 99,
+    "visually_reviewed_split_recordings": 8,
+    "visually_reviewed_split_episodes": 16,
+    "other_episodes_not_individually_reviewed": 83,
+    "split_episode_verdict_counts": {
+      "visible_partial": 10,
+      "uncertain_full_attempt": 4,
+      "visible_complete": 2
+    },
+    "all_released_episodes_are_complete_demonstrations": false
+  },
+  "complete_attempt_definition_zh": "从原始位置可见同一只侧倒的目标杯，看到靠近和操作，最后可见双爪已放开并撤离，杯口朝上且在后续画面保持站立。",
+  "visual_verdict_key_zh": {
+    "visible_partial": "观察到片段仅包含初始、操作中段或结果，或原始尝试已经开始后才进入本段。",
+    "uncertain_full_attempt": "存在扶杯动作，现有片段边界画面不足以确认起始或完成条件。",
+    "visible_complete": "在所看双腕帧中找到该次尝试的起始、操作和松开撤离后的站立结果。"
+  },
+  "methods_zh": [
+    "按每个父发布清单的included行对recording_id分组，再与原有原始录像复核表对照。原有confirmed_multi_only在整条录像层面标记用手方式。",
+    "从实际写出的左右腕MP4按每段的第0、8%、25%、45%、65%、83%、95%、最后一帧解码；检查两视角、阶段顺序、起止状态。两个疑似完整示范另查额外帧，帧索引逐段列出。按官方episode视频起始时间另从父发布MP4解码，逐个确认所看帧与源分片对应RGB逐像素相同。",
+    "以归一化源回放项目原始网格、切点、图像匹配及状态/下一帧动作插值有效掩码，逐段断言首行、末行及末动作时刻与发布片段一致。切点边缘的插值失败也可能是跨区间限制，数值小于阈值仍可失效。",
+    "时间自各MCAP最早消息log_time起算。source time包含末个下一帧动作，末张可训练图像在它之前一帧。该抽帧核查不能量化独立成功率或确认采样点间的所有瞬间。"
+  ],
+  "evidence_paths": {
+    "raw_recording_review": "RealOmni task data/flip_cup_upright/single_hand_review/recordings.jsonl",
+    "raw_review_definition": "RealOmni task data/flip_cup_upright/single_hand_review/summary.json",
+    "video_and_preparation_paths_relative_to": "runs/flip_cup_upright_bimanual_20261126"
+  },
+  "recordings": [
+    {
+      "cohort": "v4",
+      "recording_id": "2b7059936fa35b0bf51a",
+      "raw_file": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/396957197153408593a2b6a31c0fd531.mcap",
+      "raw_start_log_ns": 1772367692072941000,
+      "recording_review_note": "粉绿杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "recording_review_status": "confirmed_multi_only",
+      "segments": [
+        {
+          "segment_id": "f9c30dc79b193c46",
+          "shard_episode": 0,
+          "frames": 135,
+          "time_from_raw_start_s": [
+            0.081460593,
+            4.581460593
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            11,
+            34,
+            60,
+            87,
+            111,
+            127,
+            134
+          ],
+          "sampled_times_s": [
+            0.081,
+            0.448,
+            1.215,
+            2.081,
+            2.981,
+            3.781,
+            4.315,
+            4.548
+          ],
+          "observations_start_end_ns": [
+            1772367692154401593,
+            1772367696621068260
+          ],
+          "last_action_target_ns": 1772367696654401593,
+          "parent_published_episode_index": 2,
+          "visual_verdict": "visible_partial",
+          "visual_observations_zh": "起始双爪远离侧倒杯，片尾接近粉绿目标杯；片尾杯仍然横卧。",
+          "parent_videos": {
+            "left": {
+              "file": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 30.9,
+              "to_s": 35.4
+            },
+            "right": {
+              "file": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 30.9,
+              "to_s": 35.4
+            }
+          }
+        },
+        {
+          "segment_id": "7d5b43313474c4c7",
+          "shard_episode": 1,
+          "frames": 320,
+          "time_from_raw_start_s": [
+            4.64812726,
+            15.314793926
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            26,
+            80,
+            144,
+            207,
+            265,
+            303,
+            319
+          ],
+          "sampled_times_s": [
+            4.648,
+            5.515,
+            7.315,
+            9.448,
+            11.548,
+            13.481,
+            14.748,
+            15.281
+          ],
+          "observations_start_end_ns": [
+            1772367696721068260,
+            1772367707354401593
+          ],
+          "last_action_target_ns": 1772367707387734926,
+          "parent_published_episode_index": 3,
+          "visual_verdict": "uncertain_full_attempt",
+          "visual_observations_zh": "开始左腕两指已经靠近或围住粉绿杯，无法确认是否还保留原始起始摆位。后段可见杯口朝上，夹爪撤开后保持站立。",
+          "parent_videos": {
+            "left": {
+              "file": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 35.4,
+              "to_s": 46.06666666666666
+            },
+            "right": {
+              "file": "v4/lerobot/merged/a72e20cb7dac3680ec9d/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 35.4,
+              "to_s": 46.06666666666666
+            }
+          }
+        }
+      ],
+      "explicit_cuts": [],
+      "short_runs_dropped": [],
+      "between_segments_failed_grid_rows": [
+        {
+          "time_s": 4.581461,
+          "failed": {
+            "width.right.action_span_ms": 30.611
+          }
+        },
+        {
+          "time_s": 4.614794,
+          "failed": {
+            "width.right.state_span_ms": 30.611
+          }
+        }
+      ],
+      "between_segments_explicit_cuts": [],
+      "preparation_evidence": "v4/segments/2b7059936fa35b0bf51a/preparation.json",
+      "primary_split_reason": "width.right interpolation span above 30 ms",
+      "observed_width_interpolation_span_ms": 30.611
+    },
+    {
+      "cohort": "v3_recovered",
+      "recording_id": "22fdb6969dbfd9ce323e",
+      "raw_file": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/d75151b6a9bb432db1849d20cf6c4143.mcap",
+      "raw_start_log_ns": 1772373328339232000,
+      "recording_review_note": "棕色花纹杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "recording_review_status": "confirmed_multi_only",
+      "segments": [
+        {
+          "segment_id": "f819433c68e51d73",
+          "shard_episode": 0,
+          "frames": 269,
+          "time_from_raw_start_s": [
+            0.075383333,
+            9.04205
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            21,
+            67,
+            121,
+            174,
+            222,
+            255,
+            268
+          ],
+          "sampled_times_s": [
+            0.075,
+            0.775,
+            2.309,
+            4.109,
+            5.875,
+            7.475,
+            8.575,
+            9.009
+          ],
+          "observations_start_end_ns": [
+            1772373328414615333,
+            1772373337347948666
+          ],
+          "last_action_target_ns": 1772373337381282000,
+          "parent_published_episode_index": 7,
+          "visual_verdict": "uncertain_full_attempt",
+          "visual_observations_zh": "棕色花纹杯由侧倒被抓持、移位，片尾杯已接近竖直；切点紧接四次位姿跳变。片尾抽帧难以确证双爪完全松开撤离并已站稳。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 104.53333333333333,
+              "to_s": 113.5
+            },
+            "right": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 104.53333333333333,
+              "to_s": 113.5
+            }
+          }
+        },
+        {
+          "segment_id": "c92cbcf7667a499e",
+          "shard_episode": 1,
+          "frames": 92,
+          "time_from_raw_start_s": [
+            12.550921642,
+            15.617588309
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            7,
+            23,
+            41,
+            59,
+            76,
+            86,
+            91
+          ],
+          "sampled_times_s": [
+            12.551,
+            12.784,
+            13.318,
+            13.918,
+            14.518,
+            15.084,
+            15.418,
+            15.584
+          ],
+          "observations_start_end_ns": [
+            1772373340890153642,
+            1772373343923486976
+          ],
+          "last_action_target_ns": 1772373343956820309,
+          "parent_published_episode_index": 8,
+          "visual_verdict": "visible_partial",
+          "visual_observations_zh": "开始时棕色杯口已朝上，双腕主要停留在远处，直到片尾均未看到该段内重新从侧倒开始。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 113.5,
+              "to_s": 116.56666666666666
+            },
+            "right": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 113.5,
+              "to_s": 116.56666666666666
+            }
+          }
+        }
+      ],
+      "explicit_cuts": [
+        {
+          "stream": "pose.left",
+          "t0_ns": 1772373337423387905,
+          "t1_ns": 1772373337456717055,
+          "reason": "pose_reset"
+        },
+        {
+          "stream": "pose.left",
+          "t0_ns": 1772373338890110977,
+          "t1_ns": 1772373338923444991,
+          "reason": "pose_reset"
+        },
+        {
+          "stream": "pose.left",
+          "t0_ns": 1772373339190144001,
+          "t1_ns": 1772373339223526911,
+          "reason": "pose_reset"
+        },
+        {
+          "stream": "pose.left",
+          "t0_ns": 1772373339590141953,
+          "t1_ns": 1772373339623486975,
+          "reason": "pose_reset"
+        }
+      ],
+      "short_runs_dropped": [
+        {
+          "start_ns": 1772373337490050389,
+          "frames": 41,
+          "reason": "short_final_segment"
+        },
+        {
+          "start_ns": 1772373338956778325,
+          "frames": 6,
+          "reason": "short_final_segment"
+        },
+        {
+          "start_ns": 1772373339256860245,
+          "frames": 9,
+          "reason": "short_final_segment"
+        },
+        {
+          "start_ns": 1772373339656820309,
+          "frames": 36,
+          "reason": "short_final_segment"
+        }
+      ],
+      "between_segments_failed_grid_rows": [
+        {
+          "time_s": 9.04205,
+          "failed": {
+            "pose.right.action_span_ms": 33.41594,
+            "width.right.action_span_ms": 19.991
+          }
+        },
+        {
+          "time_s": 9.075383,
+          "failed": {
+            "pose.left.action_span_ms": 33.32915,
+            "width.left.action_span_ms": 20.777,
+            "pose.right.state_span_ms": 33.41594,
+            "pose.right.action_span_ms": 33.25389,
+            "width.right.state_span_ms": 19.991,
+            "width.right.action_span_ms": 20.13,
+            "target_after_interval": true
+          }
+        },
+        {
+          "time_s": 9.117485,
+          "failed": {
+            "image.left.offset_ms": 30.39894,
+            "width.left.state_span_ms": 20.777,
+            "pose.right.state_span_ms": 33.25389,
+            "width.right.state_span_ms": 19.864
+          }
+        },
+        {
+          "time_s": 10.517485,
+          "failed": {
+            "width.left.action_span_ms": 19.804,
+            "pose.right.action_span_ms": 33.33786,
+            "width.right.action_span_ms": 19.993
+          }
+        },
+        {
+          "time_s": 10.550818,
+          "failed": {
+            "pose.left.action_span_ms": 33.33402,
+            "width.left.state_span_ms": 19.804,
+            "width.left.action_span_ms": 20.003,
+            "image.right.offset_ms": 16.71639,
+            "pose.right.state_span_ms": 33.33786,
+            "pose.right.action_span_ms": 33.34118,
+            "width.right.state_span_ms": 19.993,
+            "width.right.action_span_ms": 20.257,
+            "target_after_interval": true
+          }
+        },
+        {
+          "time_s": 10.584213,
+          "failed": {
+            "image.left.offset_ms": 30.39201,
+            "width.left.state_span_ms": 20.003,
+            "pose.right.state_span_ms": 33.34118,
+            "width.right.state_span_ms": 20.257
+          }
+        },
+        {
+          "time_s": 10.817546,
+          "failed": {
+            "width.left.action_span_ms": 19.933,
+            "pose.right.action_span_ms": 33.31891,
+            "width.right.action_span_ms": 20.017
+          }
+        },
+        {
+          "time_s": 10.85088,
+          "failed": {
+            "pose.left.action_span_ms": 33.38291,
+            "width.left.state_span_ms": 19.933,
+            "width.left.action_span_ms": 19.908,
+            "image.right.offset_ms": 16.72466,
+            "pose.right.state_span_ms": 33.31891,
+            "pose.right.action_span_ms": 33.33504,
+            "width.right.state_span_ms": 20.017,
+            "width.right.action_span_ms": 19.998,
+            "target_after_interval": true
+          }
+        },
+        {
+          "time_s": 10.884295,
+          "failed": {
+            "image.left.offset_ms": 30.36509,
+            "width.left.state_span_ms": 19.908,
+            "pose.right.state_span_ms": 33.33504,
+            "width.right.state_span_ms": 19.998
+          }
+        },
+        {
+          "time_s": 11.217628,
+          "failed": {
+            "pose.left.action_span_ms": 33.34502,
+            "width.left.action_span_ms": 19.816,
+            "pose.right.action_span_ms": 33.3632,
+            "width.right.action_span_ms": 20.001,
+            "target_after_interval": true
+          }
+        },
+        {
+          "time_s": 11.284255,
+          "failed": {
+            "image.left.offset_ms": 30.36602,
+            "width.left.state_span_ms": 19.946,
+            "pose.right.state_span_ms": 33.30893,
+            "width.right.state_span_ms": 20.017
+          }
+        },
+        {
+          "time_s": 12.517588,
+          "failed": {
+            "image.right.offset_ms": 16.71431
+          }
+        }
+      ],
+      "between_segments_explicit_cuts": [
+        {
+          "stream": "pose.left",
+          "t0_ns": 1772373337423387905,
+          "t1_ns": 1772373337456717055,
+          "reason": "pose_reset"
+        },
+        {
+          "stream": "pose.left",
+          "t0_ns": 1772373338890110977,
+          "t1_ns": 1772373338923444991,
+          "reason": "pose_reset"
+        },
+        {
+          "stream": "pose.left",
+          "t0_ns": 1772373339190144001,
+          "t1_ns": 1772373339223526911,
+          "reason": "pose_reset"
+        },
+        {
+          "stream": "pose.left",
+          "t0_ns": 1772373339590141953,
+          "t1_ns": 1772373339623486975,
+          "reason": "pose_reset"
+        }
+      ],
+      "preparation_evidence": "v3_recovered/segments/22fdb6969dbfd9ce323e/preparation.json",
+      "primary_split_reason": "pose_reset (pose.left)"
+    },
+    {
+      "cohort": "v3_recovered",
+      "recording_id": "311db3d58ccc859da045",
+      "raw_file": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/7fec75455a164745933ee7c8c7318773.mcap",
+      "raw_start_log_ns": 1772378985398376000,
+      "recording_review_note": "红色杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "recording_review_status": "confirmed_multi_only",
+      "segments": [
+        {
+          "segment_id": "950e340ee56c814d",
+          "shard_episode": 0,
+          "frames": 80,
+          "time_from_raw_start_s": [
+            0.074094333,
+            2.740761
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            6,
+            20,
+            36,
+            51,
+            66,
+            75,
+            79
+          ],
+          "sampled_times_s": [
+            0.074,
+            0.274,
+            0.741,
+            1.274,
+            1.774,
+            2.274,
+            2.574,
+            2.707
+          ],
+          "observations_start_end_ns": [
+            1772378985472470333,
+            1772378988105803666
+          ],
+          "last_action_target_ns": 1772378988139137000,
+          "parent_published_episode_index": 13,
+          "visual_verdict": "visible_partial",
+          "visual_observations_zh": "两腕均远离台面红色目标杯；所有近等间隔抽帧均显示侧倒的初始布置，片尾尚未扶起杯子。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 174.13333333333335,
+              "to_s": 176.8
+            },
+            "right": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 174.13333333333335,
+              "to_s": 176.8
+            }
+          }
+        },
+        {
+          "segment_id": "f8b0d83bdeb543c6",
+          "shard_episode": 1,
+          "frames": 389,
+          "time_from_raw_start_s": [
+            2.870100245,
+            15.836766912
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            31,
+            97,
+            175,
+            252,
+            322,
+            369,
+            388
+          ],
+          "sampled_times_s": [
+            2.87,
+            3.903,
+            6.103,
+            8.703,
+            11.27,
+            13.603,
+            15.17,
+            15.803
+          ],
+          "observations_start_end_ns": [
+            1772378988268476245,
+            1772379001201809578
+          ],
+          "last_action_target_ns": 1772379001235142912,
+          "parent_published_episode_index": 14,
+          "visual_verdict": "visible_complete",
+          "visual_observations_zh": "开始时两腕远离侧倒的红杯，右腕接近并取杯，另一腕参与后杯口向上；两腕均撤开，杯在后续抽帧中持续站立。",
+          "additional_reviewed_frame_indices": [
+            0,
+            35,
+            129,
+            258,
+            326,
+            387
+          ],
+          "parent_videos": {
+            "left": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 176.8,
+              "to_s": 189.76666666666668
+            },
+            "right": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 176.8,
+              "to_s": 189.76666666666668
+            }
+          }
+        }
+      ],
+      "explicit_cuts": [
+        {
+          "stream": "pose.right",
+          "t0_ns": 1772378988168473089,
+          "t1_ns": 1772378988235142911,
+          "reason": "sampling_gap"
+        }
+      ],
+      "short_runs_dropped": [],
+      "between_segments_failed_grid_rows": [
+        {
+          "time_s": 2.740761,
+          "failed": {
+            "pose.left.action_span_ms": 33.35398,
+            "width.left.action_span_ms": 19.963,
+            "pose.right.action_span_ms": 66.66982,
+            "width.right.action_span_ms": 20.01,
+            "target_after_interval": true
+          }
+        },
+        {
+          "time_s": 2.836767,
+          "failed": {
+            "pose.left.state_span_ms": 33.32813,
+            "width.left.state_span_ms": 19.978,
+            "image.right.offset_ms": 30.40809,
+            "width.right.state_span_ms": 20.598
+          }
+        }
+      ],
+      "between_segments_explicit_cuts": [
+        {
+          "stream": "pose.right",
+          "t0_ns": 1772378988168473089,
+          "t1_ns": 1772378988235142911,
+          "reason": "sampling_gap"
+        }
+      ],
+      "preparation_evidence": "v3_recovered/segments/311db3d58ccc859da045/preparation.json",
+      "primary_split_reason": "sampling_gap (pose.right)"
+    },
+    {
+      "cohort": "v3_recovered",
+      "recording_id": "41a0b4c13504e2d9d8d6",
+      "raw_file": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/186c5baf98bc4e40bb79e374aeeaa6fd.mcap",
+      "raw_start_log_ns": 1772369453271699000,
+      "recording_review_note": "卡通印花杯由右爪约6–8秒移出并横放，随后左爪约10–13秒扶正。",
+      "recording_review_status": "confirmed_multi_only",
+      "segments": [
+        {
+          "segment_id": "9f4940ce93f6a12f",
+          "shard_episode": 0,
+          "frames": 218,
+          "time_from_raw_start_s": [
+            0.063911333,
+            7.330578
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            17,
+            54,
+            98,
+            141,
+            180,
+            206,
+            217
+          ],
+          "sampled_times_s": [
+            0.064,
+            0.631,
+            1.864,
+            3.331,
+            4.764,
+            6.064,
+            6.931,
+            7.297
+          ],
+          "observations_start_end_ns": [
+            1772369453335610333,
+            1772369460568943666
+          ],
+          "last_action_target_ns": 1772369460602277000,
+          "parent_published_episode_index": 19,
+          "visual_verdict": "visible_partial",
+          "visual_observations_zh": "右爪接近并夹住卡通印花杯，片末右腕视野仍是近距离的横置杯，未见释放后站立。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 251.26666666666668,
+              "to_s": 258.53333333333336
+            },
+            "right": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 251.26666666666668,
+              "to_s": 258.53333333333336
+            }
+          }
+        },
+        {
+          "segment_id": "3afb8588b3a48b97",
+          "shard_episode": 1,
+          "frames": 273,
+          "time_from_raw_start_s": [
+            7.397244666,
+            16.497244666
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            22,
+            68,
+            122,
+            177,
+            226,
+            258,
+            272
+          ],
+          "sampled_times_s": [
+            7.397,
+            8.131,
+            9.664,
+            11.464,
+            13.297,
+            14.931,
+            15.997,
+            16.464
+          ],
+          "observations_start_end_ns": [
+            1772369460668943666,
+            1772369469735610333
+          ],
+          "last_action_target_ns": 1772369469768943666,
+          "parent_published_episode_index": 20,
+          "visual_verdict": "visible_partial",
+          "visual_observations_zh": "开头承接右爪已夹持的同一只杯；左侧随后接手，片尾双腕撤开、杯口朝上。前段的初始接近、取杯已经发生。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 258.53333333333336,
+              "to_s": 267.6333333333333
+            },
+            "right": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 258.53333333333336,
+              "to_s": 267.6333333333333
+            }
+          }
+        }
+      ],
+      "explicit_cuts": [],
+      "short_runs_dropped": [],
+      "between_segments_failed_grid_rows": [
+        {
+          "time_s": 7.330578,
+          "failed": {
+            "width.left.action_span_ms": 31.081
+          }
+        },
+        {
+          "time_s": 7.363911,
+          "failed": {
+            "width.left.state_span_ms": 31.081
+          }
+        }
+      ],
+      "between_segments_explicit_cuts": [],
+      "preparation_evidence": "v3_recovered/segments/41a0b4c13504e2d9d8d6/preparation.json",
+      "primary_split_reason": "width.left interpolation span above 30 ms",
+      "observed_width_interpolation_span_ms": 31.081
+    },
+    {
+      "cohort": "v3_recovered",
+      "recording_id": "88d3c1831bb66af86d8f",
+      "raw_file": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/ea185256476c4b7c9509889c452f949d.mcap",
+      "raw_start_log_ns": 1772378965761119000,
+      "recording_review_note": "绿色杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "recording_review_status": "confirmed_multi_only",
+      "segments": [
+        {
+          "segment_id": "3214609693b9ab11",
+          "shard_episode": 0,
+          "frames": 273,
+          "time_from_raw_start_s": [
+            0.060736333,
+            9.160736333
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            22,
+            68,
+            122,
+            177,
+            226,
+            258,
+            272
+          ],
+          "sampled_times_s": [
+            0.061,
+            0.794,
+            2.327,
+            4.127,
+            5.961,
+            7.594,
+            8.661,
+            9.127
+          ],
+          "observations_start_end_ns": [
+            1772378965821855333,
+            1772378974888522000
+          ],
+          "last_action_target_ns": 1772378974921855333,
+          "parent_published_episode_index": 37,
+          "visual_verdict": "visible_partial",
+          "visual_observations_zh": "绿杯起初侧倒，右爪先移动它；片尾已移近左爪，未见完成转正并撤离。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 504.73333333333335,
+              "to_s": 513.8333333333334
+            },
+            "right": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 504.73333333333335,
+              "to_s": 513.8333333333334
+            }
+          }
+        },
+        {
+          "segment_id": "03088f884d2c723e",
+          "shard_episode": 1,
+          "frames": 185,
+          "time_from_raw_start_s": [
+            9.227403,
+            15.394069666
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            15,
+            46,
+            83,
+            120,
+            153,
+            175,
+            184
+          ],
+          "sampled_times_s": [
+            9.227,
+            9.727,
+            10.761,
+            11.994,
+            13.227,
+            14.327,
+            15.061,
+            15.361
+          ],
+          "observations_start_end_ns": [
+            1772378974988522000,
+            1772378981121855333
+          ],
+          "last_action_target_ns": 1772378981155188666,
+          "parent_published_episode_index": 38,
+          "visual_verdict": "visible_partial",
+          "visual_observations_zh": "开头绿色杯已从原始位置移至左爪近前，随后转正并松开；原始靠近和右爪搬运发生在上一段。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 513.8333333333334,
+              "to_s": 520.0
+            },
+            "right": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 513.8333333333334,
+              "to_s": 520.0
+            }
+          }
+        }
+      ],
+      "explicit_cuts": [],
+      "short_runs_dropped": [],
+      "between_segments_failed_grid_rows": [
+        {
+          "time_s": 9.160736,
+          "failed": {
+            "width.right.action_span_ms": 35.078
+          }
+        },
+        {
+          "time_s": 9.19407,
+          "failed": {
+            "width.right.state_span_ms": 35.078
+          }
+        }
+      ],
+      "between_segments_explicit_cuts": [],
+      "preparation_evidence": "v3_recovered/segments/88d3c1831bb66af86d8f/preparation.json",
+      "primary_split_reason": "width.right interpolation span above 30 ms",
+      "observed_width_interpolation_span_ms": 35.078
+    },
+    {
+      "cohort": "v3_recovered",
+      "recording_id": "f5dbe8440591d68541b9",
+      "raw_file": "[STAGE 3]/domestic_services/bedroom/other/flip_cup_upright/0001/3a9ee585a4ce46dcbef469f254e57bb0.mcap",
+      "raw_start_log_ns": 1772374174705906000,
+      "recording_review_note": "红色杯：两路腕相机可见同一件目标先被一侧夹爪抓持或挪动，继而由对侧转动或放正。",
+      "recording_review_status": "confirmed_multi_only",
+      "segments": [
+        {
+          "segment_id": "30b09ce5ed031ba9",
+          "shard_episode": 0,
+          "frames": 317,
+          "time_from_raw_start_s": [
+            0.068624333,
+            10.635291
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            25,
+            79,
+            142,
+            205,
+            262,
+            300,
+            316
+          ],
+          "sampled_times_s": [
+            0.069,
+            0.902,
+            2.702,
+            4.802,
+            6.902,
+            8.802,
+            10.069,
+            10.602
+          ],
+          "observations_start_end_ns": [
+            1772374174774530333,
+            1772374185307863666
+          ],
+          "last_action_target_ns": 1772374185341197000,
+          "parent_published_episode_index": 61,
+          "visual_verdict": "visible_complete",
+          "visual_observations_zh": "红杯先横卧；左爪拿起并挪动，右爪接手。末段夹爪松开并后撤，连续晚期画面中杯口朝上并站立。",
+          "additional_reviewed_frame_indices": [
+            0,
+            94,
+            142,
+            248,
+            301,
+            316
+          ],
+          "parent_videos": {
+            "left": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+              "from_s": 175.46666666666667,
+              "to_s": 186.03333333333333
+            },
+            "right": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+              "from_s": 190.13333333333333,
+              "to_s": 200.7
+            }
+          }
+        },
+        {
+          "segment_id": "eaf3a553fdbea3d7",
+          "shard_episode": 1,
+          "frames": 125,
+          "time_from_raw_start_s": [
+            10.701957666,
+            14.868624333
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            10,
+            31,
+            56,
+            81,
+            103,
+            118,
+            124
+          ],
+          "sampled_times_s": [
+            10.702,
+            11.035,
+            11.735,
+            12.569,
+            13.402,
+            14.135,
+            14.635,
+            14.835
+          ],
+          "observations_start_end_ns": [
+            1772374185407863666,
+            1772374189541197000
+          ],
+          "last_action_target_ns": 1772374189574530333,
+          "parent_published_episode_index": 62,
+          "visual_verdict": "visible_partial",
+          "visual_observations_zh": "开始时红杯已经口朝上站在台面；后段主要是撤离及静止结果，没有新一轮从侧倒开始的尝试。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+              "from_s": 186.03333333333333,
+              "to_s": 190.2
+            },
+            "right": {
+              "file": "v3_recovered/lerobot/merged/6266994ef73212d2bbc5/videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+              "from_s": 200.7,
+              "to_s": 204.86666666666667
+            }
+          }
+        }
+      ],
+      "explicit_cuts": [],
+      "short_runs_dropped": [],
+      "between_segments_failed_grid_rows": [
+        {
+          "time_s": 10.635291,
+          "failed": {
+            "width.right.action_span_ms": 30.542
+          }
+        },
+        {
+          "time_s": 10.668624,
+          "failed": {
+            "width.right.state_span_ms": 30.542
+          }
+        }
+      ],
+      "between_segments_explicit_cuts": [],
+      "preparation_evidence": "v3_recovered/segments/f5dbe8440591d68541b9/preparation.json",
+      "primary_split_reason": "width.right interpolation span above 30 ms",
+      "observed_width_interpolation_span_ms": 30.542
+    },
+    {
+      "cohort": "v3_explicit",
+      "recording_id": "1f162786df6dbb3c50da",
+      "raw_file": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/f2f5d46aea2b45d2b69af5f46826efe6.mcap",
+      "raw_start_log_ns": 1773063969542794000,
+      "recording_review_note": "双腕画面中，左右夹爪先后接触同一墨绿色或纹样的目标杯，涉及前置移动、交接或共同翻转。",
+      "recording_review_status": "confirmed_multi_only",
+      "segments": [
+        {
+          "segment_id": "43b4f03dafd7c725",
+          "shard_episode": 0,
+          "frames": 308,
+          "time_from_raw_start_s": [
+            0.083382341,
+            10.350049008
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            25,
+            77,
+            138,
+            200,
+            255,
+            292,
+            307
+          ],
+          "sampled_times_s": [
+            0.083,
+            0.917,
+            2.65,
+            4.683,
+            6.75,
+            8.583,
+            9.817,
+            10.317
+          ],
+          "observations_start_end_ns": [
+            1773063969626176341,
+            1773063979859509674
+          ],
+          "last_action_target_ns": 1773063979892843008,
+          "parent_published_episode_index": 3,
+          "visual_verdict": "uncertain_full_attempt",
+          "visual_observations_zh": "深绿色杯从侧倒被操作和转动；片尾右腕贴近杯口，双爪已撤离、杯已独立站稳的证据不足。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 41.9,
+              "to_s": 52.166666666666664
+            },
+            "right": {
+              "file": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 41.9,
+              "to_s": 52.166666666666664
+            }
+          }
+        },
+        {
+          "segment_id": "c8365fd1b272862f",
+          "shard_episode": 1,
+          "frames": 123,
+          "time_from_raw_start_s": [
+            10.416715674,
+            14.516715674
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            10,
+            30,
+            55,
+            79,
+            101,
+            116,
+            122
+          ],
+          "sampled_times_s": [
+            10.417,
+            10.75,
+            11.417,
+            12.25,
+            13.05,
+            13.783,
+            14.283,
+            14.483
+          ],
+          "observations_start_end_ns": [
+            1773063979959509674,
+            1773063984026176341
+          ],
+          "last_action_target_ns": 1773063984059509674,
+          "parent_published_episode_index": 4,
+          "visual_verdict": "visible_partial",
+          "visual_observations_zh": "开始时深绿色杯已经开口朝上，右腕随后离开，杯留在台面上。缺少本段内从侧倒开始的动作。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 52.166666666666664,
+              "to_s": 56.266666666666666
+            },
+            "right": {
+              "file": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 52.166666666666664,
+              "to_s": 56.266666666666666
+            }
+          }
+        }
+      ],
+      "explicit_cuts": [],
+      "short_runs_dropped": [],
+      "between_segments_failed_grid_rows": [
+        {
+          "time_s": 10.350049,
+          "failed": {
+            "width.right.action_span_ms": 30.953
+          }
+        },
+        {
+          "time_s": 10.383382,
+          "failed": {
+            "width.right.state_span_ms": 30.953
+          }
+        }
+      ],
+      "between_segments_explicit_cuts": [],
+      "preparation_evidence": "v3_explicit/segments/1f162786df6dbb3c50da/preparation.json",
+      "primary_split_reason": "width.right interpolation span above 30 ms",
+      "observed_width_interpolation_span_ms": 30.953
+    },
+    {
+      "cohort": "v3_explicit",
+      "recording_id": "7b9bd7f1664f90e53094",
+      "raw_file": "[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0001/3f50f9e0850a4fab840ab101d4b2b17a.mcap",
+      "raw_start_log_ns": 1773058954973525000,
+      "recording_review_note": "双腕画面中，左右夹爪先后接触同一红绿印花色或纹样的目标杯，涉及前置移动、交接或共同翻转。",
+      "recording_review_status": "confirmed_multi_only",
+      "segments": [
+        {
+          "segment_id": "07d01c4e5e974cda",
+          "shard_episode": 0,
+          "frames": 126,
+          "time_from_raw_start_s": [
+            0.084033333,
+            4.284033333
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            10,
+            31,
+            56,
+            81,
+            104,
+            119,
+            125
+          ],
+          "sampled_times_s": [
+            0.084,
+            0.417,
+            1.117,
+            1.951,
+            2.784,
+            3.551,
+            4.051,
+            4.251
+          ],
+          "observations_start_end_ns": [
+            1773058955057558333,
+            1773058959224225000
+          ],
+          "last_action_target_ns": 1773058959257558333,
+          "parent_published_episode_index": 10,
+          "visual_verdict": "visible_partial",
+          "visual_observations_zh": "红绿印花目标杯起初在多杯中横放；片末右腕开始靠近，未看到松开撤离后的立杯。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 129.23333333333335,
+              "to_s": 133.43333333333334
+            },
+            "right": {
+              "file": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 129.23333333333335,
+              "to_s": 133.43333333333334
+            }
+          }
+        },
+        {
+          "segment_id": "bd70ded7e9cedbd6",
+          "shard_episode": 1,
+          "frames": 348,
+          "time_from_raw_start_s": [
+            4.3507,
+            15.9507
+          ],
+          "time_end_includes_next_frame_action": true,
+          "sampled_frame_indices": [
+            0,
+            28,
+            87,
+            156,
+            226,
+            288,
+            330,
+            347
+          ],
+          "sampled_times_s": [
+            4.351,
+            5.284,
+            7.251,
+            9.551,
+            11.884,
+            13.951,
+            15.351,
+            15.917
+          ],
+          "observations_start_end_ns": [
+            1773058959324225000,
+            1773058970890891666
+          ],
+          "last_action_target_ns": 1773058970924225000,
+          "parent_published_episode_index": 11,
+          "visual_verdict": "uncertain_full_attempt",
+          "visual_observations_zh": "开头右腕已靠近红绿印花杯，后续双腕依次操作并撤开；无法确认切点前是否已移动目标，末段一侧夹爪也局部遮挡杯体。",
+          "parent_videos": {
+            "left": {
+              "file": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+              "from_s": 133.43333333333334,
+              "to_s": 145.03333333333336
+            },
+            "right": {
+              "file": "v3_explicit/lerobot/merged/9f759e2a9ecf6ba11baf/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+              "from_s": 133.43333333333334,
+              "to_s": 145.03333333333336
+            }
+          }
+        }
+      ],
+      "explicit_cuts": [],
+      "short_runs_dropped": [],
+      "between_segments_failed_grid_rows": [
+        {
+          "time_s": 4.284033,
+          "failed": {
+            "width.right.action_span_ms": 31.023
+          }
+        },
+        {
+          "time_s": 4.317367,
+          "failed": {
+            "width.right.state_span_ms": 31.023
+          }
+        }
+      ],
+      "between_segments_explicit_cuts": [],
+      "preparation_evidence": "v3_explicit/segments/7b9bd7f1664f90e53094/preparation.json",
+      "primary_split_reason": "width.right interpolation span above 30 ms",
+      "observed_width_interpolation_span_ms": 31.023
+    }
+  ]
+}

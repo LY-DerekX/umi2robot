@@ -1,0 +1,740 @@
+{
+  "version": "v3-paired-calibration-geometry-1",
+  "archive": "RealOmni UMI data/DAS_Gripper_V3.zip",
+  "archive_sha256": "be3f200eac7f45871596b2995d4992da6f9d685162d99842e63d5dffb31ea72e",
+  "recorded_pose_origin_source": "evidence/sources/realomni_public_contract.json",
+  "viewer_mapping_url": "https://monitor.genrobot.click",
+  "viewer_bundle_sha256": "37053c5ad8a932bbdead9125956f4ae091894aa78de031f7ff70c886cf2e0023",
+  "fitted_center_m": [
+    0.014530398807132177,
+    0.0003423059941740974,
+    -0.0038416493343492054
+  ],
+  "nominal_camera_link_m": [
+    -0.000791999999999994,
+    0.000118586624767,
+    -0.0016148068
+  ],
+  "pad_centroids_local_m": [
+    [
+      0.03288470457621846,
+      -0.03667053172434365,
+      -0.009499957351910551
+    ],
+    [
+      0.0328847046800267,
+      0.03667053172615563,
+      -0.009500042391670576
+    ]
+  ],
+  "samples": [
+    {
+      "group": "known_fit",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/5207f6b898fd463e8fff2ef4bccf4b1f.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 900,
+          "sampled_frames": 53,
+          "visible_stable_pairs": 14,
+          "gyro_to_cad_axes_difference_deg": 0.33424538741213516
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 901,
+          "sampled_frames": 53,
+          "visible_stable_pairs": 13,
+          "gyro_to_cad_axes_difference_deg": 0.3586161230789498
+        }
+      ],
+      "fitted": {
+        "pad_observations": 54,
+        "width_range_m": [
+          0.023613879457116127,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 2.2798575299430044,
+        "p90_error_at_400px": 38.400305607373475
+      },
+      "nominal": {
+        "pad_observations": 54,
+        "width_range_m": [
+          0.023613879457116127,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 12.308765077081734,
+        "p90_error_at_400px": 38.84839951515634
+      }
+    },
+    {
+      "group": "known_fit",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/01a3a76b0c194652941550a82997eeb0.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1101,
+          "sampled_frames": 65,
+          "visible_stable_pairs": 28,
+          "gyro_to_cad_axes_difference_deg": 0.14078467614928822
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1101,
+          "sampled_frames": 65,
+          "visible_stable_pairs": 9,
+          "gyro_to_cad_axes_difference_deg": 0.32982480846061746
+        }
+      ],
+      "fitted": {
+        "pad_observations": 74,
+        "width_range_m": [
+          0.03435201570391655,
+          0.05820055678486824
+        ],
+        "median_error_at_400px": 1.2177098685668277,
+        "p90_error_at_400px": 2.8765606571745472
+      },
+      "nominal": {
+        "pad_observations": 74,
+        "width_range_m": [
+          0.03435201570391655,
+          0.05820055678486824
+        ],
+        "median_error_at_400px": 8.928398196537977,
+        "p90_error_at_400px": 10.991012997472819
+      }
+    },
+    {
+      "group": "known_fit",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/0e7d4263419347bba2a248cc90ad6062.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1340,
+          "sampled_frames": 79,
+          "visible_stable_pairs": 10,
+          "gyro_to_cad_axes_difference_deg": 0.40207939843243456
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1342,
+          "sampled_frames": 79,
+          "visible_stable_pairs": 7,
+          "gyro_to_cad_axes_difference_deg": 0.45964705292514324
+        }
+      ],
+      "fitted": {
+        "pad_observations": 34,
+        "width_range_m": [
+          0.03317873179912567,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 6.613718705708081,
+        "p90_error_at_400px": 33.2642365141198
+      },
+      "nominal": {
+        "pad_observations": 34,
+        "width_range_m": [
+          0.03317873179912567,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 12.884326011548254,
+        "p90_error_at_400px": 34.37458075605675
+      }
+    },
+    {
+      "group": "known_fit",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/trash_cleanup/collect_trash/0003/a6db2f77df7447b2952d571517ba477d.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1392,
+          "sampled_frames": 82,
+          "visible_stable_pairs": 0,
+          "gyro_to_cad_axes_difference_deg": 0.061628604230957174
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1395,
+          "sampled_frames": 83,
+          "visible_stable_pairs": 15,
+          "gyro_to_cad_axes_difference_deg": 0.3484754659551157
+        }
+      ],
+      "fitted": {
+        "pad_observations": 30,
+        "width_range_m": [
+          0.04595219170834209,
+          0.1027422517859321
+        ],
+        "median_error_at_400px": 1.7647787967331507,
+        "p90_error_at_400px": 4.66828520578714
+      },
+      "nominal": {
+        "pad_observations": 30,
+        "width_range_m": [
+          0.04595219170834209,
+          0.1027422517859321
+        ],
+        "median_error_at_400px": 11.521203882952666,
+        "p90_error_at_400px": 14.048676811203046
+      }
+    },
+    {
+      "group": "known_holdout",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/5dd2b5a5e7c64e2fac27c08fa7451c08.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1365,
+          "sampled_frames": 81,
+          "visible_stable_pairs": 45,
+          "gyro_to_cad_axes_difference_deg": 0.499025248991295
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1366,
+          "sampled_frames": 81,
+          "visible_stable_pairs": 3,
+          "gyro_to_cad_axes_difference_deg": 0.7207178431439486
+        }
+      ],
+      "fitted": {
+        "pad_observations": 96,
+        "width_range_m": [
+          0.016461223363876343,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 5.541397365576122,
+        "p90_error_at_400px": 13.162693137507837
+      },
+      "nominal": {
+        "pad_observations": 96,
+        "width_range_m": [
+          0.016461223363876343,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 10.280283549250354,
+        "p90_error_at_400px": 14.418620493614224
+      }
+    },
+    {
+      "group": "known_holdout",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0020/36a5ea276eaf4904bb63cd08033125a5.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1267,
+          "sampled_frames": 75,
+          "visible_stable_pairs": 25,
+          "gyro_to_cad_axes_difference_deg": 0.22837175475413232
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1268,
+          "sampled_frames": 75,
+          "visible_stable_pairs": 2,
+          "gyro_to_cad_axes_difference_deg": 0.47109567678964714
+        }
+      ],
+      "fitted": {
+        "pad_observations": 54,
+        "width_range_m": [
+          0.039957907998892074,
+          0.0929023350488275
+        ],
+        "median_error_at_400px": 2.8902769994808857,
+        "p90_error_at_400px": 4.601168444346954
+      },
+      "nominal": {
+        "pad_observations": 54,
+        "width_range_m": [
+          0.039957907998892074,
+          0.0929023350488275
+        ],
+        "median_error_at_400px": 11.179152136171542,
+        "p90_error_at_400px": 12.985218192501593
+      }
+    },
+    {
+      "group": "known_holdout",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0023/3c5bf2c632d243c78b25afc2faa5da44.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1345,
+          "sampled_frames": 80,
+          "visible_stable_pairs": 32,
+          "gyro_to_cad_axes_difference_deg": 0.30896619197901704
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1346,
+          "sampled_frames": 80,
+          "visible_stable_pairs": 30,
+          "gyro_to_cad_axes_difference_deg": 0.1348751596978291
+        }
+      ],
+      "fitted": {
+        "pad_observations": 124,
+        "width_range_m": [
+          0.0319304164569547,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 4.296282438537917,
+        "p90_error_at_400px": 9.166307350798919
+      },
+      "nominal": {
+        "pad_observations": 124,
+        "width_range_m": [
+          0.0319304164569547,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 11.35855022737222,
+        "p90_error_at_400px": 14.645364056166349
+      }
+    },
+    {
+      "group": "recovered_holdout",
+      "path": "RealOmni UMI data/Folding_Clothes_and_Zipper_Operations/fold_and_store_clothes/00004/00884.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1675,
+          "sampled_frames": 99,
+          "visible_stable_pairs": 7,
+          "gyro_to_cad_axes_difference_deg": 0.03510766594088498
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1675,
+          "sampled_frames": 99,
+          "visible_stable_pairs": 11,
+          "gyro_to_cad_axes_difference_deg": 0.33725393703477363
+        }
+      ],
+      "fitted": {
+        "pad_observations": 36,
+        "width_range_m": [
+          0.012826412605376527,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 10.8524996529375,
+        "p90_error_at_400px": 18.678381427033095
+      },
+      "nominal": {
+        "pad_observations": 36,
+        "width_range_m": [
+          0.012826412605376527,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 12.59496692776216,
+        "p90_error_at_400px": 24.058517577752152
+      },
+      "gray_outline_check": [
+        {
+          "visible_pad_outlines": 82,
+          "median_outline_mean_distance_px": 1.13427734375,
+          "control_minus12_px": 2.2353515625,
+          "control_plus12_px": 2.3984375
+        },
+        {
+          "visible_pad_outlines": 100,
+          "median_outline_mean_distance_px": 1.41357421875,
+          "control_minus12_px": 1.8251953125,
+          "control_plus12_px": 1.76708984375
+        }
+      ]
+    },
+    {
+      "group": "recovered_holdout",
+      "path": "RealOmni UMI data/Folding_Clothes_and_Zipper_Operations/fold_and_store_clothes/00018/00325.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1771,
+          "sampled_frames": 105,
+          "visible_stable_pairs": 15,
+          "gyro_to_cad_axes_difference_deg": 0.32147091394027827
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1771,
+          "sampled_frames": 105,
+          "visible_stable_pairs": 15,
+          "gyro_to_cad_axes_difference_deg": 0.1357871366630146
+        }
+      ],
+      "fitted": {
+        "pad_observations": 60,
+        "width_range_m": [
+          0.01788689175632691,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 3.611379755646596,
+        "p90_error_at_400px": 31.578182448623956
+      },
+      "nominal": {
+        "pad_observations": 60,
+        "width_range_m": [
+          0.01788689175632691,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 11.187236768298245,
+        "p90_error_at_400px": 34.17288478289098
+      }
+    },
+    {
+      "group": "recovered_holdout",
+      "path": "RealOmni UMI data/Folding_Clothes_and_Zipper_Operations/fold_and_store_clothes/00018/00426.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1678,
+          "sampled_frames": 99,
+          "visible_stable_pairs": 12,
+          "gyro_to_cad_axes_difference_deg": 0.10948737051364536
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1678,
+          "sampled_frames": 99,
+          "visible_stable_pairs": 27,
+          "gyro_to_cad_axes_difference_deg": 0.2397185136835511
+        }
+      ],
+      "fitted": {
+        "pad_observations": 78,
+        "width_range_m": [
+          0.009860122561928426,
+          0.07970006346373401
+        ],
+        "median_error_at_400px": 4.714464566352854,
+        "p90_error_at_400px": 14.650294076698538
+      },
+      "nominal": {
+        "pad_observations": 78,
+        "width_range_m": [
+          0.009860122561928426,
+          0.07970006346373401
+        ],
+        "median_error_at_400px": 10.863904359155006,
+        "p90_error_at_400px": 20.764175503135213
+      }
+    },
+    {
+      "group": "recovered_holdout",
+      "path": "RealOmni UMI data/Organize_Clutter/desktop_object_sorting/00002/01239.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1878,
+          "sampled_frames": 111,
+          "visible_stable_pairs": 54,
+          "gyro_to_cad_axes_difference_deg": 0.19001724747175638
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1874,
+          "sampled_frames": 111,
+          "visible_stable_pairs": 40,
+          "gyro_to_cad_axes_difference_deg": 0.18939827258444433
+        }
+      ],
+      "fitted": {
+        "pad_observations": 188,
+        "width_range_m": [
+          0.010131860348995547,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 3.790604610088026,
+        "p90_error_at_400px": 13.200827152574954
+      },
+      "nominal": {
+        "pad_observations": 188,
+        "width_range_m": [
+          0.010131860348995547,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 11.802444224760668,
+        "p90_error_at_400px": 18.93672664595151
+      }
+    },
+    {
+      "group": "recovered_holdout",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/organization/organize_plates_and_bowls/0002/bfd5b3bd71a846048fb9292ec8d46545.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1652,
+          "sampled_frames": 98,
+          "visible_stable_pairs": 10,
+          "gyro_to_cad_axes_difference_deg": 0.1429345673648869
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1654,
+          "sampled_frames": 98,
+          "visible_stable_pairs": 1,
+          "gyro_to_cad_axes_difference_deg": 0.232865267453332
+        }
+      ],
+      "fitted": {
+        "pad_observations": 22,
+        "width_range_m": [
+          0.01785352687155363,
+          0.06778133383848356
+        ],
+        "median_error_at_400px": 3.907708793601415,
+        "p90_error_at_400px": 7.957753048973
+      },
+      "nominal": {
+        "pad_observations": 22,
+        "width_range_m": [
+          0.01785352687155363,
+          0.06778133383848356
+        ],
+        "median_error_at_400px": 5.4327084532059144,
+        "p90_error_at_400px": 11.178432794075752
+      }
+    },
+    {
+      "group": "recovered_holdout",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_small_clothes/0001/8b3c7175214445ed82315a1d017c4a07.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1477,
+          "sampled_frames": 87,
+          "visible_stable_pairs": 48,
+          "gyro_to_cad_axes_difference_deg": 0.23055906312214608
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1475,
+          "sampled_frames": 87,
+          "visible_stable_pairs": 47,
+          "gyro_to_cad_axes_difference_deg": 0.3047388125907171
+        }
+      ],
+      "fitted": {
+        "pad_observations": 190,
+        "width_range_m": [
+          0.013487279503653004,
+          0.10183085501194
+        ],
+        "median_error_at_400px": 3.380337130940808,
+        "p90_error_at_400px": 6.836830589678756
+      },
+      "nominal": {
+        "pad_observations": 190,
+        "width_range_m": [
+          0.013487279503653004,
+          0.10183085501194
+        ],
+        "median_error_at_400px": 10.535993194792201,
+        "p90_error_at_400px": 13.33496127272585
+      }
+    },
+    {
+      "group": "recovered_holdout",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/kitchen/organization/organize_plates_and_bowls/0010/19826c585a5d44c6a022cfa4c04a8249.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1748,
+          "sampled_frames": 103,
+          "visible_stable_pairs": 54,
+          "gyro_to_cad_axes_difference_deg": 0.15874696371732516
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1748,
+          "sampled_frames": 103,
+          "visible_stable_pairs": 71,
+          "gyro_to_cad_axes_difference_deg": 0.9778625059271081
+        }
+      ],
+      "fitted": {
+        "pad_observations": 250,
+        "width_range_m": [
+          0.019391383433310174,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 7.239307315056009,
+        "p90_error_at_400px": 42.877477099110585
+      },
+      "nominal": {
+        "pad_observations": 250,
+        "width_range_m": [
+          0.019391383433310174,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 12.562251490106584,
+        "p90_error_at_400px": 31.721697475249062
+      }
+    },
+    {
+      "group": "recovered_holdout",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upside_down/0001/08c609e0e29441c39173d6e404f75ecf.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 514,
+          "sampled_frames": 31,
+          "visible_stable_pairs": 18,
+          "gyro_to_cad_axes_difference_deg": 0.3089723757785468
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 516,
+          "sampled_frames": 31,
+          "visible_stable_pairs": 25,
+          "gyro_to_cad_axes_difference_deg": 0.3209580953421536
+        }
+      ],
+      "fitted": {
+        "pad_observations": 86,
+        "width_range_m": [
+          0.06541557229008439,
+          0.10278282314538956
+        ],
+        "median_error_at_400px": 2.0154842941769004,
+        "p90_error_at_400px": 2.8105276626500464
+      },
+      "nominal": {
+        "pad_observations": 86,
+        "width_range_m": [
+          0.06541557229008439,
+          0.10278282314538956
+        ],
+        "median_error_at_400px": 12.546511120916925,
+        "p90_error_at_400px": 14.005607163856006
+      }
+    },
+    {
+      "group": "recovered_holdout",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0002/a40cebf614f043278f67fbc371d5b945.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1183,
+          "sampled_frames": 70,
+          "visible_stable_pairs": 34,
+          "gyro_to_cad_axes_difference_deg": 0.12821503079228388
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1185,
+          "sampled_frames": 70,
+          "visible_stable_pairs": 16,
+          "gyro_to_cad_axes_difference_deg": 0.1339952312114106
+        }
+      ],
+      "fitted": {
+        "pad_observations": 100,
+        "width_range_m": [
+          0.0328694246950722,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 2.551988162253629,
+        "p90_error_at_400px": 7.213564710606497
+      },
+      "nominal": {
+        "pad_observations": 100,
+        "width_range_m": [
+          0.0328694246950722,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 11.577894851829994,
+        "p90_error_at_400px": 16.187598238570885
+      }
+    },
+    {
+      "group": "recovered_holdout",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upright/0004/6f802b41491f49f4b83c1ddd0f2b6899.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 446,
+          "sampled_frames": 27,
+          "visible_stable_pairs": 22,
+          "gyro_to_cad_axes_difference_deg": 1.0519754416783764
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 446,
+          "sampled_frames": 27,
+          "visible_stable_pairs": 3,
+          "gyro_to_cad_axes_difference_deg": 0.3130604661550464
+        }
+      ],
+      "fitted": {
+        "pad_observations": 50,
+        "width_range_m": [
+          0.05843412988002719,
+          0.10279451310634613
+        ],
+        "median_error_at_400px": 2.1795198906420463,
+        "p90_error_at_400px": 2.806091007170234
+      },
+      "nominal": {
+        "pad_observations": 50,
+        "width_range_m": [
+          0.05843412988002719,
+          0.10279451310634613
+        ],
+        "median_error_at_400px": 11.68431639730635,
+        "p90_error_at_400px": 14.48013841893523
+      }
+    },
+    {
+      "group": "recovered_holdout",
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_pant/0001/7da075d522734aa1860c89a6906f6b9e.mcap",
+      "hands": [
+        {
+          "hand": 0,
+          "decoded_frames": 1291,
+          "sampled_frames": 76,
+          "visible_stable_pairs": 6,
+          "gyro_to_cad_axes_difference_deg": 0.120964719810216
+        },
+        {
+          "hand": 1,
+          "decoded_frames": 1293,
+          "sampled_frames": 77,
+          "visible_stable_pairs": 5,
+          "gyro_to_cad_axes_difference_deg": 0.08470105849951474
+        }
+      ],
+      "fitted": {
+        "pad_observations": 22,
+        "width_range_m": [
+          0.013453585944189186,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 3.5676247415221694,
+        "p90_error_at_400px": 45.13681318652933
+      },
+      "nominal": {
+        "pad_observations": 22,
+        "width_range_m": [
+          0.013453585944189186,
+          0.10300199687480927
+        ],
+        "median_error_at_400px": 10.953767546137701,
+        "p90_error_at_400px": 40.56106833959208
+      }
+    }
+  ],
+  "limitations": [
+    "The blue pad footprint has unknown thickness and threshold-dependent boundaries.",
+    "The recorded pose origin uses the publisher's camera0 convention; solid geometry and unit variability are uncalibrated.",
+    "Small or occluded pads and fast opening changes are excluded from the image check.",
+    "A matched camera calibration does not identify the physical hardware model by itself."
+  ],
+  "accuracy_bound_mm": null,
+  "fit_method": "Soft-L1 fit of a common projection-centre translation in CAD coordinates on four labelled V3 recordings; silhouette-centroid residuals in 400x325 pixels. Widths change by at most 3 mm in a 140 ms window.",
+  "axes_method": "Compare recorded pose angular velocity to calibrated CAD-root IMU axes via independent gyro alignment and time-delay search.",
+  "edge_validation_method": "If blue-centroid validation fails on a recovered recording, verify projected silhouettes on both hands using grayscale Canny edges, stable open pads, all eligible frames and +/-12 pixel translated negative controls. Require each hand median outline distance <4 px and smaller than both controls."
+}

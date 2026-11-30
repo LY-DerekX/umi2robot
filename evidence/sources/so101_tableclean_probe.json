@@ -1,0 +1,196 @@
+{
+ "record": "so101_dataset_probe",
+ "dataset": {
+  "root": "SO101 data/DerekLX__lerobot_tableclean",
+  "robot_type": "so101_follower",
+  "codebase_version": "v3.0",
+  "fps": 30,
+  "episodes": 131,
+  "frames": 136106,
+  "info_sha256": "4aee390ae4533be06700aecf5ec3b4cf3273862ee27960d34e9ff88f90fa62fa"
+ },
+ "calibration": {
+  "file": "configs/robots/calibration/determ_follower_arm.json",
+  "sha256": "551f113854dfe84fc4582405cddf10b7ef309ff7c92102204503d3bf3bd6f1a4"
+ },
+ "units": {
+  "per_column": {
+   "shoulder_pan": {
+    "state_step": 0.0879,
+    "action_step": 0.1225,
+    "degree_step": 0.0879,
+    "normalized_step_with_this_calibration": 0.1208,
+    "state_min_max": [
+     -72.31,
+     72.57
+    ],
+    "action_at_100_percent": 0.0
+   },
+   "shoulder_lift": {
+    "state_step": 0.0879,
+    "action_step": 0.1018,
+    "degree_step": 0.0879,
+    "normalized_step_with_this_calibration": 0.1024,
+    "state_min_max": [
+     -85.41,
+     87.43
+    ],
+    "action_at_100_percent": 0.06
+   },
+   "elbow_flex": {
+    "state_step": 0.0879,
+    "action_step": 0.0986,
+    "degree_step": 0.0879,
+    "normalized_step_with_this_calibration": 0.0986,
+    "state_min_max": [
+     -87.52,
+     89.01
+    ],
+    "action_at_100_percent": 0.134
+   },
+   "wrist_flex": {
+    "state_step": 0.0879,
+    "action_step": 0.0867,
+    "degree_step": 0.0879,
+    "normalized_step_with_this_calibration": 0.0869,
+    "state_min_max": [
+     -23.78,
+     99.47
+    ],
+    "action_at_100_percent": 0.005
+   },
+   "wrist_roll": {
+    "state_step": 0.0879,
+    "action_step": 0.0525,
+    "degree_step": 0.0879,
+    "normalized_step_with_this_calibration": 0.0488,
+    "state_min_max": [
+     -54.64,
+     26.51
+    ],
+    "action_at_100_percent": 0.0
+   },
+   "gripper": {
+    "state_step": 0.0678,
+    "action_step": 0.0811,
+    "degree_step": 0.0879,
+    "normalized_step_with_this_calibration": 0.0678,
+    "state_min_max": [
+     1.09,
+     88.26
+    ],
+    "action_at_100_percent": 0.0
+   }
+  },
+  "arm_joints": "degrees",
+  "gripper_ticks_from_step": 1474.9,
+  "gripper_ticks_in_calibration": 1474,
+  "recorded_with_this_calibration": true,
+  "note": "Arm joint columns at exactly +-100 in the action are the leader arm's range limit sent as a degree target; the follower stops at its own limit."
+ },
+ "pose_statistics": {
+  "robot_config": "configs/robots/so101.yaml",
+  "joint_zero_offsets": {
+   "wrist_roll": -87.2
+  },
+  "wrist_roll_reading_p1_p50_p99": [
+   -21.2,
+   -0.9,
+   10.1
+  ],
+  "roll_of_camera_side_from_upright_deg_p5_p50_p95": [
+   -6.2,
+   0.6,
+   12.0
+  ],
+  "approach_pitch_deg_p5_p50_p95": [
+   -73.1,
+   -51.8,
+   -26.9
+  ],
+  "opening_mm_min_max": [
+   1.9,
+   110.1
+  ]
+ },
+ "fingertip_height": {
+  "reference": "base bottom at z = -2.4 mm in base_link (the table if the base stands on it)",
+  "min_mm": -61.5,
+  "by_distance": [
+   {
+    "distance_from_pan_axis_mm": [
+     100,
+     140
+    ],
+    "frames": 214,
+    "lowest_fingertip_height_mm": -5.8
+   },
+   {
+    "distance_from_pan_axis_mm": [
+     140,
+     180
+    ],
+    "frames": 6548,
+    "lowest_fingertip_height_mm": 10.8
+   },
+   {
+    "distance_from_pan_axis_mm": [
+     180,
+     220
+    ],
+    "frames": 1281,
+    "lowest_fingertip_height_mm": -14.5
+   },
+   {
+    "distance_from_pan_axis_mm": [
+     220,
+     260
+    ],
+    "frames": 1355,
+    "lowest_fingertip_height_mm": -35.2
+   },
+   {
+    "distance_from_pan_axis_mm": [
+     260,
+     300
+    ],
+    "frames": 1433,
+    "lowest_fingertip_height_mm": -44.3
+   },
+   {
+    "distance_from_pan_axis_mm": [
+     300,
+     340
+    ],
+    "frames": 1560,
+    "lowest_fingertip_height_mm": -28.3
+   },
+   {
+    "distance_from_pan_axis_mm": [
+     340,
+     380
+    ],
+    "frames": 1015,
+    "lowest_fingertip_height_mm": -19.3
+   },
+   {
+    "distance_from_pan_axis_mm": [
+     380,
+     420
+    ],
+    "frames": 166,
+    "lowest_fingertip_height_mm": -21.7
+   }
+  ],
+  "base_on_table": true,
+  "zero_corrections_that_clear_the_table": {
+   "lowest_0.2_percent_height_mm_now": -34.1,
+   "single_joint_deg": {
+    "shoulder_lift": -8.0,
+    "elbow_flex": -12.0,
+    "wrist_flex": null
+   }
+  },
+  "note": "Negative heights mean the model puts the fingertip below the base's own bottom. With the base standing on the table that is impossible, so at least one pitch joint's zero is off; the recordings show the size of the error but not how it is split between the joints."
+ }
+}

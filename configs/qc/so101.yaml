@@ -1,0 +1,123 @@
+# SO-101 30 Hz 数据集时间轴导入策略。L0 保留 frame_grid 警告；不将其升级为物理同步证据。
+# 其余门禁保留，缺失标定、指令语义或数据证据仍 hold。
+version: qc-so101-frame-grid-v1
+purpose: so101_offline_command_import
+stages:
+  L0:
+    required:
+    - l0_readable
+    - l0_topics
+    - l0_time_semantics
+    - l0_units
+    - l0_width_range
+    - l0_device_version
+    - l0_calibration
+    critical:
+    - l0_readable
+    - l0_topics
+    - l0_time_semantics
+    - l0_units
+    - l0_width_range
+    - l0_device_version
+    na_exempt: []
+    diagnostic:
+    - l0_gaps
+    - l0_pose_jumps
+    - l0_frame_change
+    - l0_bitrate
+    - l0_pose_gyro
+    - l0_width_constant              # 只进报告：SO-101 夹爪可能整段不动，未校准前不拦
+  L1:
+    required:
+    - l1_grid
+    - l1_values
+    - l1_image_refs
+    - l1_interp_span
+    - l1_min_length
+    - l1_provenance
+    - l1_motion
+    - l1_gripper
+    critical:
+    - l1_grid
+    - l1_values
+    - l1_image_refs
+    - l1_interp_span
+    - l1_min_length
+    - l1_provenance
+    na_exempt: []
+    diagnostic:
+    - l1_retention
+  L2:
+    required:
+    - l2_finalized
+    - l2_readable
+    - l2_features
+    - l2_stats
+    - l2_roundtrip
+    - l2_manifest
+    critical:
+    - l2_finalized
+    - l2_readable
+    - l2_features
+    - l2_stats
+    - l2_roundtrip
+    - l2_manifest
+    na_exempt: []
+    diagnostic:
+    - l2_visual
+evidence:
+  semantics:
+  - transform_math
+  - tcp_params:{device_version}
+  - reference_point:{source}
+  - clock_relation:{source}
+  - image_width_sync:{source}
+  - opening_range:{source}          # 开口名义范围与容差的来源、不确定度已核实（第 2 层的设备范围）
+  accuracy:
+  - scale_error:{device_version}
+  - pose_sync_error:{device_version}
+thresholds:
+  L0:
+    gaps:
+      invalid_if_over_ms: 50
+    pose_jumps:
+      invalid_if_over_m: 0.05
+    frame_change:
+      repeat_mad: 1.0
+    bitrate:
+      bpp_h264_note: 0.08
+    pose_gyro:
+      min_excitation_rad_s: 0.5
+      min_peak_ratio: 2.0
+      window_s: 8
+    units:                           # 开口范围只在这里定义一次，L1 与 prepare 共用
+      # 占位：0–0.103 m 抄自 RealOmni，不是 SO-101 的范围。官方没有给出最大开口的毫米数（URDF 只有夹爪转角 -10°~100°，
+      # LeRobot 的 0–100 是电机刻度的归一化）；每条臂两点标定后按实测开口改，见 configs/robots/bi_so101.yaml
+      gripper_range_m:
+      - 0.0
+      - 0.103
+      gripper_range_tolerance_m: null       # 未登记：越出名义范围即整份拒绝
+      gripper_range_tolerance_basis: null   # 填容差必须同时填依据
+      gripper_range_reject_fraction: 0.5    # 登记容差后才起作用：任一必需开口流超出容差的样本占比 ≥ 此值即整份拒绝；不核实单位
+  L1:
+    grid:
+      step_tolerance_ns: 1
+    image_refs:
+      max_offset_ms: 16.7
+    interp_span:
+      pose_max_ms: 40
+      width_max_ms: 40
+      command_max_age_ms: 1          # 与 convert/so101.yaml view.command_max_age_ms 一致
+    min_length:
+      seconds: 2.0
+    rotation:
+      tol: 0.0001
+    motion:
+      speed_p99_max_mps: 1.5
+    # l1_gripper 使用 L0.units 的同一开口范围与容差
+  L2:
+    roundtrip_tol:
+      position_m: 0.0001
+      rot6d: 0.0001
+      gripper_m: 0.0001
+    visual_sample_ratio: 0.05

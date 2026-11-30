@@ -1,0 +1,2697 @@
+{
+  "version": "realomni-v3-recovered-relative-time-1",
+  "use": "Approximate offline dual-wrist TCP trajectories on the indicated manifest.",
+  "manifest": "configs/manifests/realomni_v3_recovered.csv",
+  "manifest_sha256": "d80538f0e0a818781ee8a861534333bfe779101c224885128f4ab20249b30e26",
+  "published_format_sources": [
+    "evidence/sources/realomni_public_contract.json",
+    "evidence/sources/realomni_known_v4_d984ac_contract.json"
+  ],
+  "published_scope": "Publisher defines eef_pose at camera0 and tools use metre-valued base_link plus the common nanosecond Header axis. The referenced V4-specific physical estimates were not applied here.",
+  "raw_fields": {
+    "recordings": 745,
+    "messages": {
+      "compressed_messages": 1966918,
+      "magnetic_encoder_messages": 3280989,
+      "eef_pose_messages": 1962723,
+      "robot_info_messages": 1962723,
+      "paired": 1962721,
+      "unpaired_pose": 0,
+      "different_pairs": 0
+    },
+    "header_unequal_to_mcap_log": 0,
+    "pose_comparison": "Compare xyz/xyzw of eef_pose to sim/robot_info.base_link.transform at unique identical Header timestamps per hand. Header to log_time checked for every row of every compared topic."
+  },
+  "sample_selection": "One recovered file per each of the 21 ordered camera-calibration pairs, taking file size nearest 40 MB and breaking ties by source path. Also include all four earlier-batch files. Three known V3 controls, three recovered controls from different tasks, and one unversioned recording outside the manifest did not enter the fit. The three held-out recovered files are selected nearest 50 MB among independent files in the organize_fruits, organize_jewelry and fold_and_store_large_clothes tasks.",
+  "estimators": {
+    "image": "scripts/estimate_image_latency.py compares KLT background angular speed with pose angular speed; delta = pose time minus recorded image time. Require recording camera_info, peak NCC >= 0.75, >=100 rotation estimates and peak inside +/-145ms.",
+    "width": "scripts/estimate_v3_aperture_latency.py compares image pad separation against magnetic encoder. Fit width-to-separation curves on stationary frames of each half and score moving frames of the other half. Accept both folds within 12 ms, at least 30 total evaluated moving frames, a pooled peak inside +/-135ms and improvement over near-zero lag (+1ms). Width shift = image-to-pose delta minus image-to-encoder lag.",
+    "family_summary": "Take median accepted per-hand relative shifts from the fit set, then round to whole milliseconds. Same estimate on left and right."
+  },
+  "offsets_ns": {
+    "image.left": -33000000,
+    "image.right": -33000000,
+    "width.left": 12000000,
+    "width.right": 12000000
+  },
+  "summary": {
+    "fit": {
+      "image": {
+        "accepted_hands": 44,
+        "median_ms": -33.29042440321256,
+        "range_ms": [
+          -37.28106657071626,
+          -26.65099214940197
+        ]
+      },
+      "width": {
+        "accepted_hands": 17,
+        "median_ms": 12.117230858586758,
+        "range_ms": [
+          2.401224680018551,
+          27.887313272277353
+        ]
+      }
+    },
+    "held_out_recovered": {
+      "image": {
+        "accepted_hands": 6,
+        "median_ms": -33.561387171936445,
+        "range_ms": [
+          -37.04271813282674,
+          -29.542299860623935
+        ]
+      },
+      "width": {
+        "accepted_hands": 3,
+        "median_ms": 7.457700139376065,
+        "range_ms": [
+          3.779257703524955,
+          20.497967714081952
+        ]
+      }
+    },
+    "known_v3_control": {
+      "image": {
+        "accepted_hands": 5,
+        "median_ms": -34.95449441304392,
+        "range_ms": [
+          -35.39690803747901,
+          -30.494433100832165
+        ]
+      },
+      "width": {
+        "accepted_hands": 2,
+        "median_ms": 18.824298774738537,
+        "range_ms": [
+          15.603091962520992,
+          22.045505586956082
+        ]
+      }
+    },
+    "out_of_manifest_unversioned_control": {
+      "image": {
+        "accepted_hands": 2,
+        "median_ms": -34.181185619775306,
+        "range_ms": [
+          -35.40588087312334,
+          -32.95649036642727
+        ]
+      },
+      "width": {
+        "accepted_hands": 2,
+        "median_ms": 10.818814380224698,
+        "range_ms": [
+          6.043509633572732,
+          15.594119126876663
+        ]
+      }
+    }
+  },
+  "measurements": [
+    {
+      "path": "RealOmni UMI data/Folding_Clothes_and_Zipper_Operations/fold_and_store_clothes/00004/00884.mcap",
+      "sha256": "93c200695928b3aaa11863ee0c94f71787ca2a4706aba9874acf742aa3ff789d",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -29.63646351390657,
+            "peak_ncc": 0.8136539759324354,
+            "ncc_at_0": 0.7833315234093462,
+            "frames_with_rotation": 1448,
+            "pose_rate_hz": 30.000000300000004,
+            "omega_p90_deg_s": 59.025672580801185,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1675,
+            "detected": 672,
+            "validation_counts": [
+              [
+                165,
+                71
+              ],
+              [
+                171,
+                84
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.3246724535346175,
+              0.5572990803087237
+            ],
+            "image_to_encoder_lag_ms": -41.0,
+            "moving_median_px_at_best": 1.7331592876384079,
+            "moving_median_px_at_plus_1_ms": 7.079252320691722,
+            "moving_median_px_at_edges": [
+              9.381064845407067,
+              23.748519851942838
+            ],
+            "fold_lags_ms": [
+              -39.0,
+              -41.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 11.36353648609343
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -34.277503853455734,
+            "peak_ncc": 0.8435479829173819,
+            "ncc_at_0": 0.8153162081573658,
+            "frames_with_rotation": 1469,
+            "pose_rate_hz": 30.000000300000004,
+            "omega_p90_deg_s": 49.01386387487766,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1675,
+            "detected": 716,
+            "validation_counts": [
+              [
+                203,
+                123
+              ],
+              [
+                138,
+                81
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.15828245368530247,
+              0.8349832096037808
+            ],
+            "image_to_encoder_lag_ms": -43.0,
+            "moving_median_px_at_best": 1.2733089391111605,
+            "moving_median_px_at_plus_1_ms": 4.71925733773687,
+            "moving_median_px_at_edges": [
+              10.06493824439935,
+              19.520220091838773
+            ],
+            "fold_lags_ms": [
+              -41.0,
+              -49.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 8.722496146544266
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/Folding_Clothes_and_Zipper_Operations/fold_and_store_clothes/00018/00325.mcap",
+      "sha256": "63898813d95178e151755f071e9b27bcf052f7a3d5b62a58f6db16ca294406a6",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -26.978277026619566,
+            "peak_ncc": 0.7711828359439374,
+            "ncc_at_0": 0.7451566516009693,
+            "frames_with_rotation": 1564,
+            "pose_rate_hz": 30.000000300000004,
+            "omega_p90_deg_s": 59.82191588414378,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1771,
+            "detected": 667,
+            "validation_counts": [
+              [
+                187,
+                52
+              ],
+              [
+                216,
+                38
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.3702728580828847,
+              0.39976191637708425
+            ],
+            "image_to_encoder_lag_ms": -55.0,
+            "moving_median_px_at_best": 1.652676098704049,
+            "moving_median_px_at_plus_1_ms": 4.909111748894432,
+            "moving_median_px_at_edges": [
+              4.645810982408655,
+              20.746288507130437
+            ],
+            "fold_lags_ms": [
+              -41.0,
+              -59.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -31.65339803996008,
+            "peak_ncc": 0.7330713844079905,
+            "ncc_at_0": 0.7000260978694192,
+            "frames_with_rotation": 1473,
+            "pose_rate_hz": 30.000000300000004,
+            "omega_p90_deg_s": 73.14892131573926,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1771,
+            "detected": 1041,
+            "validation_counts": [
+              [
+                235,
+                98
+              ],
+              [
+                274,
+                135
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.33241922318185857,
+              0.7057882197727601
+            ],
+            "image_to_encoder_lag_ms": -61.0,
+            "moving_median_px_at_best": 1.8693965855994463,
+            "moving_median_px_at_plus_1_ms": 5.293572028305647,
+            "moving_median_px_at_edges": [
+              7.340505673017319,
+              20.02684894805043
+            ],
+            "fold_lags_ms": [
+              -49.0,
+              -61.0
+            ]
+          },
+          "include_image_estimate": false,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/Folding_Clothes_and_Zipper_Operations/fold_and_store_clothes/00018/00426.mcap",
+      "sha256": "1c5ad0892060837090d05c1d8716f455bebea817478c243590328222b5bc4a7a",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -35.56689585844726,
+            "peak_ncc": 0.9099780726458722,
+            "ncc_at_0": 0.872077658104181,
+            "frames_with_rotation": 1549,
+            "pose_rate_hz": 30.000000300000004,
+            "omega_p90_deg_s": 67.11514115132647,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1678,
+            "detected": 394,
+            "validation_counts": [
+              [
+                148,
+                50
+              ],
+              [
+                72,
+                31
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.6596282754491867,
+              0.318970448057982
+            ],
+            "image_to_encoder_lag_ms": -75.0,
+            "moving_median_px_at_best": 2.9324043730583185,
+            "moving_median_px_at_plus_1_ms": 7.0065663917871035,
+            "moving_median_px_at_edges": [
+              6.2564566937137585,
+              22.45914932825856
+            ],
+            "fold_lags_ms": [
+              -77.0,
+              -55.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -32.42982948612914,
+            "peak_ncc": 0.8637351252074658,
+            "ncc_at_0": 0.8265251101881628,
+            "frames_with_rotation": 1523,
+            "pose_rate_hz": 30.000000300000004,
+            "omega_p90_deg_s": 70.19029837716884,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1678,
+            "detected": 602,
+            "validation_counts": [
+              [
+                122,
+                36
+              ],
+              [
+                148,
+                88
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.258054717874316,
+              0.19566450901712784
+            ],
+            "image_to_encoder_lag_ms": -59.0,
+            "moving_median_px_at_best": 1.2747147044246034,
+            "moving_median_px_at_plus_1_ms": 5.473920557706457,
+            "moving_median_px_at_edges": [
+              6.415351868357071,
+              19.94001996488985
+            ],
+            "fold_lags_ms": [
+              -45.0,
+              -61.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/Organize_Clutter/desktop_object_sorting/00002/01239.mcap",
+      "sha256": "4adf8e9f663734bb57ac0005175aafbee4d0a45ed0779f41cc84ddf446a36817",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -34.8381767045915,
+            "peak_ncc": 0.6956882553206671,
+            "ncc_at_0": 0.6740147211854073,
+            "frames_with_rotation": 1819,
+            "pose_rate_hz": 30.000000300000004,
+            "omega_p90_deg_s": 36.228179276144765,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1878,
+            "detected": 1285,
+            "validation_counts": [
+              [
+                530,
+                35
+              ],
+              [
+                543,
+                77
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.7721899468038629,
+              0.41455940775111344
+            ],
+            "image_to_encoder_lag_ms": -49.0,
+            "moving_median_px_at_best": 0.7594470303209988,
+            "moving_median_px_at_plus_1_ms": 5.063307589915837,
+            "moving_median_px_at_edges": [
+              6.314414158924137,
+              16.910864398281024
+            ],
+            "fold_lags_ms": [
+              -51.0,
+              -41.0
+            ]
+          },
+          "include_image_estimate": false,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -150.0,
+            "peak_ncc": null,
+            "ncc_at_0": null,
+            "frames_with_rotation": 1685,
+            "pose_rate_hz": 30.000000300000004,
+            "omega_p90_deg_s": 31.405308958537763,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1874,
+            "detected": 1414,
+            "validation_counts": [
+              [
+                375,
+                146
+              ],
+              [
+                430,
+                145
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.21788168521557338,
+              0.5223028658804267
+            ],
+            "image_to_encoder_lag_ms": -43.0,
+            "moving_median_px_at_best": 0.6805573477691524,
+            "moving_median_px_at_plus_1_ms": 4.581886110477335,
+            "moving_median_px_at_edges": [
+              7.211877226582018,
+              17.701479996728324
+            ],
+            "fold_lags_ms": [
+              -45.0,
+              -39.0
+            ]
+          },
+          "include_image_estimate": false,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_large_clothes/0002/64714bd33a0e4e0487506078eca71535.mcap",
+      "sha256": "c5b58db6379739c41e3688a077480d0bcd3502f329bda0fe559b93fe368682f4",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -28.903406869729423,
+            "peak_ncc": 0.389389574171812,
+            "ncc_at_0": 0.36677474386348163,
+            "frames_with_rotation": 653,
+            "pose_rate_hz": 29.998233703999507,
+            "omega_p90_deg_s": 107.0516117471943,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1209,
+            "detected": 680,
+            "validation_counts": [
+              [
+                252,
+                36
+              ],
+              [
+                235,
+                22
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.7567874751300536,
+              0.7131767077081577
+            ],
+            "image_to_encoder_lag_ms": -47.0,
+            "moving_median_px_at_best": 1.1159518716803127,
+            "moving_median_px_at_plus_1_ms": 6.072405824704866,
+            "moving_median_px_at_edges": [
+              6.280183433270906,
+              16.532864012894407
+            ],
+            "fold_lags_ms": [
+              -47.0,
+              -59.0
+            ]
+          },
+          "include_image_estimate": false,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -28.37197459297131,
+            "peak_ncc": 0.546029745345324,
+            "ncc_at_0": 0.5270786263607405,
+            "frames_with_rotation": 704,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 87.64365528534314,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1209,
+            "detected": 465,
+            "validation_counts": [
+              [
+                118,
+                46
+              ],
+              [
+                114,
+                20
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.2224729750333836,
+              0.10165888709983051
+            ],
+            "image_to_encoder_lag_ms": -49.0,
+            "moving_median_px_at_best": 1.4718337968406843,
+            "moving_median_px_at_plus_1_ms": 4.359602959729472,
+            "moving_median_px_at_edges": [
+              5.99097456477336,
+              12.662261601266508
+            ],
+            "fold_lags_ms": [
+              -49.0,
+              -35.0
+            ]
+          },
+          "include_image_estimate": false,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_large_clothes/0007/09daf7a405b947398e347056bc69b200.mcap",
+      "sha256": "01b17dfb13838bd3c644f3e2a76b5f846f87d5f7ddb97643f57d5178a27e2f43",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -34.59877531998145,
+            "peak_ncc": 0.9461311101341174,
+            "ncc_at_0": 0.8503103720130976,
+            "frames_with_rotation": 1248,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 47.109150732950496,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1257,
+            "detected": 981,
+            "validation_counts": [
+              [
+                324,
+                86
+              ],
+              [
+                314,
+                47
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.388003271620704,
+              0.6681300836761039
+            ],
+            "image_to_encoder_lag_ms": -37.0,
+            "moving_median_px_at_best": 2.92635322915838,
+            "moving_median_px_at_plus_1_ms": 6.525168833429419,
+            "moving_median_px_at_edges": [
+              11.53440279641299,
+              21.14856177225922
+            ],
+            "fold_lags_ms": [
+              -37.0,
+              -39.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 2.401224680018551
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -35.21576355714187,
+            "peak_ncc": 0.9594407428852612,
+            "ncc_at_0": 0.8881367661712906,
+            "frames_with_rotation": 1256,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 46.804757225554965,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1258,
+            "detected": 1014,
+            "validation_counts": [
+              [
+                373,
+                57
+              ],
+              [
+                284,
+                49
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.7585372787852975,
+              0.1688268975296694
+            ],
+            "image_to_encoder_lag_ms": -45.0,
+            "moving_median_px_at_best": 1.9526085483517903,
+            "moving_median_px_at_plus_1_ms": 8.79826366634672,
+            "moving_median_px_at_edges": [
+              10.950795235967554,
+              24.564738426120904
+            ],
+            "fold_lags_ms": [
+              -39.0,
+              -55.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_large_clothes/0007/2e8c90d634d94115bde37cde6f05c550.mcap",
+      "sha256": "9dec4149fad3456b1d5e09834207c4cc92306bdf23ef882a15655cd24483ae6e",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -36.30728751331994,
+            "peak_ncc": 0.9299551033817632,
+            "ncc_at_0": 0.8926388123393678,
+            "frames_with_rotation": 1310,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 38.95690236145241,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1317,
+            "detected": 956,
+            "validation_counts": [
+              [
+                311,
+                78
+              ],
+              [
+                270,
+                45
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.3265436981616219,
+              0.38199693352703434
+            ],
+            "image_to_encoder_lag_ms": -47.0,
+            "moving_median_px_at_best": 0.8189130982779602,
+            "moving_median_px_at_plus_1_ms": 3.8008057526795724,
+            "moving_median_px_at_edges": [
+              4.864531047047137,
+              12.30233783393129
+            ],
+            "fold_lags_ms": [
+              -45.0,
+              -51.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 10.692712486680058
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -36.42936308632526,
+            "peak_ncc": 0.9465677855731506,
+            "ncc_at_0": 0.8957832360557179,
+            "frames_with_rotation": 1315,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 36.93981743347028,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1316,
+            "detected": 955,
+            "validation_counts": [
+              [
+                249,
+                33
+              ],
+              [
+                296,
+                67
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.4816587180791032,
+              0.678874756669515
+            ],
+            "image_to_encoder_lag_ms": -59.0,
+            "moving_median_px_at_best": 1.824043739160551,
+            "moving_median_px_at_plus_1_ms": 5.60194445276754,
+            "moving_median_px_at_edges": [
+              2.738139898883354,
+              13.460172172383977
+            ],
+            "fold_lags_ms": [
+              -61.0,
+              -59.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 22.57063691367474
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_large_clothes/0038/96b0e498ed0049b09c99e0a97266bc3e.mcap",
+      "sha256": "35eb2a5b5e0806f803c6b99be916d85080726b3a52f716c8f209d716ed6cc512",
+      "role": "held_out_recovered",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -29.542299860623935,
+            "peak_ncc": 0.8959413348648799,
+            "ncc_at_0": 0.8597492199452581,
+            "frames_with_rotation": 1303,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 57.43780493707542,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1425,
+            "detected": 1180,
+            "validation_counts": [
+              [
+                505,
+                36
+              ],
+              [
+                514,
+                19
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.3208466391262732,
+              0.28387116316213223
+            ],
+            "image_to_encoder_lag_ms": -37.0,
+            "moving_median_px_at_best": 0.5103778656181817,
+            "moving_median_px_at_plus_1_ms": 3.84006270783226,
+            "moving_median_px_at_edges": [
+              2.8180162047995054,
+              23.014305345489618
+            ],
+            "fold_lags_ms": [
+              -37.0,
+              -37.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 7.457700139376065
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -31.220742296475045,
+            "peak_ncc": 0.8095335282404015,
+            "ncc_at_0": 0.7800781115309935,
+            "frames_with_rotation": 1228,
+            "pose_rate_hz": 29.999040030719016,
+            "omega_p90_deg_s": 87.27766309162273,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1428,
+            "detected": 830,
+            "validation_counts": [
+              [
+                302,
+                54
+              ],
+              [
+                269,
+                72
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.3088958633805845,
+              0.2172140127321427
+            ],
+            "image_to_encoder_lag_ms": -35.0,
+            "moving_median_px_at_best": 0.6295600030974811,
+            "moving_median_px_at_plus_1_ms": 3.437829429317347,
+            "moving_median_px_at_edges": [
+              10.226179952503351,
+              20.389460399856027
+            ],
+            "fold_lags_ms": [
+              -35.0,
+              -37.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 3.779257703524955
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_pant/0008/86d3ccf4a6664465bfaf35cd6c528bf4.mcap",
+      "sha256": "110b2875053398c624811842d44187924a7bf8c0ee0e26d20c63b582b625954c",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -32.3753257142214,
+            "peak_ncc": 0.9694912768316947,
+            "ncc_at_0": 0.9208719822511575,
+            "frames_with_rotation": 1067,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 43.274076066591014,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1073,
+            "detected": 251,
+            "validation_counts": [
+              [
+                87,
+                65
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.1548597760545931
+            ],
+            "image_to_encoder_lag_ms": -55.0,
+            "moving_median_px_at_best": 2.4094153016185516,
+            "moving_median_px_at_plus_1_ms": 5.99446412829019,
+            "moving_median_px_at_edges": [
+              5.159643689457795,
+              14.606075400597263
+            ],
+            "fold_lags_ms": [
+              -55.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -34.606551045406995,
+            "peak_ncc": 0.9557676780841446,
+            "ncc_at_0": 0.9038616228933569,
+            "frames_with_rotation": 981,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 81.68001105388936,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1073,
+            "detected": 434,
+            "validation_counts": [
+              [
+                74,
+                50
+              ],
+              [
+                80,
+                68
+              ]
+            ],
+            "stationary_fit_median_px": [
+              2.1516885434424466,
+              0.32907038210689166
+            ],
+            "image_to_encoder_lag_ms": -47.0,
+            "moving_median_px_at_best": 1.7545493719824243,
+            "moving_median_px_at_plus_1_ms": 4.642935499390649,
+            "moving_median_px_at_edges": [
+              5.340042954646073,
+              17.201976754677354
+            ],
+            "fold_lags_ms": [
+              -55.0,
+              -47.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 12.393448954593005
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_pant/0024/37a6a3ae669f4190ac5b3b8d975d60e4.mcap",
+      "sha256": "a0eda5efd097071fe8c62815ea5119058a05a3a38fd25e26faceb18a6df67867",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -34.96417753964272,
+            "peak_ncc": 0.9065949723221058,
+            "ncc_at_0": 0.8551008167525764,
+            "frames_with_rotation": 1042,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 47.959031896971894,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1064,
+            "detected": 734,
+            "validation_counts": [
+              [
+                203,
+                48
+              ],
+              [
+                250,
+                88
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.32021606187976204,
+              0.39367147847634953
+            ],
+            "image_to_encoder_lag_ms": -51.0,
+            "moving_median_px_at_best": 1.7003342964637689,
+            "moving_median_px_at_plus_1_ms": 6.994495321066115,
+            "moving_median_px_at_edges": [
+              7.167409629197294,
+              26.25560838154919
+            ],
+            "fold_lags_ms": [
+              -41.0,
+              -67.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -32.88276914141324,
+            "peak_ncc": 0.9050794857566026,
+            "ncc_at_0": 0.8639081621609142,
+            "frames_with_rotation": 1036,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 35.9813609378464,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1064,
+            "detected": 866,
+            "validation_counts": [
+              [
+                275,
+                55
+              ],
+              [
+                303,
+                82
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.29139851545207307,
+              0.427698037649904
+            ],
+            "image_to_encoder_lag_ms": -45.0,
+            "moving_median_px_at_best": 0.9292614192135673,
+            "moving_median_px_at_plus_1_ms": 6.110856081084165,
+            "moving_median_px_at_edges": [
+              9.69134171431115,
+              28.936148479623554
+            ],
+            "fold_lags_ms": [
+              -51.0,
+              -41.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 12.117230858586758
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_small_clothes/0021/bf526316cbd140edba414db81ddc0d09.mcap",
+      "sha256": "773ac1a49a89d14725b5116ef2504e90a7f2adbb85f22d1fd2ce4590714ce457",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -31.165509558118007,
+            "peak_ncc": 0.8815481355625023,
+            "ncc_at_0": 0.8529930753260931,
+            "frames_with_rotation": 1096,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 66.16035860116165,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1217,
+            "detected": 576
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -34.56124867561171,
+            "peak_ncc": 0.7420168156502133,
+            "ncc_at_0": 0.7090603411339621,
+            "frames_with_rotation": 716,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 100.40374427244559,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1218,
+            "detected": 269,
+            "validation_counts": [
+              [
+                89,
+                27
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.3815401920430759
+            ],
+            "image_to_encoder_lag_ms": -53.0,
+            "moving_median_px_at_best": 3.1144528738952886,
+            "moving_median_px_at_plus_1_ms": 6.110959910300068,
+            "moving_median_px_at_edges": [
+              4.542474305193167,
+              54.04991371194404
+            ],
+            "fold_lags_ms": [
+              -53.0
+            ]
+          },
+          "include_image_estimate": false,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/clothing_organization/fold_and_store_small_clothes/0023/a4470f70875c4b4e991d9d02d93813e0.mcap",
+      "sha256": "26cfcc25ec410e3448ca243ee4271b9a6ac9c49d4e35ba9f75fdb96fdbe358e5",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -31.32118104898859,
+            "peak_ncc": 0.9369574730994376,
+            "ncc_at_0": 0.8961882447813456,
+            "frames_with_rotation": 1052,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 49.97332590521944,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1099,
+            "detected": 100
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -35.747815094819856,
+            "peak_ncc": 0.8053822642307464,
+            "ncc_at_0": 0.7609996776451774,
+            "frames_with_rotation": 827,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 94.30036137350761,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1100,
+            "detected": 0
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0007/4611febf859d4c0492d29e0e7426c986.mcap",
+      "sha256": "ff45cab4d9cf8a189b25f600e043e0389451bb16bcee2c09b2098ead22a48891",
+      "role": "known_v3_control",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -35.39690803747901,
+            "peak_ncc": 0.955223304454769,
+            "ncc_at_0": 0.8703816348246192,
+            "frames_with_rotation": 1338,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 35.5201257151949,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1339,
+            "detected": 1243,
+            "validation_counts": [
+              [
+                420,
+                108
+              ],
+              [
+                416,
+                72
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.39146484398247594,
+              0.3911677455823366
+            ],
+            "image_to_encoder_lag_ms": -51.0,
+            "moving_median_px_at_best": 1.2690461083658704,
+            "moving_median_px_at_plus_1_ms": 6.483474985540781,
+            "moving_median_px_at_edges": [
+              7.84770911006742,
+              22.76742196068483
+            ],
+            "fold_lags_ms": [
+              -53.0,
+              -51.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 15.603091962520992
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -35.35082384866408,
+            "peak_ncc": 0.9511241352175612,
+            "ncc_at_0": 0.9030076960283001,
+            "frames_with_rotation": 1330,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 27.44692488643516,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1339,
+            "detected": 1162,
+            "validation_counts": [
+              [
+                346,
+                95
+              ],
+              [
+                436,
+                97
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.21011326174482292,
+              0.23367754978497146
+            ],
+            "image_to_encoder_lag_ms": -49.0,
+            "moving_median_px_at_best": 3.054113948731498,
+            "moving_median_px_at_plus_1_ms": 13.581315169435712,
+            "moving_median_px_at_edges": [
+              18.100806080342295,
+              31.421455117140173
+            ],
+            "fold_lags_ms": [
+              111.0,
+              -57.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/0d58b6d67e5b47f4add47dfb84569ee9.mcap",
+      "sha256": "f2676a9d5eeb294996add9b72a69f72703a0b070107ceb5412c54048cb0f2fdc",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -29.38908008118812,
+            "peak_ncc": 0.9221734915153137,
+            "ncc_at_0": 0.8968066733824576,
+            "frames_with_rotation": 1180,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 23.095636248176337,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1181,
+            "detected": 1012,
+            "validation_counts": [
+              [
+                315,
+                79
+              ],
+              [
+                306,
+                64
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.18904636495574323,
+              0.3773841788005612
+            ],
+            "image_to_encoder_lag_ms": -41.0,
+            "moving_median_px_at_best": 1.0081157111355168,
+            "moving_median_px_at_plus_1_ms": 4.644767041860234,
+            "moving_median_px_at_edges": [
+              7.750933478066386,
+              15.489815218053835
+            ],
+            "fold_lags_ms": [
+              -47.0,
+              -33.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -29.74535923721476,
+            "peak_ncc": 0.9395477802865561,
+            "ncc_at_0": 0.9206248502534864,
+            "frames_with_rotation": 1181,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 27.270716562323187,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1182,
+            "detected": 1061,
+            "validation_counts": [
+              [
+                339,
+                91
+              ],
+              [
+                337,
+                139
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.21795797515606807,
+              0.21547524765679782
+            ],
+            "image_to_encoder_lag_ms": -43.0,
+            "moving_median_px_at_best": 0.6705627382122614,
+            "moving_median_px_at_plus_1_ms": 4.344293228252724,
+            "moving_median_px_at_edges": [
+              10.60289803297196,
+              17.68716577238315
+            ],
+            "fold_lags_ms": [
+              -45.0,
+              -41.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 13.25464076278524
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/4d104e6b0b9644f68a2599f2ed7147e2.mcap",
+      "sha256": "fd7a85c72c0e3f346f51b1e7a1e77911cee77f39bd710ccacbd4259e0ec72d0a",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -35.01127468129667,
+            "peak_ncc": 0.9426284253466801,
+            "ncc_at_0": 0.8425694244407302,
+            "frames_with_rotation": 992,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 37.112046356606626,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 996,
+            "detected": 887
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -31.759784341483936,
+            "peak_ncc": 0.9394305043381718,
+            "ncc_at_0": 0.895583428920335,
+            "frames_with_rotation": 992,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 38.40663224308534,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 997,
+            "detected": 912,
+            "validation_counts": [
+              [
+                267,
+                109
+              ],
+              [
+                298,
+                92
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.21232106438759502,
+              0.5493055245875382
+            ],
+            "image_to_encoder_lag_ms": -37.0,
+            "moving_median_px_at_best": 1.3660717604368244,
+            "moving_median_px_at_plus_1_ms": 3.686429958527782,
+            "moving_median_px_at_edges": [
+              8.195194855139647,
+              17.027151061201266
+            ],
+            "fold_lags_ms": [
+              -41.0,
+              -45.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 5.240215658516064
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/590ece8efeaf49a58d07789b10bbc579.mcap",
+      "sha256": "684cf2b5488b7a469c8e9ffbd12c8bc3e6c96a9bb9f2c156f5b488a3c1aeabbd",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -33.23569612802228,
+            "peak_ncc": 0.9431873220323713,
+            "ncc_at_0": 0.8902407864979546,
+            "frames_with_rotation": 1192,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 28.66259863440106,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1193,
+            "detected": 884,
+            "validation_counts": [
+              [
+                280,
+                85
+              ],
+              [
+                300,
+                89
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.48094360485074006,
+              0.18236071778379426
+            ],
+            "image_to_encoder_lag_ms": -49.0,
+            "moving_median_px_at_best": 0.6520001172916423,
+            "moving_median_px_at_plus_1_ms": 5.152235968357957,
+            "moving_median_px_at_edges": [
+              7.73507514693469,
+              18.226095039760153
+            ],
+            "fold_lags_ms": [
+              -45.0,
+              -53.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 15.764303871977717
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -36.15993815585293,
+            "peak_ncc": 0.9758737146126992,
+            "ncc_at_0": 0.9149601138340989,
+            "frames_with_rotation": 1193,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 39.62873774109801,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1194,
+            "detected": 844,
+            "validation_counts": [
+              [
+                322,
+                53
+              ],
+              [
+                323,
+                70
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.644740682211598,
+              0.5928981621959792
+            ],
+            "image_to_encoder_lag_ms": -51.0,
+            "moving_median_px_at_best": 1.1707993367339071,
+            "moving_median_px_at_plus_1_ms": 4.507646731056923,
+            "moving_median_px_at_edges": [
+              6.428190717280472,
+              19.427340675847553
+            ],
+            "fold_lags_ms": [
+              -39.0,
+              -57.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/c99460e046c6468887fc0c72f7897053.mcap",
+      "sha256": "f386898876d14128dce84a430af160c31e430b113b216a1040dca5572438f81f",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -27.454894986914134,
+            "peak_ncc": 0.9263734136429302,
+            "ncc_at_0": 0.899421715450134,
+            "frames_with_rotation": 1143,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 25.231672320956786,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1144,
+            "detected": 862,
+            "validation_counts": [
+              [
+                247,
+                58
+              ],
+              [
+                237,
+                80
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.15497495646640402,
+              0.07662655575842336
+            ],
+            "image_to_encoder_lag_ms": -37.0,
+            "moving_median_px_at_best": 1.187927996244948,
+            "moving_median_px_at_plus_1_ms": 4.0425925133114085,
+            "moving_median_px_at_edges": [
+              6.121024771765278,
+              15.392199247979484
+            ],
+            "fold_lags_ms": [
+              -49.0,
+              -37.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 9.545105013085866
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -32.20786676847168,
+            "peak_ncc": 0.9545828637474397,
+            "ncc_at_0": 0.9307517929651782,
+            "frames_with_rotation": 1143,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 25.444156171352805,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1144,
+            "detected": 897,
+            "validation_counts": [
+              [
+                264,
+                56
+              ],
+              [
+                346,
+                78
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.1922490313951286,
+              0.37855697394189747
+            ],
+            "image_to_encoder_lag_ms": -41.0,
+            "moving_median_px_at_best": 1.0101039025312488,
+            "moving_median_px_at_plus_1_ms": 4.8758285866404805,
+            "moving_median_px_at_edges": [
+              5.164528872603803,
+              17.449740861533265
+            ],
+            "fold_lags_ms": [
+              -37.0,
+              -41.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 8.792133231528318
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0033/f1aa768326ea4017ae25756e672c25c9.mcap",
+      "sha256": "75283aca296bdcf4b48a918ffed9672b36c802b117f7c70df9e3d7ac40f22da2",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -32.96486430496585,
+            "peak_ncc": 0.9054023513708646,
+            "ncc_at_0": 0.8359634671356753,
+            "frames_with_rotation": 1292,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 33.531292992224124,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1301,
+            "detected": 157
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -34.2075719703726,
+            "peak_ncc": 0.9130773799930045,
+            "ncc_at_0": 0.8518206360569698,
+            "frames_with_rotation": 1302,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 34.78335650229717,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1303,
+            "detected": 103
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0039/058b646018fa43dd97d4f75e251ef11e.mcap",
+      "sha256": "726885d5aa1384bd3962c05ebb5f1640484fee72919eddc5df3b4c9713f838dd",
+      "role": "held_out_recovered",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -36.87882620252701,
+            "peak_ncc": 0.9196932705233041,
+            "ncc_at_0": 0.8407381591598707,
+            "frames_with_rotation": 1299,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 21.67746211152523,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1300,
+            "detected": 49
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -37.04271813282674,
+            "peak_ncc": 0.9432410320931638,
+            "ncc_at_0": 0.8889235786284051,
+            "frames_with_rotation": 1298,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 18.89493850747216,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1300,
+            "detected": 232
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0039/337985c1c4334b73ab1e8a700d04b82b.mcap",
+      "sha256": "98818e4fbf7a5092f79f343b2cd6335d4c705e70ae34446fb5a56b404341123f",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -34.18137694739804,
+            "peak_ncc": 0.8979698507703354,
+            "ncc_at_0": 0.861457590839446,
+            "frames_with_rotation": 1002,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 36.21039076919699,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1015,
+            "detected": 640,
+            "validation_counts": [
+              [
+                210,
+                74
+              ],
+              [
+                229,
+                40
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.22209931651515546,
+              0.38538271806663715
+            ],
+            "image_to_encoder_lag_ms": -51.0,
+            "moving_median_px_at_best": 0.8109368589542143,
+            "moving_median_px_at_plus_1_ms": 4.83208728810088,
+            "moving_median_px_at_edges": [
+              9.590480225645653,
+              19.95714402453799
+            ],
+            "fold_lags_ms": [
+              -53.0,
+              -37.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -37.28106657071626,
+            "peak_ncc": 0.9506500078007979,
+            "ncc_at_0": 0.9095946895766942,
+            "frames_with_rotation": 1014,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 48.631136406590656,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1015,
+            "detected": 733,
+            "validation_counts": [
+              [
+                196,
+                81
+              ],
+              [
+                219,
+                122
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.5608219729663588,
+              0.11445027589493861
+            ],
+            "image_to_encoder_lag_ms": -45.0,
+            "moving_median_px_at_best": 0.8613443803286742,
+            "moving_median_px_at_plus_1_ms": 4.429645706873401,
+            "moving_median_px_at_edges": [
+              8.789242371586283,
+              20.28852545795985
+            ],
+            "fold_lags_ms": [
+              -41.0,
+              -45.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 7.718933429283737
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0039/64e3525c5c854b6cb6e03eb6df752b3c.mcap",
+      "sha256": "b3372db05107ad2267fa8eea3ff0775d3f5845154ab25552162a016b7dac68e1",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -34.219446676326314,
+            "peak_ncc": 0.9592173345066034,
+            "ncc_at_0": 0.8912485942782689,
+            "frames_with_rotation": 1332,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 26.71604935975272,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1333,
+            "detected": 912,
+            "validation_counts": [
+              [
+                330,
+                71
+              ],
+              [
+                315,
+                93
+              ]
+            ],
+            "stationary_fit_median_px": [
+              2.213038770306383,
+              0.7567591917799632
+            ],
+            "image_to_encoder_lag_ms": -55.0,
+            "moving_median_px_at_best": 1.1390391426945357,
+            "moving_median_px_at_plus_1_ms": 7.958175491663425,
+            "moving_median_px_at_edges": [
+              8.510205091125446,
+              26.481380527093563
+            ],
+            "fold_lags_ms": [
+              -57.0,
+              -53.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 20.780553323673686
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -32.88129580563493,
+            "peak_ncc": 0.9401535855609453,
+            "ncc_at_0": 0.8925703689892451,
+            "frames_with_rotation": 1332,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 32.84002780829711,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1333,
+            "detected": 1097,
+            "validation_counts": [
+              [
+                344,
+                95
+              ],
+              [
+                307,
+                166
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.9544399190874913,
+              0.27030632377761776
+            ],
+            "image_to_encoder_lag_ms": -53.0,
+            "moving_median_px_at_best": 1.2831295055983105,
+            "moving_median_px_at_plus_1_ms": 6.059301467140358,
+            "moving_median_px_at_edges": [
+              7.533100089845931,
+              20.72308235235664
+            ],
+            "fold_lags_ms": [
+              -55.0,
+              -55.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 20.118704194365073
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/jewelry_organization/organize_jewelry/0039/c7e20df2c0a94bd090d1fa03486e22f5.mcap",
+      "sha256": "2956bc9c4db9b525594694b6b6649c215c4f20d78275fd6be652c080b73623b0",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -37.2188336120818,
+            "peak_ncc": 0.9171311976601294,
+            "ncc_at_0": 0.8374695533148143,
+            "frames_with_rotation": 1140,
+            "pose_rate_hz": 29.998348890877047,
+            "omega_p90_deg_s": 23.184374641734347,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1142,
+            "detected": 33
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -34.74560896862601,
+            "peak_ncc": 0.9491694026634606,
+            "ncc_at_0": 0.8968446496831861,
+            "frames_with_rotation": 1140,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 30.72707811128911,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1141,
+            "detected": 352,
+            "validation_counts": [
+              [
+                146,
+                21
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.24818460116095054
+            ],
+            "image_to_encoder_lag_ms": -51.0,
+            "moving_median_px_at_best": 1.7671285203478817,
+            "moving_median_px_at_plus_1_ms": 6.202513482502447,
+            "moving_median_px_at_edges": [
+              9.238052318237209,
+              15.56122642054666
+            ],
+            "fold_lags_ms": [
+              -51.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/bedroom/other/flip_cup_upside_down/0001/f788a1c2ec464bb58b552d7c155c94ff.mcap",
+      "sha256": "cd288dfccb555232c9c0df07d742c9dc55e8ea7dc38932b9fbc409da3f68ced9",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -31.924132424940296,
+            "peak_ncc": 0.9207262703585963,
+            "ncc_at_0": 0.8577951518986995,
+            "frames_with_rotation": 635,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 33.41246992207161,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 651,
+            "detected": 573
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -35.148333817290535,
+            "peak_ncc": 0.9353093244405734,
+            "ncc_at_0": 0.866137055062587,
+            "frames_with_rotation": 642,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 39.55331678123367,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 652,
+            "detected": 525
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/clothing_organization/fold_and_store_small_clothes/0001/2ef55676cfe54453a823797eb6207dda.mcap",
+      "sha256": "90f809e8a0348272de601e4afc11f694250508a48b31d5f77d9fab6726e96a10",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -28.26070825535213,
+            "peak_ncc": 0.9658371816017639,
+            "ncc_at_0": 0.9213434236654539,
+            "frames_with_rotation": 839,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 50.41749917970668,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 876,
+            "detected": 636,
+            "validation_counts": [
+              [
+                224,
+                62
+              ],
+              [
+                204,
+                42
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.2471349363101396,
+              0.6318683747919991
+            ],
+            "image_to_encoder_lag_ms": -59.0,
+            "moving_median_px_at_best": 1.1097509297574248,
+            "moving_median_px_at_plus_1_ms": 5.137610943004145,
+            "moving_median_px_at_edges": [
+              6.0876974418721375,
+              17.24447880758971
+            ],
+            "fold_lags_ms": [
+              -57.0,
+              -37.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -31.112686727722647,
+            "peak_ncc": 0.9692410523740465,
+            "ncc_at_0": 0.9171916642434952,
+            "frames_with_rotation": 1319,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 51.799814351251555,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1343,
+            "detected": 963,
+            "validation_counts": [
+              [
+                363,
+                73
+              ],
+              [
+                328,
+                70
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.3739497070373403,
+              0.22880928184049765
+            ],
+            "image_to_encoder_lag_ms": -59.0,
+            "moving_median_px_at_best": 1.1544271639377968,
+            "moving_median_px_at_plus_1_ms": 6.016519889787091,
+            "moving_median_px_at_edges": [
+              4.723900947467918,
+              27.569083090967375
+            ],
+            "fold_lags_ms": [
+              -45.0,
+              -57.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 27.887313272277353
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0010/60abd02c4095486e97041b01f47a6bbb.mcap",
+      "sha256": "f90009069471f76f271b83e109a55b9ec188d65b0349271ddf1fc5462b3dc744",
+      "role": "held_out_recovered",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -32.50203228591805,
+            "peak_ncc": 0.9645282667180839,
+            "ncc_at_0": 0.9132386129982181,
+            "frames_with_rotation": 1720,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 23.61163425581729,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1721,
+            "detected": 834,
+            "validation_counts": [
+              [
+                324,
+                41
+              ],
+              [
+                347,
+                74
+              ]
+            ],
+            "stationary_fit_median_px": [
+              1.1985263347276884,
+              1.1049311198137275
+            ],
+            "image_to_encoder_lag_ms": -53.0,
+            "moving_median_px_at_best": 1.2933205988766474,
+            "moving_median_px_at_plus_1_ms": 5.645079528587033,
+            "moving_median_px_at_edges": [
+              10.964412066357738,
+              24.468221143584373
+            ],
+            "fold_lags_ms": [
+              -45.0,
+              -53.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 20.497967714081952
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -34.620742057954836,
+            "peak_ncc": 0.9814573726080655,
+            "ncc_at_0": 0.9462942861727759,
+            "frames_with_rotation": 1721,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 25.09567473322497,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1722,
+            "detected": 1548,
+            "validation_counts": [
+              [
+                568,
+                23
+              ],
+              [
+                643,
+                50
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.33489830965613976,
+              0.5186671222121362
+            ],
+            "image_to_encoder_lag_ms": -17.0,
+            "moving_median_px_at_best": 3.840859820201544,
+            "moving_median_px_at_plus_1_ms": 4.198538827865008,
+            "moving_median_px_at_edges": [
+              7.767457829088173,
+              14.11637069544301
+            ],
+            "fold_lags_ms": [
+              -37.0,
+              -19.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0018/1a6654e4cb844bc4b852622556de043e.mcap",
+      "sha256": "a654ca7de2925227f5cd2d3c0a6df0190bdf7d5721176c9c7c906fcf9ce557a2",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -26.65099214940197,
+            "peak_ncc": 0.9695958432869771,
+            "ncc_at_0": 0.9380303738421348,
+            "frames_with_rotation": 1093,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 27.841677740570397,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1094,
+            "detected": 194,
+            "validation_counts": [
+              [
+                96,
+                15
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.20464358273814298
+            ],
+            "image_to_encoder_lag_ms": -145.0,
+            "moving_median_px_at_best": 77.94024393730135,
+            "moving_median_px_at_plus_1_ms": 110.17061411186458,
+            "moving_median_px_at_edges": [
+              77.94024393730135,
+              118.96265355151675
+            ],
+            "fold_lags_ms": [
+              -145.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -31.41470068283409,
+            "peak_ncc": 0.93296177822535,
+            "ncc_at_0": 0.8946541771227984,
+            "frames_with_rotation": 1048,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 37.55524927104592,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1095,
+            "detected": 281
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0021/a6ee5b089f3e44de8dd505cb19bdb569.mcap",
+      "sha256": "5c38f7cab92a1e4df00270b9cdd7c4a56792dc22e183458f4ccd1838b3d9e2f5",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -34.365878544405284,
+            "peak_ncc": 0.9491032489310877,
+            "ncc_at_0": 0.847603731759872,
+            "frames_with_rotation": 1091,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 25.671724910497577,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1092,
+            "detected": 339,
+            "validation_counts": [
+              [
+                159,
+                31
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.32377506504900566
+            ],
+            "image_to_encoder_lag_ms": -145.0,
+            "moving_median_px_at_best": 1.1532467103962176,
+            "moving_median_px_at_plus_1_ms": 4.205275078894601,
+            "moving_median_px_at_edges": [
+              1.1532467103962176,
+              26.912502435118228
+            ],
+            "fold_lags_ms": [
+              -145.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -34.38996492580052,
+            "peak_ncc": 0.9565687831384072,
+            "ncc_at_0": 0.8941598662057461,
+            "frames_with_rotation": 1092,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 28.78522437286585,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1093,
+            "detected": 430,
+            "validation_counts": [
+              [
+                152,
+                23
+              ],
+              [
+                167,
+                25
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.2791229310951664,
+              0.27972824970219534
+            ],
+            "image_to_encoder_lag_ms": -55.0,
+            "moving_median_px_at_best": 1.1075919444971163,
+            "moving_median_px_at_plus_1_ms": 5.655663259386685,
+            "moving_median_px_at_edges": [
+              8.027554098206394,
+              27.14531019830983
+            ],
+            "fold_lags_ms": [
+              -57.0,
+              -45.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 20.61003507419948
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0021/beab2ccce07444f980bf8898270a359b.mcap",
+      "sha256": "5d76e0f76098493f4c6299aa402100eb64b8518891333724d763b190882c5c99",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -31.870086869001668,
+            "peak_ncc": 0.9202369519499206,
+            "ncc_at_0": 0.8999041625180003,
+            "frames_with_rotation": 1025,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 33.21853865284287,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1185,
+            "detected": 26
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -28.062539595603482,
+            "peak_ncc": 0.9037780014313219,
+            "ncc_at_0": 0.8939703125547414,
+            "frames_with_rotation": 1020,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 43.09577603029392,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1184,
+            "detected": 539,
+            "validation_counts": [
+              [
+                247,
+                12
+              ]
+            ],
+            "stationary_fit_median_px": [
+              1.1988661087360981
+            ],
+            "image_to_encoder_lag_ms": -49.0,
+            "moving_median_px_at_best": 1.2293820359401693,
+            "moving_median_px_at_plus_1_ms": 4.5060353674529665,
+            "moving_median_px_at_edges": [
+              2.2371281758889836,
+              19.551326773457212
+            ],
+            "fold_lags_ms": [
+              -49.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/organization/organize_fruits/0021/ca69b6c1b2de431792eee3ea105ff66e.mcap",
+      "sha256": "b8ad12bf08989a1f8c896a0686c68f6c29fdec475c9c304801079b51fa51ea7e",
+      "role": "fit",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -33.34515267840284,
+            "peak_ncc": 0.9532057580569133,
+            "ncc_at_0": 0.8886627604793954,
+            "frames_with_rotation": 1040,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 33.53738219738494,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1054,
+            "detected": 148
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -36.38015836173931,
+            "peak_ncc": 0.960396508682938,
+            "ncc_at_0": 0.9029035410115814,
+            "frames_with_rotation": 1027,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 40.04975176270725,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1054,
+            "detected": 133
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/organization/organize_utensils/0001/146e69811c194b818a2d22f465f9e537.mcap",
+      "sha256": "61e34ea85f6d8d7be6a65086f0cc7bbe58b9e9014b2c50552d830eda1600f035",
+      "role": "known_v3_control",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -33.62604191396013,
+            "peak_ncc": 0.9180529032126453,
+            "ncc_at_0": 0.843932794400999,
+            "frames_with_rotation": 1629,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 35.16808406623769,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1655,
+            "detected": 1205,
+            "validation_counts": [
+              [
+                420,
+                88
+              ],
+              [
+                485,
+                128
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.2630911815426771,
+              0.20575727547790734
+            ],
+            "image_to_encoder_lag_ms": -29.0,
+            "moving_median_px_at_best": 2.2799914246998085,
+            "moving_median_px_at_plus_1_ms": 4.483329590577142,
+            "moving_median_px_at_edges": [
+              13.659562436589972,
+              20.804510432739278
+            ],
+            "fold_lags_ms": [
+              -59.0,
+              -29.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -34.95449441304392,
+            "peak_ncc": 0.9736408432591189,
+            "ncc_at_0": 0.9225392921788692,
+            "frames_with_rotation": 1644,
+            "pose_rate_hz": 29.999385612582653,
+            "omega_p90_deg_s": 38.63763933341865,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 1654,
+            "detected": 1463,
+            "validation_counts": [
+              [
+                410,
+                169
+              ],
+              [
+                477,
+                198
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.2860466194389275,
+              0.20243981521859666
+            ],
+            "image_to_encoder_lag_ms": -57.0,
+            "moving_median_px_at_best": 1.7185303877839573,
+            "moving_median_px_at_plus_1_ms": 5.718027197272164,
+            "moving_median_px_at_edges": [
+              7.620341732513964,
+              18.772527996681305
+            ],
+            "fold_lags_ms": [
+              -57.0,
+              -51.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 22.045505586956082
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/living_room/other/flip_cup_upside_down/0002/08617295bc414349b3ac2b9bd1f4481f.mcap",
+      "sha256": "12382e8a272af5408059c2d0c4a63a3443ce9a41f8ae8bd5660561329fdeb0a6",
+      "role": "known_v3_control",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -39.04282455708697,
+            "peak_ncc": 0.8944482139802731,
+            "ncc_at_0": 0.8650312082073919,
+            "frames_with_rotation": 415,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 24.909283445471967,
+            "camera_info": false,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 432,
+            "detected": 359
+          },
+          "include_image_estimate": false,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -30.494433100832165,
+            "peak_ncc": 0.9758368316905063,
+            "ncc_at_0": 0.964131452773601,
+            "frames_with_rotation": 433,
+            "pose_rate_hz": 29.99846407863917,
+            "omega_p90_deg_s": 27.927955053037863,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 434,
+            "detected": 335
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": false,
+          "width_to_pose_ms": null
+        }
+      }
+    },
+    {
+      "path": "RealOmni UMI data/[STAGE 3]/domestic_services/study/organization/organize_books/0001/9671c6b3ee7b4befbae1730c29594395.mcap",
+      "sha256": "0285e1450bf929b7249f37ea67e7d60efeeae47b4a5ab858c33fd781c66b486d",
+      "role": "out_of_manifest_unversioned_control",
+      "hands": {
+        "robot0": {
+          "image_to_pose": {
+            "delta_ms": -35.40588087312334,
+            "peak_ncc": 0.8444854874606632,
+            "ncc_at_0": 0.7582663566120037,
+            "frames_with_rotation": 2912,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 65.8873946989575,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 3575,
+            "detected": 837,
+            "validation_counts": [
+              [
+                320,
+                31
+              ],
+              [
+                266,
+                36
+              ]
+            ],
+            "stationary_fit_median_px": [
+              1.1256598386487155,
+              0.3139099842857149
+            ],
+            "image_to_encoder_lag_ms": -51.0,
+            "moving_median_px_at_best": 0.9180737469561109,
+            "moving_median_px_at_plus_1_ms": 6.5064360876484955,
+            "moving_median_px_at_edges": [
+              4.045438485106246,
+              24.423898942695345
+            ],
+            "fold_lags_ms": [
+              -55.0,
+              -53.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 15.594119126876663
+        },
+        "robot1": {
+          "image_to_pose": {
+            "delta_ms": -32.95649036642727,
+            "peak_ncc": 0.8497087463830773,
+            "ncc_at_0": 0.8071183018696516,
+            "frames_with_rotation": 2922,
+            "pose_rate_hz": 29.99869445681724,
+            "omega_p90_deg_s": 75.70495661771713,
+            "camera_info": true,
+            "bad_packets": 0
+          },
+          "image_to_encoder": {
+            "decoded_images": 3575,
+            "detected": 1179,
+            "validation_counts": [
+              [
+                320,
+                64
+              ],
+              [
+                376,
+                59
+              ]
+            ],
+            "stationary_fit_median_px": [
+              0.8344999224583916,
+              0.29165452736687314
+            ],
+            "image_to_encoder_lag_ms": -39.0,
+            "moving_median_px_at_best": 1.0622436520905012,
+            "moving_median_px_at_plus_1_ms": 3.122205237098086,
+            "moving_median_px_at_edges": [
+              3.2172379759403498,
+              12.76191740771182
+            ],
+            "fold_lags_ms": [
+              -43.0,
+              -37.0
+            ]
+          },
+          "include_image_estimate": true,
+          "include_encoder_estimate": true,
+          "width_to_pose_ms": 6.043509633572732
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "The accepted samples estimate a family shift. Local motion, occlusion, rolling shutter, the visual-motion model and mechanical hysteresis can change individual fits. The image/width range reports spread among accepted samples, not certified per-file accuracy.",
+    "An invalid/missing camera or weak motion is excluded from timing fitting. Accepted image fits require an in-file camera calibration; the estimator can use fallback intrinsics for initial frames before the first camera_info arrives.",
+    "Hardware clock accuracy, absolute acquisition time, left/right physical co-registration, and camera-to-grasp-point geometry are not measured by a Header comparison."
+  ]
+}

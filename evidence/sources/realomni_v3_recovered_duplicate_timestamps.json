@@ -1,0 +1,176 @@
+{
+  "source_config": "configs/sources/realomni_v3_recovered.yaml",
+  "policy": "invalidate_group",
+  "method": "Read source messages in storage order. Group consecutive samples with equal Header timestamps, keep an invalid sentinel and cut the interval in each corrected clock. Backward steps are errors. Display-frame indices continue to address the unmodified MCAP. Compare the first retained frame on either side with a sequential software H.264 decode, check both colliding packet and decoded RGB hashes, and check each segment future target stays on its side of the cut. Counts are before source and segment QC.",
+  "tests": [
+    "tests/test_io_adapters.py::test_realomni_equal_timestamps_quarantine_all_colliding_samples",
+    "tests/test_io_adapters.py::test_realomni_equal_timestamp_policy_rejects_backwards_time"
+  ],
+  "recordings": [
+    {
+      "source": "Organize_Clutter/desktop_object_sorting/00002/01239.mcap",
+      "source_sha256": "4adf8e9f663734bb57ac0005175aafbee4d0a45ed0779f41cc84ddf446a36817",
+      "segments": 3,
+      "rows": 1857,
+      "cuts": [
+        {
+          "stream": "image.right",
+          "t0_ns": 1767664434638569000,
+          "t1_ns": 1767664434638569000,
+          "reason": "ambiguous_duplicate_source_timestamp",
+          "source_row_first": 1051,
+          "source_row_last": 1052,
+          "decoded_frame_first": 1051,
+          "decoded_frame_last": 1052,
+          "aligned_cut_ns": 1767664434605569000,
+          "boundary_display_indices": [
+            1049,
+            1054
+          ],
+          "original_display_frames": {
+            "1049": {
+              "pixel_sha256": "5b77844536dbe6a7630967904f86b88afc6b4af1d229cb685ec640b76533c557",
+              "packet_sha256": "f67bcff57867598cb1eea84aaba9b031d1d69ed5f2b1de410d87b95287663404",
+              "header_sequence": 112902,
+              "t_ns": 1767664434571859000
+            },
+            "1051": {
+              "pixel_sha256": "8b1597b777fd580efdc540dca5ef2ce83797b398c199e5b9e345fde5af672880",
+              "packet_sha256": "762a314f066844209fd33591e077ecef82bc5086f7dc543c9edd1f5981cf8abe",
+              "header_sequence": 112904,
+              "t_ns": 1767664434638569000
+            },
+            "1052": {
+              "pixel_sha256": "689a07272f57ff7ebe8494f076af588ecacfa5e2b182b874f8aa2a9ab15a5da1",
+              "packet_sha256": "27b02c80c2d6229f4697e5a648216ebc8c2dab8bf1aa834d770203418fcb1d40",
+              "header_sequence": 112905,
+              "t_ns": 1767664434638569000
+            },
+            "1054": {
+              "pixel_sha256": "126f2734543d98c2edfb8f83e6f0fb2c5b0456730e556284a5faa311e4665f0c",
+              "packet_sha256": "019e4bcfd73426085a823eaf3fbc862b8fe79d26fc71e5d5d0479ef7dd84b49c",
+              "header_sequence": 112907,
+              "t_ns": 1767664434838545000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source": "[STAGE 3]/domestic_services/bedroom/clothing_organization/take_underwear_out_of_drawer/0001/260af67d668d47bcbe395ced8f3add4e.mcap",
+      "source_sha256": "c7a0da73f2440e62d3fd365535367bab5158520ec4549e88ba72f57753a0b26c",
+      "segments": 3,
+      "rows": 2288,
+      "cuts": [
+        {
+          "stream": "pose.right",
+          "t0_ns": 1769846241627058944,
+          "t1_ns": 1769846241627058944,
+          "reason": "ambiguous_duplicate_source_timestamp",
+          "source_row_first": 2060,
+          "source_row_last": 2061,
+          "aligned_cut_ns": 1769846241627058944
+        },
+        {
+          "stream": "image.right",
+          "t0_ns": 1769846241657103000,
+          "t1_ns": 1769846241657103000,
+          "reason": "ambiguous_duplicate_source_timestamp",
+          "source_row_first": 2061,
+          "source_row_last": 2062,
+          "decoded_frame_first": 2061,
+          "decoded_frame_last": 2062,
+          "aligned_cut_ns": 1769846241624103000,
+          "boundary_display_indices": [
+            2058,
+            2065
+          ],
+          "original_display_frames": {
+            "2058": {
+              "pixel_sha256": "11a13fd946858904cb49e7d3429b44d4a4e61af5f11b1b37e014b8276bc6bd89",
+              "packet_sha256": "cd4d8d1694375ace1347b75a0b29afc043e278483e82d9acbf003b950aca5f7d",
+              "header_sequence": 274248,
+              "t_ns": 1769846241557122000
+            },
+            "2061": {
+              "pixel_sha256": "bb05490f3a8b1e2ae14591c98cf3a901be0cc3cb5030716e8d2c7f67ec0e3958",
+              "packet_sha256": "f56b22e9d6b8225854688175843cfcac921830bd583374a4d09bacd1b1e7dc21",
+              "header_sequence": 274251,
+              "t_ns": 1769846241657103000
+            },
+            "2062": {
+              "pixel_sha256": "99502fed16b37522b03328a82147d140a441cf13d58141784ceaf4e7b17c4518",
+              "packet_sha256": "2018aeb5d1890ef7f50eb2844758cd1590fbbb4fe4260155e2a1528e37dfa289",
+              "header_sequence": 274252,
+              "t_ns": 1769846241657103000
+            },
+            "2065": {
+              "pixel_sha256": "b54696fd7f518ad4a6569567578e58a3f6e14a255a6b4981dec80f0043e40618",
+              "packet_sha256": "f21600b0620b3d32e3a29b3b7387a5858cb6cb313cb217829123414074b40a78",
+              "header_sequence": 274255,
+              "t_ns": 1769846241790448000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source": "[STAGE 3]/domestic_services/living_room/organization/organize_snacks/0026/ee0c13f2c21d49808f452b53c62273e4.mcap",
+      "source_sha256": "9eea0e9afcad4bf28cd1ec4df79ddf131c40dccb97e719db04002b77218027d0",
+      "segments": 3,
+      "rows": 1760,
+      "cuts": [
+        {
+          "stream": "pose.left",
+          "t0_ns": 1770255935477246976,
+          "t1_ns": 1770255935477246976,
+          "reason": "ambiguous_duplicate_source_timestamp",
+          "source_row_first": 935,
+          "source_row_last": 936,
+          "aligned_cut_ns": 1770255935477246976
+        },
+        {
+          "stream": "image.left",
+          "t0_ns": 1770255935507275000,
+          "t1_ns": 1770255935507275000,
+          "reason": "ambiguous_duplicate_source_timestamp",
+          "source_row_first": 936,
+          "source_row_last": 937,
+          "decoded_frame_first": 936,
+          "decoded_frame_last": 937,
+          "aligned_cut_ns": 1770255935474275000,
+          "boundary_display_indices": [
+            934,
+            940
+          ],
+          "original_display_frames": {
+            "934": {
+              "pixel_sha256": "d6d604c2ba7d535ba5ef932041f4c023ed016c884200e7a257481a0e4f1cab4a",
+              "packet_sha256": "ccb3482bbcd0b244138e017123ffcd8c8f3edd3b6d12aea4890d64e640c21892",
+              "header_sequence": 147929,
+              "t_ns": 1770255935440673000
+            },
+            "936": {
+              "pixel_sha256": "92110083954127d6c2ae0ea425e359402d1a353f18e97b18443823a77c59fb08",
+              "packet_sha256": "0b6b3bf52cd38a7dc66f9c3c12bebdfe497c35169a8cd4663306d28bf16bbaeb",
+              "header_sequence": 147931,
+              "t_ns": 1770255935507275000
+            },
+            "937": {
+              "pixel_sha256": "52c257bd9818bbb733ac999be17825503ffbba94723d8b528b6ef2078bb0d444",
+              "packet_sha256": "fdd30051df86a4bb455c2b180ec2c9650a125e43cc94c05f8a7a932ca79c7d68",
+              "header_sequence": 147932,
+              "t_ns": 1770255935507275000
+            },
+            "940": {
+              "pixel_sha256": "f237515b128a593cc0d74eb03415f80a5dc7b3b99d8163e72f1e5cdec1065eaa",
+              "packet_sha256": "d18825e22020b03bbb4811a7e2354e60d57b8e6ccc151230b820f7f4da8e7995",
+              "header_sequence": 147935,
+              "t_ns": 1770255935640628000
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

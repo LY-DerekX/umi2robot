@@ -1,0 +1,209 @@
+{
+ "record": "so101_tcp_axes",
+ "source": {
+  "repository": "https://github.com/TheRobotStudio/SO-ARM100",
+  "commit": "a758567",
+  "license": "Apache-2.0"
+ },
+ "files_sha256": {
+  "so101_new_calib.urdf": "3a65d2d35e68a8d2f0c2cc176d19b884506543c93ba72980145b80abe276022c",
+  "wrist_roll_follower_so101_v1.stl": "4b17b410a12d64ec39554abc3e8054d8a97384b2dc4a8d95a5ecb2a93670f5f4",
+  "SO-ARM101_camera_wrist_mount.stl": "e17a626158951ac8cdf8d960962c1a3c8bf23b64635a02f88b62016fe895cef8"
+ },
+ "rule": "x and y follow the gripper itself (finger direction, closing direction). The sign of z, the only free choice, is the side that carries the camera, as in the dataset.",
+ "dataset": {
+  "tcp_model": "configs/tcp/realomni_v4_device_candidate.json",
+  "tcp_model_sha256": "6e8d4167642644e665c938abd244d2fd93f7382a649bc41e92723aa78a8bf6b1",
+  "version": "realomni-v4-camera-origin-candidate-2-device-1",
+  "axes": {
+   "x": "pad longitudinal axis, forwards along the fingers",
+   "y": "from the right pad to the left pad",
+   "z": "x cross y, the camera's side"
+  },
+  "definition": "Each pad contact centroid is the projected-area-weighted centroid of inward-facing mesh triangles in the front textured pad layer. Projection is onto the pad local xz plane. TCP origin is midpoint of these two centroids after URDF forward kinematics. TCP x is pad longitudinal axis; y is base +y, from right pad to left pad; z=x cross y. This is a precisely defined nominal CAD point, not the object-dependent center of physical contact.",
+  "camera_centre_in_tcp_axes_mm": [
+   -80.03,
+   0.63,
+   64.34
+  ],
+  "at_opening_m": 0.05189951690821257,
+  "camera_optical_axes_in_tcp_axes": {
+   "image_right": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "image_down": [
+    -0.2588,
+    0.0,
+    -0.9659
+   ],
+   "forward": [
+    0.9659,
+    0.0,
+    -0.2588
+   ]
+  },
+  "camera_pitch_below_fingers_deg": 15.0,
+  "das_urdf_sha256": "6373901d465fc54eb40c13603d70ccafcb4f897e6f42d11c0b3328710ab4f07f"
+ },
+ "so101": {
+  "tip_link": "gripper_frame_link",
+  "axes_in_tip_frame": {
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "meaning": {
+   "x": "along the fingers towards the fingertips",
+   "y": "from the moving jaw to the fixed jaw",
+   "z": "the side of the gripper body that carries the official wrist camera mount"
+  },
+  "jaw_roles": {
+   "left_pad": "fixed jaw",
+   "right_pad": "moving jaw"
+  },
+  "R_tip_tcp": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "tcp_rotation_xyzw": [
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "official_camera_mount": {
+   "screw_holes_in_gripper_link_mm": [
+    [
+     -5.0,
+     24.0,
+     -23.4
+    ],
+    [
+     3.1,
+     24.0,
+     -23.4
+    ]
+   ],
+   "hole_spacing_mm": 8.1,
+   "wall": "+y face of gripper_link at 24 mm",
+   "plate_size_mm": [
+    31.57,
+    35.0
+   ],
+   "plate_centre_in_gripper_link_mm": [
+    2.48,
+    71.44,
+    2.84
+   ],
+   "looks_along_in_gripper_link": [
+    0.0,
+    -0.4226,
+    -0.9063
+   ],
+   "plate_centre_in_tcp_axes_mm": {
+    "closed": [
+     -100.97,
+     -10.38,
+     71.66
+    ],
+    "opening_50mm": [
+     -100.97,
+     14.62,
+     71.66
+    ]
+   },
+   "looks_along_in_tcp_axes": [
+    0.9063,
+    0.0,
+    -0.4226
+   ],
+   "pitch_below_fingers_deg": 25.0,
+   "note": "Centre of the mount's camera plate, not a calibrated optical centre; the lens sits a few millimetres in front."
+  }
+ },
+ "wrist_roll": {
+  "joint": "wrist_roll",
+  "limits_deg": [
+   -157.21,
+   162.79
+  ],
+  "upright_at_deg": -87.2,
+  "reachable_roll_from_upright_deg": [
+   -250.0,
+   70.0
+  ],
+  "note": "Roll of the TCP z axis about the approach axis, 0 when z is as upright as the approach allows; evaluated for an approach about 30 degrees below horizontal.",
+  "dataset": {
+   "root": "runs/realomni_v4_family_full_20261116/lerobot/merged/980f4bcaacad930642c1",
+   "total_frames": 1549884,
+   "hands": {
+    "left": {
+     "frames": 1548738,
+     "approach_pitch_deg_p5_p50_p95": [
+      -48.9,
+      -29.87,
+      -6.88
+     ],
+     "roll_deg_p1_p5_p50_p95_p99": [
+      -49.6,
+      -27.1,
+      -3.84,
+      15.44,
+      24.36
+     ],
+     "outside_reachable_roll_percent": 0.026,
+     "outside_with_z_flipped_percent": 0.18
+    },
+    "right": {
+     "frames": 1548363,
+     "approach_pitch_deg_p5_p50_p95": [
+      -48.07,
+      -28.18,
+      -3.63
+     ],
+     "roll_deg_p1_p5_p50_p95_p99": [
+      -15.65,
+      -6.79,
+      8.69,
+      38.16,
+      64.05
+     ],
+     "outside_reachable_roll_percent": 0.633,
+     "outside_with_z_flipped_percent": 0.034
+    }
+   },
+   "note": "outside_with_z_flipped is the same count had the other side of the gripper been called +z."
+  }
+ },
+ "limits": [
+  "CAD nominal positions of the official mount; a different camera mount on the other side needs the opposite z (tcp_rotation_xyzw [0.5, -0.5, 0.5, 0.5]).",
+  "Axis meaning only: nothing here was checked on the hardware, and the camera pose is not a calibration."
+ ]
+}

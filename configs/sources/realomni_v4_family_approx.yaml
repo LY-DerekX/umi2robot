@@ -1,0 +1,59 @@
+# 全部明确标识为 V4 的录制（1,177 份）；按型号使用光心修正候选模型（不绑定单份录制）。
+# 时间与单位沿用 d984ac 核实的发布格式约定；作用域扩展依据见 evidence/sources/realomni_v4_family_scope.json。
+name: realomni
+adapter_version: realomni-stream-v2
+root: RealOmni UMI data
+manifest: configs/manifests/realomni_v4_family.csv
+scene_dirs:
+- bedroom
+- kitchen
+- living_room
+- study
+device_version: unknown
+session:
+  gap_s: 1800
+hands:
+  left: robot0
+  right: robot1
+use_hands:
+- left
+- right
+topics:
+  image: /{robot}/sensor/camera0/compressed
+  pose: /{robot}/vio/eef_pose
+  gripper: /{robot}/sensor/magnetic_encoder
+  imu: /{robot}/sensor/imu
+timestamp:
+  field: header.timestamp
+  unit: ns
+  semantics: header
+  clock: realomni_recorded_header
+  verified: true
+  basis: evidence/sources/realomni_known_v4_d984ac_contract.json
+reference_clock: realomni_recorded_header
+clocks:
+  realomni_recorded_header:
+    description: 本录制中官方生产及消费软件使用的共同 Header 时间坐标
+    method: source_specification
+    verified: true
+    basis: evidence/sources/realomni_known_v4_d984ac_contract.json
+camera:
+  codec: h264
+  decoder: h264_cuvid                  # NVDEC 硬件解码；与软件解码逐帧一致（帧数、消息对应、400×324 RGB），见 tests/test_hw_decoder.py
+  model: unknown
+  K: null
+  unresolved: true
+  basis: evidence/sources/realomni_public_contract.json
+gripper:
+  unit: m
+  scale: 1.0
+  offset: 0.0
+  basis: evidence/sources/realomni_gripper_unit.json
+pose:
+  unit: m
+  reference: camera0_optical_center
+  world_frame: world
+  basis: evidence/sources/realomni_known_v4_d984ac_contract.json
+read_imu: false
+imu_unit: unknown
+tcp_model_file: configs/tcp/realomni_v4_device_candidate.json
